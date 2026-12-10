@@ -26,7 +26,7 @@ Cada país foi processado em cinco passos.
 
 ## A.4 Uso de inteligência artificial e revisão
 
-A calibração e a coleta foram executadas pelo modelo de linguagem Claude Opus 5.5 (Anthropic), no ambiente Claude Code, em outubro de 2026, com instruções escritas que contêm o livro de códigos, as 87 regras de convenção, as fontes por país e os passos da seção A.3. O modelo fez as buscas, leu os textos legais, propôs as notas e preencheu o registro de fontes; o cálculo de dimensões, índice e variáveis de reforma é feito por scripts determinísticos. Um dos autores revisou, contra o texto legal oficial, as seis notas alteradas em 2024 e as quatro células marcadas para revisão, e manteve as notas propostas. O resultado de um modelo de linguagem não é determinístico, e uma nova execução das mesmas instruções pode não repetir cada passo. Por isso, o registro da atualização é a trilha de auditoria descrita na seção A.6.
+A calibração e a coleta foram executadas pelo modelo de linguagem Claude Opus 5.5 (Anthropic), no ambiente Claude Code, em outubro de 2026, com instruções escritas que contêm o livro de códigos, as 87 regras de convenção, as fontes por país e os passos da seção A.3. O modelo fez as buscas, leu os textos legais, propôs as notas e preencheu o registro de fontes; o cálculo de dimensões, índice e variáveis de reforma é feito por scripts determinísticos. Um dos autores revisou as seis notas alteradas em 2024 e as quatro células marcadas para revisão contra o texto legal oficial e manteve as notas propostas. O resultado de um modelo de linguagem não é determinístico, e uma nova execução das mesmas instruções pode não repetir cada passo. Por isso, o registro da atualização é a trilha de auditoria descrita na seção A.6.
 
 ## A.5 Resultados
 
@@ -36,9 +36,11 @@ Nos 39 países sem mudança de nota, o índice de 2024 difere do valor oficial d
 
 ## A.6 Material para replicação
 
-O material suplementar contém: (i) as instruções de codificação (livro de códigos anotado, 87 regras de convenção, 26 prováveis erros do autor e fontes por país); (ii) os scripts de cálculo, validação e comparação com a série oficial; (iii) um arquivo por país com as 42 notas de 2024 e, para cada nota, a origem (mantida ou reexaminada), o dispositivo legal, a transcrição, o endereço, a data de acesso, as datas de promulgação e de vigência e o grau de confiança; e (iv) os arquivos da calibração de 2023 com a classificação de cada divergência estão em https://research-webpage-dusky.vercel.app/supplementary. Com esse material, é possível refazer o cálculo a partir das notas, conferir cada nota contra o texto legal citado e repetir a coleta com outro codificador.
+O material suplementar, disponível em repositório público (Antunes, 2026), contém: (i) as instruções de codificação (livro de códigos anotado, 87 regras de convenção, 26 prováveis erros do autor e fontes por país); (ii) os scripts de cálculo, validação e comparação com a série oficial; (iii) um arquivo por país com as 42 notas de 2024 e, para cada nota, a origem (mantida ou reexaminada), o dispositivo legal, a transcrição, o endereço, a data de acesso, as datas de promulgação e de vigência e o grau de confiança; e (iv) os arquivos da calibração de 2023 com a classificação de cada divergência. Com esse material, é possível refazer o cálculo a partir das notas, conferir cada nota contra o texto legal citado e repetir a coleta com outro codificador.
 
 ## Referências
+
+Antunes, J. A. P. (2026). CBIE-reproducibility: material de replicação da atualização do índice CBIE para 2024 \[Repositório de código e dados\]. GitHub. <https://github.com/JAmerico1898/CBIE-reproducibility>
 
 Romelli, D. (2022). The political economy of reforms in central bank design: evidence from a new dataset. Economic Policy, 37(112), 641-688.
 
