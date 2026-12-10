@@ -38,7 +38,7 @@ Quatro células estão marcadas para revisão: Turquia I.2, porque a nota decorr
 
 A.6 Material para replicação
 
-O material suplementar contém: (i) as instruções de codificação (livro de códigos anotado, 87 regras de convenção, 26 prováveis erros do autor e fontes por país); (ii) os scripts de cálculo, validação e comparação com a série oficial; (iii) um arquivo por país com as 42 notas de 2024 e, para cada nota, a origem (mantida ou reexaminada), o dispositivo legal, a transcrição, o endereço, a data de acesso, as datas de promulgação e de vigência e o grau de confiança; e (iv) os arquivos da calibração de 2023 com a classificação de cada divergência. [CHECK: indicar repositório ou DOI.] Com esse material, é possível refazer o cálculo a partir das notas, conferir cada nota contra o texto legal citado e repetir a coleta com outro codificador.
+O material suplementar contém: (i) as instruções de codificação (livro de códigos anotado, 87 regras de convenção, 26 prováveis erros do autor e fontes por país); (ii) os scripts de cálculo, validação e comparação com a série oficial; (iii) um arquivo por país com as 42 notas de 2024 e, para cada nota, a origem (mantida ou reexaminada), o dispositivo legal, a transcrição, o endereço, a data de acesso, as datas de promulgação e de vigência e o grau de confiança; e (iv) os arquivos da calibração de 2023 com a classificação de cada divergência. O material está disponível em https://github.com/JAmerico1898/CBIE-reproducibility. Com esse material, é possível refazer o cálculo a partir das notas, conferir cada nota contra o texto legal citado e repetir a coleta com outro codificador.
 
 Referências
 
