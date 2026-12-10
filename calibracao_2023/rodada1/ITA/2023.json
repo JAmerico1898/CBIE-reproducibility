@@ -1,0 +1,557 @@
+{
+ "country": "Italy",
+ "iso_a3": "ITA",
+ "imf_country_code": 136,
+ "year": 2023,
+ "mode": "TRAIN",
+ "not_in_romelli": false,
+ "statutes": [
+  {
+   "title": "Statuto della Banca d'Italia (approved by extraordinary assembly 31 Mar 2022 and D.P.R. 27 Jun 2022, G.U. n.181 of 4 Aug 2022) - text in force throughout 2023",
+   "identifier": "D.P.R. 27 giugno 2022",
+   "consolidated_url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Legge 28 dicembre 2005, n. 262, art. 19 (Banca d'Italia) - version vigente al 31/12/2023",
+   "identifier": "L. 262/2005",
+   "consolidated_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Legge 26 novembre 1993, n. 483 (conto del Tesoro; divieto di anticipazioni) - vigente al 31/12/2023",
+   "identifier": "L. 483/1993",
+   "consolidated_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "D.L. 30 novembre 2013, n. 133, art. 4 (capitale della Banca d'Italia), conv. L. 5/2014 - vigente al 31/12/2023",
+   "identifier": "D.L. 133/2013",
+   "consolidated_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-11-30;133~art4!vig=2023-12-31",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "D.Lgs. 10 marzo 1998, n. 43 (adeguamento al SEBC), arts. 2-11 - vigente al 31/12/2023",
+   "identifier": "D.Lgs. 43/1998",
+   "consolidated_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-03-10;43~art6!vig=2023-12-31",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "D.Lgs. 1 settembre 1993, n. 385 (TUB), arts. 2, 4, 5 - vigente al 31/12/2023",
+   "identifier": "D.Lgs. 385/1993",
+   "consolidated_url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1993-09-01;385~art2!vig=2023-12-31",
+   "accessed": "2026-10-29"
+  }
+ ],
+ "amendment_check": {
+  "amended": false,
+  "enacted_on": null,
+  "in_force_on": null,
+  "sources_checked": [
+   {
+    "source": "Banca d'Italia official Statuto PDF (2022 text)",
+    "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+    "accessed": "2026-10-29",
+    "result": "TRAIN coding of the 2023 text; Statuto in force since 4 Aug 2022, unchanged in 2023"
+   },
+   {
+    "source": "Normattiva point-in-time versions (!vig=2023-12-31) of L.262/2005 art.19, L.483/1993, D.L.133/2013 art.4, D.Lgs.43/1998, TUB arts.2,4,5",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+    "accessed": "2026-10-29",
+    "result": "2023 texts read; L.262/2005 art.19 c.7-bis (Direttorio qualifications, publication of revocation reasons) absent at 31/12/2023 but present in current text - post-2023 amendment for COLLECT"
+   },
+   {
+    "source": "cbidata.org reprint 'Statuto della Banca d'Italia 1936' 2022-08 (English)",
+    "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+    "accessed": "2026-10-29",
+    "result": "downloaded as fallback; official Italian text used instead"
+   },
+   {
+    "source": "EUR-Lex / ECB ESCB Statute (Protocol No 4)",
+    "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:12016E/PRO/04",
+    "accessed": "2026-10-29",
+    "result": "unreachable to scripts (empty response); ESCB arts. 14.2, 21, 26.4, 27 used only via national cross-references, not quoted"
+   }
+  ]
+ },
+ "questions": {
+  "cbie_board_q1": {
+   "score": 0.25,
+   "option": "By executive branch collectively (e.g. council of ministers)",
+   "basis": "L. 262/2005 art. 19 c. 8; Statuto BdI art. 18 c. 1",
+   "quote": "La nomina del governatore è disposta con decreto del Presidente della Repubblica, su proposta del Presidente del Consiglio dei ministri, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio superiore della Banca d'Italia.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: governor appointed by presidential decree on the PM's proposal after deliberation of the Council of Ministers, having heard the (non-binding) opinion of the Consiglio superiore (2/3 majority, Statuto art.18 c.2). Decision rests with the Council of Ministers; CB board only advises -> 0.25. Medium because the mandatory board opinion could be read as a mixed procedure (0.75)."
+  },
+  "cbie_board_q2": {
+   "score": 0.75,
+   "option": "6 to 8 years",
+   "basis": "L. 262/2005 art. 19 c. 7; Statuto BdI art. 22 c. 2",
+   "quote": "Il governatore dura in carica sei anni, con la possibilità di un solo rinnovo del mandato.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: governor holds office for six years, renewable once."
+  },
+  "cbie_board_q3": {
+   "score": 0.5,
+   "option": "Restricted to two consecutive terms",
+   "basis": "L. 262/2005 art. 19 c. 7",
+   "quote": "Il governatore dura in carica sei anni, con la possibilità di un solo rinnovo del mandato.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: one renewal only => maximum two terms."
+  },
+  "cbie_board_q4": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "L. 262/2005 art. 19 c. 8 (second sentence); Statuto BdI art. 18 c. 1",
+   "quote": "Il procedimento previsto dal presente comma si applica anche, nei casi previsti dall'articolo 14.2 del Protocollo sullo statuto del Sistema europeo di banche centrali e della Banca centrale europea, per la revoca del governatore.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: removal of the governor only in the cases of ESCB Statute art.14.2 (national law cross-refers explicitly, H-4). ESCB art.14.2 grounds (no longer fulfils conditions / serious misconduct) are non-policy; ESCB text itself not re-read in this run (EUR-Lex unreachable to scripts). Medium per H-4."
+  },
+  "cbie_board_q5": {
+   "score": 0.0,
+   "option": "No prohibition for holding another office",
+   "basis": "No provision prohibiting government office for the governor; checked Statuto arts. 18, 22, 25, 41 and L. 262/2005 art. 19",
+   "quote": "I componenti del Direttorio e tutti i dipendenti dell'Istituto non possono svolgere attività nell'interesse di banche, intermediari finanziari e altri soggetti vigilati, esercitare attività di impresa commerciale, essere amministratori, institori o sindaci in qualsiasi società",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss (Statuto art.41 c.1): Direttorio members may not work for supervised entities, run commercial business or be directors/auditors of any company. Incompatibility covers private-sector posts only; no explicit bar on government office (contrast art.16 c.2(c), which bars government posts for Consiglio superiore members only). Silence on government office -> 0.00 per H-2. If the author reads art.41 + art.1 c.2 independence as a ban, score would be 1.00."
+  },
+  "cbie_board_q6": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "No provision on qualifications of the governor in force in 2023; checked L. 262/2005 art. 19 (version vigente al 31/12/2023) and Statuto arts. 18, 22, 25",
+   "quote": "La nomina del governatore è disposta con decreto del Presidente della Repubblica, su proposta del Presidente del Consiglio dei ministri, previa deliberazione del Consiglio dei ministri, sentito il parere del Consiglio superiore della Banca d'Italia.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: appointment clause sets no qualification. The current Normattiva text has a later-added c.7-bis ('riconosciuta onorabilità ed esperienza professionale' for Direttorio members) but it is absent from the version in force on 31/12/2023 - post-2023 change, relevant for COLLECT. Statuto art.16 requirements apply to Consiglio superiore candidates only. Per H-2."
+  },
+  "cbie_board_q7": {
+   "score": 0.75,
+   "option": "A council of the central bank board, executive branch, and legislative branch",
+   "basis": "Statuto BdI art. 18 c. 3 and c. 5",
+   "quote": "Il Consiglio superiore, su proposta del Governatore, nomina il Direttore generale e i Vice Direttori generali, rinnova i loro mandati e li revoca per i motivi previsti dall'art. 14.2 dello statuto del SEBC.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Consiglio superiore (on the governor's proposal, 2/3 majority) appoints the Direttore generale and Vice Direttori generali; art.18 c.5 requires approval by presidential decree on the PM's proposal with the Minister of Economy, after hearing the Council of Ministers. Joint CB board + executive procedure, no legislature -> nearest option 0.75 (1.00 if executive approval treated as formal). 'Rest of the board' read as the Direttorio (Governor, Direttore generale, three Vice Direttori generali), the body that adopts external acts in the public functions (L.262/2005 art.19 c.6; Statuto art.22 c.3). If the author codes the Consiglio superiore instead, I.7-I.13 would differ (councillors: elected by participants' assembly, 5-year term, re-eligible max twice, art.16 requirements)."
+  },
+  "cbie_board_q8": {
+   "score": 0.75,
+   "option": "6 to 8 years",
+   "basis": "L. 262/2005 art. 19 c. 7; Statuto BdI art. 22 c. 2",
+   "quote": "Gli altri membri del direttorio durano in carica sei anni, con la possibilità di un solo rinnovo del mandato.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: other Direttorio members: six years, renewable once. 'Rest of the board' read as the Direttorio (Governor, Direttore generale, three Vice Direttori generali), the body that adopts external acts in the public functions (L.262/2005 art.19 c.6; Statuto art.22 c.3). If the author codes the Consiglio superiore instead, I.7-I.13 would differ (councillors: elected by participants' assembly, 5-year term, re-eligible max twice, art.16 requirements)."
+  },
+  "cbie_board_q9": {
+   "score": 0.5,
+   "option": "Restricted to two consecutive terms",
+   "basis": "L. 262/2005 art. 19 c. 7; Statuto BdI art. 22 c. 2",
+   "quote": "I membri del Direttorio durano in carica sei anni. Il mandato è rinnovabile per una sola volta.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: Direttorio members six years, mandate renewable once only. 'Rest of the board' read as the Direttorio (Governor, Direttore generale, three Vice Direttori generali), the body that adopts external acts in the public functions (L.262/2005 art.19 c.6; Statuto art.22 c.3). If the author codes the Consiglio superiore instead, I.7-I.13 would differ (councillors: elected by participants' assembly, 5-year term, re-eligible max twice, art.16 requirements)."
+  },
+  "cbie_board_q10": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "Statuto BdI art. 18 c. 3",
+   "quote": "Il Consiglio superiore, su proposta del Governatore, nomina il Direttore generale e i Vice Direttori generali, rinnova i loro mandati e li revoca per i motivi previsti dall'art. 14.2 dello statuto del SEBC.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: revocation of the other Direttorio members only for ESCB art.14.2 grounds (non-policy), decided by the Consiglio superiore. Medium per H-4 (cross-reference; ESCB text not re-read). 'Rest of the board' read as the Direttorio (Governor, Direttore generale, three Vice Direttori generali), the body that adopts external acts in the public functions (L.262/2005 art.19 c.6; Statuto art.22 c.3). If the author codes the Consiglio superiore instead, I.7-I.13 would differ (councillors: elected by participants' assembly, 5-year term, re-eligible max twice, art.16 requirements)."
+  },
+  "cbie_board_q11": {
+   "score": 0.0,
+   "option": "No prohibition for holding another office",
+   "basis": "No provision prohibiting government office for Direttorio members; checked Statuto arts. 18, 22, 41 and L. 262/2005 art. 19",
+   "quote": "I componenti del Direttorio e tutti i dipendenti dell'Istituto non possono svolgere attività nell'interesse di banche, intermediari finanziari e altri soggetti vigilati, esercitare attività di impresa commerciale, essere amministratori, institori o sindaci in qualsiasi società",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: art.41 incompatibilities are private-sector only; no bar on government office. Per H-2. Consiglio superiore members are barred from government posts (art.16 c.2(c)) - would be 1.00 under the alternative board reading. 'Rest of the board' read as the Direttorio (Governor, Direttore generale, three Vice Direttori generali), the body that adopts external acts in the public functions (L.262/2005 art.19 c.6; Statuto art.22 c.3). If the author codes the Consiglio superiore instead, I.7-I.13 would differ (councillors: elected by participants' assembly, 5-year term, re-eligible max twice, art.16 requirements)."
+  },
+  "cbie_board_q12": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "No provision on qualifications of Direttorio members in force in 2023; checked L. 262/2005 art. 19 (vigente al 31/12/2023) and Statuto arts. 18, 22",
+   "quote": "Gli altri membri del direttorio durano in carica sei anni, con la possibilità di un solo rinnovo del mandato.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: no qualification requirement for Direttorio members in 2023 (c.7-bis on 'onorabilità ed esperienza professionale' added after 2023 - COLLECT). Under the alternative board reading (Consiglio superiore), Statuto art.16 c.1 sets requirements -> 1.00. Per H-2. 'Rest of the board' read as the Direttorio (Governor, Direttore generale, three Vice Direttori generali), the body that adopts external acts in the public functions (L.262/2005 art.19 c.6; Statuto art.22 c.3). If the author codes the Consiglio superiore instead, I.7-I.13 would differ (councillors: elected by participants' assembly, 5-year term, re-eligible max twice, art.16 requirements)."
+  },
+  "cbie_board_q13": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "L. 262/2005 art. 19 c. 7 (third sentence) - staggering only as a one-off transitional rule; no standing staggering requirement in Statuto art. 22",
+   "quote": "In sede di prima applicazione i membri del direttorio diversi dal governatore cessano dalla carica secondo una articolazione delle scadenze disciplinata dallo statuto dell'Istituto, compresa in un periodo comunque non superiore ai cinque anni.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: on first application, the non-governor Direttorio members leave office on staggered dates set by the statute within five years. Transitional (2006) only; the 2022 Statuto contains no staggering clause for the Direttorio. Regional reggenti (art.28 c.4) are renewed by halves every three years, but they are not the board. 1.00 if the author treats the 2005 transitional staggering as a staggering requirement."
+  },
+  "cbie_board_q14": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Statuto BdI arts. 15 c. 1, 16 c. 2(c), 22 c. 1",
+   "quote": "Il Direttorio è costituito dal Governatore, dal Direttore generale e da tre Vice Direttori generali.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: Direttorio = Governor, DG and three deputy DGs; Consiglio superiore = Governor + 13 councillors elected by participants, who may not hold government or political office (art.16 c.2(c)). No government representative in any board."
+  },
+  "cbie_policy_q1": {
+   "score": 1.0,
+   "option": "Central bank alone",
+   "basis": "Statuto BdI art. 1 c. 2-3, art. 25 c. 2; D.Lgs. 43/1998 art. 6 c. 1",
+   "quote": "Nell'esercizio delle proprie funzioni e nella gestione delle proprie finanze, la Banca d'Italia e i componenti dei suoi organi operano con autonomia e indipendenza nel rispetto del principio di trasparenza, e non possono sollecitare o accettare istruzioni da altri soggetti pubblici e privati.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank and its organs act autonomously and may not seek or accept instructions; as part of the ESCB it performs its tasks under the ESCB statute, the Governor holding the ECB-decision-body powers (art.25 c.2); D.Lgs.43/1998 art.6 c.1: monetary-policy powers exercised under chapter IV of the ESCB statute. No government role. Medium per H-4 (euro area)."
+  },
+  "cbie_policy_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "D.Lgs. 43/1998 art. 6 c. 1-2; Statuto BdI art. 34",
+   "quote": "le attribuzioni stesse sono esercitate ai sensi del capo IV dello statuto del SEBC.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-03-10;43~art6!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: monetary-policy instruments (incl. those of L.82/1992 art.1 and L.483/1993 art.10) are exercised under chapter IV of the ESCB statute, i.e. within the Eurosystem, without government role. D.Lgs.43/1998 art.3 c.1 likewise assigns rate determination to the Treaty/ESCB competences. Medium per H-4."
+  },
+  "cbie_policy_q3": {
+   "score": 0.5,
+   "option": "Banking supervision not entrusted to the central bank alone",
+   "basis": "Statuto BdI art. 1 c. 4; TUB (D.Lgs. 385/1993) arts. 2, 4",
+   "quote": "La Banca d'Italia è autorità nazionale competente nell'ambito del meccanismo di vigilanza unico di cui all'art. 6 del Regolamento (UE) n. 1024/2013",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: BdI is national competent authority within the SSM (shared with the ECB); under the TUB the CICR (chaired by the Minister of Economy) has 'alta vigilanza' (TUB art.2 c.1), with BdI exercising supervisory functions (TUB art.4). Supervision shared -> 0.50."
+  },
+  "cbie_policy_q4": {
+   "score": 0.0,
+   "option": "No involvement at all",
+   "basis": "No provision giving the Bank a role in the government budget or debt; checked Statuto arts. 1, 34-36, L. 262/2005 art. 19, D.Lgs. 43/1998, L. 483/1993",
+   "quote": "La Banca d'Italia esercita il servizio di tesoreria dello Stato secondo speciali convenzioni. Può svolgere altri servizi per conto dello Stato.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss (Statuto art.36): the Bank runs the State treasury service under special agreements and may perform other services for the State - operational agency only, no opinion/approval role on budget or debt. Per H-2."
+  },
+  "cbie_policy_q5": {
+   "score": 1.0,
+   "option": "The central bank, on issues clearly defined in the law as its objectives",
+   "basis": "Statuto BdI art. 1 c. 2-3; L. 262/2005 art. 19 c. 3",
+   "quote": "Nell'esercizio delle proprie funzioni e nella gestione delle proprie finanze, la Banca d'Italia e i componenti dei suoi organi operano con autonomia e indipendenza nel rispetto del principio di trasparenza, e non possono sollecitare o accettare istruzioni da altri soggetti pubblici e privati.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: no conflict-resolution procedure and no government override; the Bank pursues the ESCB objectives (TFEU art.127.1, Statuto art.1 c.3) and cannot take instructions -> final word with the CB on its objectives. Medium (inferred from independence clause; H-2/H-4)."
+  },
+  "cbie_obj": {
+   "score": 1.0,
+   "option": "Price stability is the single or primary objective",
+   "basis": "Statuto BdI art. 1 c. 3; D.Lgs. 43/1998 art. 2 c. 1",
+   "quote": "Persegue gli obiettivi assegnati al SEBC ai sensi dell'art. 127.1 del Trattato sul funzionamento dell'Unione europea (Trattato).",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank pursues the objectives assigned to the ESCB under TFEU art.127.1 (primary objective: price stability). Explicit national cross-reference (H-4); TFEU text not re-read in this run. Statuto art.1 c.4-5 adds SSM supervisory tasks and other legal tasks, not as objectives with priority. Medium per H-4."
+  },
+  "cbie_lending_q1": {
+   "score": 1.0,
+   "option": "Advances to government prohibited",
+   "basis": "L. 483/1993 art. 1 (in force 31/12/2023); L. 483/1993 art. 6 c. 1",
+   "quote": "La Banca d'Italia non può concedere anticipazioni di alcun tipo al Tesoro.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank may not grant advances of any kind to the Treasury. Art.6 c.1: the treasury-service account may not show a debit balance; any end-of-day debit is booked provisionally and payments stop until settled."
+  },
+  "cbie_lending_q2": {
+   "score": 1.0,
+   "option": "Not allowed",
+   "basis": "L. 483/1993 art. 1; Statuto BdI art. 34; D.Lgs. 43/1998 art. 6 c. 2",
+   "quote": "La Banca d'Italia non può concedere anticipazioni di alcun tipo al Tesoro.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: advances of any kind to the Treasury prohibited; operations for ESCB tasks limited to those permitted by the ESCB statute (Statuto art.34). No national provision allowing lending to government; secondary-market purchases are not addressed nationally (left to ESCB/Eurosystem). Medium per H-4."
+  },
+  "cbie_lending_q3": {
+   "score": 1.0,
+   "option": "Central bank defines terms and conditions",
+   "basis": "L. 483/1993 art. 1 - advances prohibited; no terms/limits/borrowers/maturity/interest provisions apply",
+   "quote": "La Banca d'Italia non può concedere anticipazioni di alcun tipo al Tesoro.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: advances of any kind to the Treasury prohibited. IV.3 has no object when advances are prohibited; scored at the most independent option, consistent with the treatment of full prohibition (hypothesis - test in TRAIN). Statuto art.34 / D.Lgs.43/1998 art.6 c.2 limit ESCB-related operations to those allowed by the ESCB statute."
+  },
+  "cbie_lending_q4": {
+   "score": 1.0,
+   "option": "Only the government",
+   "basis": "L. 483/1993 art. 1 - advances prohibited; no terms/limits/borrowers/maturity/interest provisions apply",
+   "quote": "La Banca d'Italia non può concedere anticipazioni di alcun tipo al Tesoro.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: advances of any kind to the Treasury prohibited. IV.4 has no object when advances are prohibited; scored at the most independent option, consistent with the treatment of full prohibition (hypothesis - test in TRAIN). Statuto art.34 / D.Lgs.43/1998 art.6 c.2 limit ESCB-related operations to those allowed by the ESCB statute."
+  },
+  "cbie_lending_q5": {
+   "score": 1.0,
+   "option": "As an absolute cash amount",
+   "basis": "L. 483/1993 art. 1 - advances prohibited; no terms/limits/borrowers/maturity/interest provisions apply",
+   "quote": "La Banca d'Italia non può concedere anticipazioni di alcun tipo al Tesoro.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: advances of any kind to the Treasury prohibited. IV.5 has no object when advances are prohibited; scored at the most independent option, consistent with the treatment of full prohibition (hypothesis - test in TRAIN). Statuto art.34 / D.Lgs.43/1998 art.6 c.2 limit ESCB-related operations to those allowed by the ESCB statute."
+  },
+  "cbie_lending_q6": {
+   "score": 1.0,
+   "option": "Within 6 months",
+   "basis": "L. 483/1993 art. 1 - advances prohibited; no terms/limits/borrowers/maturity/interest provisions apply",
+   "quote": "La Banca d'Italia non può concedere anticipazioni di alcun tipo al Tesoro.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: advances of any kind to the Treasury prohibited. IV.6 has no object when advances are prohibited; scored at the most independent option, consistent with the treatment of full prohibition (hypothesis - test in TRAIN). Statuto art.34 / D.Lgs.43/1998 art.6 c.2 limit ESCB-related operations to those allowed by the ESCB statute."
+  },
+  "cbie_lending_q7": {
+   "score": 1.0,
+   "option": "At market rates",
+   "basis": "L. 483/1993 art. 1 - advances prohibited; no terms/limits/borrowers/maturity/interest provisions apply",
+   "quote": "La Banca d'Italia non può concedere anticipazioni di alcun tipo al Tesoro.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1993-11-26;483~art1!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: advances of any kind to the Treasury prohibited. IV.7 has no object when advances are prohibited; scored at the most independent option, consistent with the treatment of full prohibition (hypothesis - test in TRAIN). Statuto art.34 / D.Lgs.43/1998 art.6 c.2 limit ESCB-related operations to those allowed by the ESCB statute."
+  },
+  "cbie_lending_q8": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Statuto BdI art. 34; D.Lgs. 43/1998 art. 6 c. 2; L. 483/1993 art. 1",
+   "quote": "Per il perseguimento degli obiettivi e per lo svolgimento dei compiti propri del SEBC la Banca d'Italia può compiere tutti gli atti e le operazioni consentiti dallo statuto del SEBC, nel rispetto delle condizioni stabilite in attuazione dello stesso.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank may carry out only the operations permitted by the ESCB statute, whose art.21.1 (not re-read in this run; EUR-Lex unreachable to scripts) bars direct purchase of public debt. No explicit national primary-market ban; coded via the explicit cross-reference (H-4). Medium."
+  },
+  "cbie_finindep_q1": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "D.L. 133/2013 art. 4 c. 2 (conv. L. 5/2014); Statuto BdI art. 3 c. 1",
+   "quote": "La Banca d'Italia è autorizzata ad aumentare il proprio capitale mediante utilizzo delle riserve statutarie all'importo di euro 7.500.000.000; a seguito dell'aumento il capitale è rappresentato da quote nominative di partecipazione di nuova emissione, di euro 25.000 ciascuna.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-11-30;133~art4!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: capital raised to EUR 7.5bn by using statutory reserves, represented by newly issued registered quotas of EUR 25,000. Law states how the capital is paid up (from reserves). Medium: 'initial' capital provisions read as the current paid-up capital rule."
+  },
+  "cbie_finindep_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Statuto BdI art. 3 c. 1",
+   "quote": "Il capitale della Banca d'Italia è di 7.500.000.000 euro ed è rappresentato da 300.000 quote nominative di partecipazione del valore nominale di 25.000 euro ciascuna.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: capital EUR 7.5bn, 300,000 registered quotas of EUR 25,000."
+  },
+  "cbie_finindep_q3": {
+   "score": 0.33,
+   "option": "The law does not allow the government to capitalize the central bank",
+   "basis": "No provision on government capitalisation; checked Statuto arts. 3, 37-39 and D.L. 133/2013 art. 4",
+   "quote": "Le risorse patrimoniali e la destinazione dell'utile netto devono assicurare presidi coerenti con l'indipendenza della Banca.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss (Statuto art.37 c.2): capital resources and profit allocation must safeguard independence. Capital held only by private participants (banks, insurers, foundations, pension funds; art.3 c.3); no role or duty for the State to capitalise. Per H-2 (silence)."
+  },
+  "cbie_finindep_q4": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "No provision for automatic recapitalisation; checked Statuto arts. 3, 37-39 and D.L. 133/2013 art. 4",
+   "quote": "La riserva ordinaria, se diminuita per perdite, deve essere reintegrata in misura corrispondente al suo precedente ammontare prima di dar luogo alle altre destinazioni previste dal secondo comma.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss (art.38 c.3): ordinary reserve reduced by losses must be rebuilt from profits before other allocations - internal loss absorption only, no external capital contribution. Per H-2."
+  },
+  "cbie_finindep_q5": {
+   "score": 0.0,
+   "option": "The transfer requires an act of the legislature",
+   "basis": "No provision on transfers from the Treasury to the Bank; checked Statuto arts. 3, 36-39, D.L. 133/2013 art. 4, L. 483/1993",
+   "quote": "",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No statutory mechanism for Treasury transfers to the Bank; any such transfer would need a legislative act (as for the 2013 capital reform, D.L. 133/2013). Per H-2 (silence -> 0.00), hypothesis."
+  },
+  "cbie_finindep_q6": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Statuto BdI art. 19 c. 3 lett. b)",
+   "quote": "b) approva il bilancio annuale di previsione degli impegni di spesa;",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Consiglio superiore approves the annual expenditure budget; no government approval."
+  },
+  "cbie_finindep_q7": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Statuto BdI arts. 7 c. 1, 37 c. 3",
+   "quote": "Il Consiglio superiore approva, su proposta del Direttorio e sentito il Collegio sindacale, il progetto di bilancio e la relazione sulla gestione e ne delibera l'invio per l'approvazione all'assemblea dei partecipanti",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: Consiglio superiore approves the draft accounts on the Direttorio's proposal and sends them for approval to the participants' assembly (shareholders). No government approval."
+  },
+  "cbie_finindep_q8": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Statuto BdI arts. 20, 42 c. 1",
+   "quote": "La revisione dei conti è esercitata da un revisore esterno o da una società di revisione esterna scelti ai sensi dell'art. 27, comma 1, dello statuto SEBC.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: accounts audited by an external auditor chosen under ESCB art.27.1 (Eurosystem procedure, not the national government); internal control by the Collegio sindacale elected by the participants (art.7 c.1). No state audit agency (Corte dei conti) control in the statute. Medium per H-4."
+  },
+  "cbie_finindep_q9": {
+   "score": 1.0,
+   "option": "Prescribed by the statute / central bank charter",
+   "basis": "Statuto BdI art. 38 c. 2",
+   "quote": "L'utile netto è così destinato: a) alla riserva ordinaria, fino alla misura massima del 20 per cento; b) ai partecipanti [...] fino alla misura massima del 6 per cento del capitale; c) alla riserva straordinaria [...] fino alla misura massima del 20 per cento; d) allo Stato, per l'ammontare residuo.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: net profit goes to ordinary reserve (max 20%), participants (max 6% of capital), extraordinary reserve/special funds (max 20%), State (remainder)."
+  },
+  "cbie_finindep_q10": {
+   "score": 0.67,
+   "option": "The decision is left to the discretion of the central bank",
+   "basis": "Statuto BdI arts. 38 c. 1-3, 39 c. 1",
+   "quote": "Il Consiglio superiore, su proposta del Direttorio e sentito il Collegio sindacale, delibera il piano di ripartizione dell'utile netto e la presentazione della proposta di destinazione dell'utile netto all'assemblea per l'approvazione.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Consiglio superiore decides the profit-allocation plan, approved by the participants' assembly; the statute fixes only a 20% ceiling for the ordinary reserve (art.38 c.2 a) plus a mandatory rebuild after losses (c.3). Ceiling, not a precise rule -> CB discretion (0.67); 1.00 if the author treats the statutory cap as an objective criterion."
+  },
+  "cbie_finindep_q11": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "D.L. 133/2013 art. 4 c. 3; Statuto BdI arts. 7 c. 1, 38",
+   "quote": "Ai partecipanti possono essere distribuiti esclusivamente dividendi annuali, a valere sugli utili netti, per un importo non superiore al 6 per cento del capitale.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2013-11-30;133~art4!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: only annual dividends out of net profits may be paid to participants; the State's share is the residual of the net profit allocated by the annual assembly (art.7 c.1, art.38). No interim/advance payments provided. Medium (silence on the State's interim share; H-2)."
+  },
+  "cbie_finindep_q12": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "D.Lgs. 43/1998 art. 8 c. 1",
+   "quote": "Nella redazione del proprio bilancio la Banca d'Italia può uniformare, anche in deroga alle norme vigenti, i criteri di rilevazione e di redazione alle disposizioni adottate dalla BCE ai sensi dell'articolo 26.4 dello statuto del SEBC",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1998-03-10;43~art8!vig=2023-12-31",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank may align its accounting with ECB rules under ESCB art.26.4 (Eurosystem accounting guideline, which keeps unrealised gains out of P&L - not re-read in this run). No national rule including unrealised gains in distributable profit. Medium per H-2/H-4."
+  },
+  "cbie_report_q1": {
+   "score": 1.0,
+   "option": "Reports to the executive branch and informs at least annually to Congress.",
+   "basis": "L. 262/2005 art. 19 c. 4; Statuto BdI art. 40",
+   "quote": "Trasmette al Parlamento e al Governo, entro il 30 giugno di ciascun anno, una relazione sull'attività svolta nell'anno precedente.",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-12-28;262~art19!vig=2023-12-31",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: annual report on activity to Parliament and Government by 30 June. Statuto art.40 c.2: annual report on economic/financial developments by 31 May with the Governor's public Considerazioni; D.Lgs.43/1998 art.8 c.2 monthly statement of accounts to the Minister."
+  },
+  "cbie_report_q2": {
+   "score": 1.0,
+   "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+   "basis": "Statuto BdI arts. 37 c. 1 and 4, 42",
+   "quote": "Il revisore o la società che esercita la revisione esterna esprime con apposita relazione un giudizio sul bilancio d'esercizio secondo quanto stabilito dall'art. 27 dello statuto del SEBC.",
+   "url": "https://www.bancaditalia.it/chi-siamo/funzioni-governance/disposizioni-generali/statuto.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: annual financial statements with management report; the external auditor issues an opinion on them. Publication not stated explicitly in the statute (accounts submitted to the participants' assembly). Medium."
+  }
+ },
+ "computed": {
+  "cbie_board": null,
+  "cbie_policy": null,
+  "cbie_obj": null,
+  "cbie_lending": null,
+  "cbie_finindep": null,
+  "cbie_report": null,
+  "cbie_index": null,
+  "cbie_board_ref": null,
+  "cbie_policy_ref": null,
+  "cbie_obj_ref": null,
+  "cbie_lending_ref": null,
+  "cbie_finindep_ref": null,
+  "cbie_report_ref": null,
+  "cbie_index_ref": null
+ }
+}

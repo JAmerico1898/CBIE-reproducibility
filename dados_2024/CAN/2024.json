@@ -1,0 +1,545 @@
+{
+  "country": "Canada",
+  "iso_a3": "CAN",
+  "imf_country_code": 156,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Bank of Canada Act",
+      "identifier": "R.S.C. 1985, c. B-2 (as amended to S.C. 2024, c. 17)",
+      "consolidated_url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": true,
+    "enacted_on": "2024-06-20",
+    "in_force_on": "2024-06-20",
+    "sources_checked": [
+      {
+        "source": "Justice Laws: Bank of Canada Act consolidated text and point-in-time index",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/PITIndex.html",
+        "accessed": "2026-10-29",
+        "result": "one 2024 version (from 2024-06-20, 'last amended on 2024-06-20'). Full diff of PIT 2023-06-30 vs 2024-06-20 texts: only change is new ss. 18.01 (repo/reverse repo/buy-sellback 'for greater certainty' for s.18(c),(d),(g)) and 18.02 (no invalidity for lack of capacity), both 2024, c. 17, s. 231. No CBIE question touched. 2026, c. 22 (fees; not in force) is outside 2024."
+      },
+      {
+        "source": "Budget Implementation Act, 2024, No. 1 (S.C. 2024, c. 17), Part 4 Division 19 (s. 231)",
+        "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2024_17/FullText.html",
+        "accessed": "2026-10-29",
+        "result": "Assented to 2024-06-20. Summary: 'Division 19 of Part 4 amends the Bank of Canada Act to clarify that the Bank of Canada may enter into repurchase, reverse repurchase and buy-sellback agreements.' s. 231 is the only BoC Act amendment; clarificatory, no CBIE item affected."
+      },
+      {
+        "source": "ECB opinions / Convergence Report",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "not applicable (non-EU)"
+      },
+      {
+        "source": "IMF 2024 Article IV staff report (Country Report 24/228)",
+        "url": "https://www.imf.org/en/publications/cr/issues/2024/07/16/canada-2024-article-iv-consultation-press-release-and-staff-report-551903",
+        "accessed": "2026-10-29",
+        "result": "no mention of Bank of Canada Act changes (search summary)"
+      },
+      {
+        "source": "Bank of Canada governance/legal framework page and Annual Report 2024 (financial statements)",
+        "url": "https://www.bankofcanada.ca/about/governance-documents/",
+        "accessed": "2026-10-29",
+        "result": "no amendment reported; AR 2024 discusses repo programme changes (SRO ended 2024-10-01) only"
+      },
+      {
+        "source": "Web search EN/FR ('Bank of Canada Act amendment 2024', 'Loi sur la Banque du Canada modification 2024')",
+        "url": "https://www.parl.ca/documentviewer/en/44-1/bill/C-69/royal-assent",
+        "accessed": "2026-10-29",
+        "result": "only Bill C-69 Division 19 (repo clarification) found"
+      },
+      {
+        "source": "cbidata.org legislations list",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no 2024/2025 entry for Canada (latest: 2023-06 reprint)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 0.33,
+      "option": "(data-observed value, not printed in codebook — see codebook.md data note)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 0.0,
+      "option": "The executive branch has unconditional priority",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 0.25,
+      "option": "Price stability together with economic growth/development with no priority",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (S.C. 2024, c. 17, s. 231) added s.18.01 (repo agreements for greater certainty for s.18(c),(d),(g)) and s.18.02; read in this run; does not change government-lending terms, so carried forward."
+    },
+    "cbie_lending_q3": {
+      "score": 0.67,
+      "option": "Specified by the bank charter",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 0.67,
+      "option": "Government plus local governments",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (S.C. 2024, c. 17, s. 231) added s.18.01 (repo agreements for greater certainty for s.18(c),(d),(g)) and s.18.02; read in this run; does not change government-lending terms, so carried forward."
+    },
+    "cbie_lending_q5": {
+      "score": 0.67,
+      "option": "As a percentage of central bank capital or other liabilities",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 0.67,
+      "option": "Within 1 year",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 0.75,
+      "option": "(data-observed value, not printed in codebook — see codebook.md data note)",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (CAN 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.6007,
+    "cbie_policy": 0.466,
+    "cbie_obj": 0.25,
+    "cbie_lending": 0.5012,
+    "cbie_finindep": 0.8058,
+    "cbie_report": 1.0,
+    "cbie_index": 0.604,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

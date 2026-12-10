@@ -1,0 +1,521 @@
+{
+  "country": "Singapore",
+  "iso_a3": "SGP",
+  "imf_country_code": 576,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Monetary Authority of Singapore Act 1970 (2020 Rev. Ed.), informal consolidation in force from 28/4/2023 (cbidata.org reprint 2023-04)",
+      "identifier": "MASA1970",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Monetary Authority of Singapore Act 1970 - SSO official portal (timeline checked)",
+      "identifier": "MASA1970",
+      "consolidated_url": "https://sso.agc.gov.sg/Act/MASA1970",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Republic of Singapore (Arts 22A, 22B, 144, 148F) - cbidata.org PDF",
+      "identifier": "SG_Constitution_2010",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_Constitution_2010_Constitution%20of%20Singapore.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "SSO timeline MASA1970",
+        "url": "https://sso.agc.gov.sg/Act/MASA1970",
+        "accessed": "2026-10-29",
+        "result": "versions: 28/04/2023 (Act 18 of 2022, FSMA: repealed ss27-29, Part 5C), next 10/05/2024; text in force for all of 2023 after 28/4/2023 coded. Coded features unchanged by Act 18/2022."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "MASA s9(1): President, concurring with Public Service Commission advice, appoints the managing director from among directors appointed under s8.",
+      "quote": "The President, if he or she concurs with the advice or recommendation of the Public Service Commission, is to appoint one of the directors appointed under section 8 to be the managing director.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor coded as the managing director (MAS chief executive officer; CWN/Romelli 'CEO' concept); the board chairperson is a separate office appointed by the President on Cabinet recommendation (s7(3)(a)). President (executive authority, Constitution Part V) acting with PSC advice read as executive branch collectively. If the author treats the chairperson as governor, appointment is by President on Cabinet recommendation, also 0.25."
+    },
+    "cbie_board_q2": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "MASA s8(3) disapplies the 3-year term of s8(2)(b) to the managing director; s9(2) terms and conditions of service decided by the President. No fixed term.",
+      "quote": "Subsection (2)(b) and (c) does not apply to a director who is appointed managing director under section 9.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor coded as the managing director (MAS chief executive officer; CWN/Romelli 'CEO' concept); the board chairperson is a separate office appointed by the President on Cabinet recommendation (s7(3)(a)). s9(2): 'on such terms and conditions of service as the President may decide'. Chairperson (s7(3)(a)) likewise has no statutory term."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision limiting reappointment of the managing director (MASA ss8-9); directors generally eligible for re-appointment (s8(2)(b)); Constitution Art 22A(2)(a) chairman/members eligible for reappointment.",
+      "quote": "hold office for a term not exceeding 3 years and are eligible for re-appointment",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor coded as the managing director (MAS chief executive officer; CWN/Romelli 'CEO' concept); the board chairperson is a separate office appointed by the President on Cabinet recommendation (s7(3)(a)). Reappointment not excluded; per hypothesis H-2."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "MASA s10(2): President may terminate the appointment of a director appointed under s8(1) (the MD is first appointed a director under s8) only on listed personal grounds (mental disorder, bankruptcy, conviction, serious misconduct, absence, breach of s13).",
+      "quote": "The President may terminate the appointment of any director appointed under section 8(1) if the director -- ... (e) is guilty of serious misconduct in relation to his or her duties;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor coded as the managing director (MAS chief executive officer; CWN/Romelli 'CEO' concept); the board chairperson is a separate office appointed by the President on Cabinet recommendation (s7(3)(a)). s11A and Constitution Art 22A contemplate revocation of appointments subject to presidential concurrence, without stating grounds; coded on the explicit s10(2) grounds list."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No prohibition on holding government office: MASA s10(1) only disqualifies directors/officials of licensed financial institutions; checked ss7-16.",
+      "quote": "No person may be appointed as or remain a director of the Authority who is a director or salaried official of any financial institution licensed or approved by the Authority",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor coded as the managing director (MAS chief executive officer; CWN/Romelli 'CEO' concept); the board chairperson is a separate office appointed by the President on Cabinet recommendation (s7(3)(a)). Silence on government office => 0 per hypothesis H-2."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No qualification requirement for the managing director or directors in MASA ss7-10 (s8(2)(a) only forbids acting as delegates of interests).",
+      "quote": "must not act as delegates on the board from any commercial, financial, agricultural, industrial or other interests with which they may be connected",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor coded as the managing director (MAS chief executive officer; CWN/Romelli 'CEO' concept); the board chairperson is a separate office appointed by the President on Cabinet recommendation (s7(3)(a)). Silence => 0 per hypothesis H-2."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "MASA s7(3)(a) chairperson appointed by President on Cabinet recommendation; s8(1) other directors appointed by the President (deputy chairperson on Minister's recommendation).",
+      "quote": "a chairperson who is to be appointed by the President on the recommendation of the Cabinet",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "President acts on Cabinet advice (subject to Art 22A presidential veto); coded executive collectively. Deputy chair on recommendation of a single Minister would be 0.00."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "MASA s8(2)(b): directors hold office for a term not exceeding 3 years (also Constitution Art 22A(2)(a)).",
+      "quote": "hold office for a term not exceeding 3 years and are eligible for re-appointment",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Less than 4 years."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "MASA s8(2)(b): directors eligible for re-appointment without limit.",
+      "quote": "hold office for a term not exceeding 3 years and are eligible for re-appointment",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "MASA s10(2): termination of directors only on listed non-policy grounds.",
+      "quote": "The President may terminate the appointment of any director appointed under section 8(1) if the director -- ... (d) is convicted of an offence involving dishonesty or fraud or moral turpitude;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s11A/Art 22A mention revocation with presidential concurrence without grounds; coded on explicit s10(2) list."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No prohibition on directors holding government office (MASA s10(1) bars only FI directors/officials); checked ss7-16.",
+      "quote": "No person may be appointed as or remain a director of the Authority who is a director or salaried official of any financial institution licensed or approved by the Authority",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence => 0 per hypothesis H-2 (in practice the chairperson is a Cabinet minister)."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No qualification requirement for directors in MASA ss7-10.",
+      "quote": "must not act as delegates on the board from any commercial, financial, agricultural, industrial or other interests with which they may be connected",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence => 0 per hypothesis H-2."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No staggering requirement; MASA s8(2)(b) only caps terms at 3 years; s11 vacancies filled for unexpired term.",
+      "quote": "hold office for a term not exceeding 3 years and are eligible for re-appointment",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence => 0 per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "MASA s7(3) board composition does not mandate any government representative (chairperson recommended by Cabinet, but no ex officio minister/official).",
+      "quote": "The board consists of -- (a) a chairperson who is to be appointed by the President on the recommendation of the Cabinet; and (b) not less than 4 and not more than 13 other directors",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No mandatory government seat in law; de facto chair is a minister. Silence read as 'Yes (no mandatory participation)'."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "MASA s4(2)(a): MAS conducts monetary policy; s7(1) board responsible for policy; s7(2) board only informs the Government of its monetary policies.",
+      "quote": "The board must, from time to time, inform the Government of the regulatory, supervisory and monetary policies of the Authority.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government approval or directive power over monetary policy found in MASA; government is informed only."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "MASA s4(2)(a): MAS conducts monetary policy (exchange-rate-centred; instruments under s23).",
+      "quote": "to act as the central bank of Singapore, conduct monetary policy, issue currency, oversee payment systems and serve as banker to and financial agent of the Government;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit 'policy rate' clause; MAS sets its policy instrument itself."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "MASA s4(2)(b): MAS conducts integrated supervision of the financial services sector.",
+      "quote": "to conduct integrated supervision of the financial services sector and financial stability surveillance;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Integrated regulator."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No role for MAS in approving or opining on the government budget/debt; only agent role (s23(1)(q) issue and management of government securities; s25 banker and financial agent).",
+      "quote": "undertake the issue and management of securities issued by the Government or by any public authority;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Agency role is not approval/opinion."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "MASA contains no procedure for government to override MAS on monetary policy and no ministerial direction power over monetary policy (Minister directions only in Part 4B resolution-fund provisions); board only informs the Government (s7(2), s7(4)).",
+      "quote": "The board must provide the Minister with such information as the Minister may require in respect of the duties and functions of the Authority.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No conflict-resolution clause; with no override, coded central bank final word. Alternative reading 0.80."
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "MASA s4(1): principal objects are price stability, financial stability/sound financial centre, reserves management and growing Singapore as financial centre; no priority of (a) over the others (s4(1A) ranks only (b) over (d)).",
+      "quote": "(a) to maintain price stability conducive to sustainable growth of the economy; (b) to foster a sound and reputable financial centre and to promote financial stability;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Price stability plus financial stability without priority."
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "MASA s23(1)(ea) allows loans/advances to Government; s23(4) only when Government needs to meet unexpected and temporary revenue shortfall; no quantitative cap.",
+      "quote": "the Authority must not grant any loan, advance, overdraft or other credit facility to the Government, or underwrite any loan to the Government, unless the Authority is satisfied that such loan ... is required by the Government to meet unexpected and temporary shortfall",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Qualitative condition without quantified cap => loose, per hypothesis H-5."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "MASA s23(5) bars direct subscription for government securities, but s23(6) exempts subscriptions for monetary policy/bond-market development and reserves-management securities, subject to not compromising price stability; secondary-market purchases allowed (s23(1)(e)).",
+      "quote": "any subscription for debt securities (including Treasury bills but not reserves management Government securities) issued by the Government that is made in connection with the conduct of monetary policy or the development of the bond market in Singapore;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Primary-market purchases permitted within purpose limits => 'primary market with limits'."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "MASA s23(1)(ea): credit to Government on terms and conditions the Authority thinks fit.",
+      "quote": "grant any loan, advance, overdraft or other credit facility to the Government on such terms and conditions as the Authority thinks fit;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "MASA s23(1)(ea) and s23(7): credit only to the Government; nothing authorises credit to any public authority.",
+      "quote": "Nothing in this section is to be construed as authorising the Authority to -- (a) grant any loan, advance, overdraft or other credit facility to any public authority;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to banks/FIs (s23(1)(g), s26) is ordinary central-bank lending, not public-sector lending."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "No quantified limit on credit to Government in MASA s23 (only the qualitative 'unexpected and temporary shortfall' condition).",
+      "quote": "unless the Authority is satisfied that such loan, advance, overdraft or credit facility is required by the Government to meet unexpected and temporary shortfall in the Government's revenue relative to its expenditure.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No option for 'no limit'; coded lowest option. Closest reference is to the revenue-expenditure gap, not a percentage."
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "No maturity for advances stated in MASA s23 ('temporary' is not a maturity).",
+      "quote": "to meet unexpected and temporary shortfall in the Government's revenue relative to its expenditure.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No mention of maturity, per hypothesis H-2."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "Interest rate on advances not specified; terms set by MAS (s23(1)(ea)).",
+      "quote": "grant any loan, advance, overdraft or other credit facility to the Government on such terms and conditions as the Authority thinks fit;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Printed option 'not specified in law' per H-2; H-Q7 would give 0.25."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "MASA s23(5) prohibits direct subscription but s23(6) creates exceptions (monetary policy, bond market, reserves-management securities), so primary-market purchase is not prohibited outright.",
+      "quote": "Despite subsection (1), the Authority must not directly subscribe for any securities issued by the Government or any public authority.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition subject to s23(6) exceptions (Act 5 of 2022) => coded No."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "MASA s5(1)-(4): paid-up capital fixed at S$100 million; revision by agreement of Government and board; changes effected by transfers to/from General Reserve Fund.",
+      "quote": "The paid-up capital of the Authority is to be $100 million.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital stated as paid-up with mechanism for changes; no separate payment schedule."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "MASA s5(1): capital quantified at S$100 million.",
+      "quote": "The paid-up capital of the Authority is to be $100 million.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "MASA s5(2),(4): paid-up capital may be revised by amount the Government and board agree; s172 Government responsible for all moneys due by MAS.",
+      "quote": "The paid-up capital may be revised from time to time by such amount as the Government and the board may agree.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government allowed (not obliged) to capitalise; s172 guarantee of liabilities is not a capital-integrity obligation."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No automatic recapitalisation on MAS request; capital changes require Government-board agreement (s5(2),(4)).",
+      "quote": "Any reduction of or increase in the paid-up capital may be effected by way of transfers to or from the General Reserve Fund, or by such other means as the Government and the board may from time to time agree.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "MASA s5(2),(4): capital increases by means agreed between Government and board (executive approval, no act of Parliament).",
+      "quote": "by such other means as the Government and the board may from time to time agree.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "MASA s166(1): budget presented to the President for approval under Constitution Art 22B.",
+      "quote": "prepare a budget containing estimates of income and expenditure of the Authority for the ensuing financial year ... and present them to the President for his or her approval under Article 22B of the Constitution.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Ex ante presidential approval (Art 22B(1)(a), (2))."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "MASA s168: financial statements certified by Auditor-General transmitted to President, published, presented to Parliament; no government approval/adoption of the accounts.",
+      "quote": "transmit to the President -- (a) a copy of the financial statements certified by the Auditor-General and those statements must then be published in the Gazette;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Transmission/presentation, not adoption by government."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "MASA s167: accounts audited by the Auditor-General (state audit).",
+      "quote": "The accounts of the Authority are to be audited by the Auditor-General.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 0.67,
+      "option": "Left to the discretion of the central bank",
+      "basis": "MASA s6(3): such part of net profit as the Authority determines is paid to Government, remainder to General Reserve Fund (subject to s6(4) deficit rule).",
+      "quote": "such part of the net profit for each financial year as the Authority may determine must be paid to the Government and the remainder of the net profit (if any) must be credited to the General Reserve Fund.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Left to discretion of MAS; s6(3A) also lets MAS pay from GRF."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.67,
+      "option": "The decision is left to the discretion of the central bank",
+      "basis": "MASA s6(3)-(4): GRF receives the remainder after the payment MAS determines; only when GRF is in deficit is a minimum allocation prescribed.",
+      "quote": "an amount of not less than the net profit necessary to offset the deficit, as determined by the Authority, must be credited to the General Reserve Fund;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Mainly MAS discretion; objective rule only for deficit case."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim/partial profit payments before year-end; s6(2)-(3) operate at the end of each financial year. s6(3A) payments from GRF are not estimate-based interim payments.",
+      "quote": "At the end of each financial year, the net profit of the Authority for that year is to be determined",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'No', per hypothesis H-2 (to test)."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "MASA s6(2) defines net profit after expenses and provisions without excluding unrealised gains.",
+      "quote": "the net profit of the Authority for that year is to be determined after allowing for the expenses of operation and after provision has been made for bad and doubtful debts, depreciation in assets",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No exclusion of unrealised profits => coded 'Yes' (included), per hypothesis H-2 (to test)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "MASA s7(2),(4): board informs the Government from time to time and gives the Minister information on request; s168(1)(b),(2): annual report to President and presented to Parliament within 6 months.",
+      "quote": "The Authority must, within 6 months from the close of its financial year, cause the financial statements and the annual report to be presented to Parliament.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Ongoing reporting to executive plus annual report to Parliament."
+    },
+    "cbie_report_q2": {
+      "score": 0.0,
+      "option": "Does not publish financial statements or the law authorizes the central bank to deviate from international accounting standards",
+      "basis": "MASA s168(1)(a): statements certified by Auditor-General; but s168(3) lets MAS apply accounting standards only to the extent it considers appropriate.",
+      "quote": "In preparing the financial statements for the purpose of this section, the Authority may comply with accounting standards to the extent that it is, in the Authority's opinion, appropriate to do so",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SG_CBLR_2023-04_Monetary%20Authority%20of%20Singapore%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Law authorises deviation from accounting standards => 0.00; otherwise 0.75 (public-sector auditor)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

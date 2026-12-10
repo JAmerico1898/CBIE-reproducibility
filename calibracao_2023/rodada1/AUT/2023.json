@@ -1,0 +1,521 @@
+{
+  "country": "Austria",
+  "iso_a3": "AUT",
+  "imf_country_code": 122,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Nationalbankgesetz 1984 (NBG), BGBl. Nr. 50/1984, version in force 31.12.2023 (last amendment before: BGBl. I Nr. 61/2018; next: BGBl. I Nr. 50/2025)",
+      "identifier": "RIS Gesetzesnummer 10004409",
+      "consolidated_url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004409&FassungVom=2023-12-31",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Bankwesengesetz (BWG) §79, version in force 31.12.2023",
+      "identifier": "RIS NOR40243474",
+      "consolidated_url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40243474/NOR40243474.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Bundes-Verfassungsgesetz (B-VG) Art. 126b, version in force 31.12.2023",
+      "identifier": "RIS NOR40110998",
+      "consolidated_url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40110998/NOR40110998.html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "RIS OGD API (Bundesrecht konsolidiert), NBG paragraphs valid on 2023-12-31; amendment list in §0 metadata",
+        "url": "https://data.bka.gv.at/ris/api/v2.6/Bundesrecht?Applikation=BrKons&Titel=Nationalbankgesetz&Fassung.FassungVom=2023-12-31",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text; no NBG amendment between BGBl. I 61/2018 and BGBl. I 50/2025"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "NBG §33(2); §21(2) Z 1 (Generalrat makes non-binding three-name proposals to the Federal Government)",
+      "quote": "Die Mitglieder des Direktoriums werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung erfolgt jeweils auf die Dauer von sechs Jahren; eine Wiederernennung ist zulässig.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Direktorium members (incl. governor) are appointed by the Federal President on proposal of the Federal Government; six-year term; reappointment permitted. Substantive choice lies with the Federal Government (collective body); the Federal President's role is formal and the Generalrat proposal is 'unverbindlich'. Alternative reading 0.50 (head of state) considered and rejected."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "NBG §33(2): term six years for all Direktorium members, governor included",
+      "quote": "Die Mitglieder des Direktoriums werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung erfolgt jeweils auf die Dauer von sechs Jahren; eine Wiederernennung ist zulässig.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointment for a term of six years."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "NBG §33(2): reappointment permitted without limit",
+      "quote": "Die Mitglieder des Direktoriums werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung erfolgt jeweils auf die Dauer von sechs Jahren; eine Wiederernennung ist zulässig.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'eine Wiederernennung ist zulässig' = reappointment is permitted."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "NBG §33(4): dismissal only for loss of eligibility conditions or serious misconduct",
+      "quote": "Die Mitglieder des Direktoriums können aus ihrem Amt nur entlassen werden, wenn sie eine der Voraussetzungen für die Ausübung ihres Amtes (Abs. 3) nicht mehr erfüllen oder eine schwere Verfehlung begangen haben.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: members can be removed only if they no longer meet the conditions for office (§33(3)) or have committed serious misconduct; incapacity > 1 year counts as loss of conditions."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "NBG §33(3) second and third sentences",
+      "quote": "Im aktiven Dienst des Bundes, eines Landes oder eines Organes der Europäischen Union stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates, eines Landtages oder des Europäischen Parlaments, der Bundesregierung, einer Landesregierung oder der Europäischen Kommission können dem Direktorium nicht angehören.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: persons in active federal/Land/EU service and members of Parliament, Federal or Land Government or the European Commission cannot belong to the Direktorium; members may not pursue any activity impairing their independence."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBG §33(3) first sentence: only citizenship, voting eligibility and full-time exercise; no professional/expertise requirement for Direktorium members",
+      "quote": "Mitglieder des Direktoriums dürfen ihre Funktion nur hauptberuflich ausüben und können nur Personen sein, welche die österreichische Staatsbürgerschaft besitzen und vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: members must serve full-time, hold Austrian citizenship and not be excluded from voting for the National Council. These are eligibility conditions, not professional qualifications; read as 'No'. Contrast §22(3) for the Generalrat ('sollen leitende Persönlichkeiten des praktischen Wirtschaftslebens ... sein'). If the author counts eligibility conditions as qualification, score would be 1."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "NBG §33(2) (same procedure as governor)",
+      "quote": "Die Mitglieder des Direktoriums werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung erfolgt jeweils auf die Dauer von sechs Jahren; eine Wiederernennung ist zulässig.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same appointment rule as for the governor (Federal President on proposal of the Federal Government). 'Board' read as the Direktorium (Governing Board: governor, vice-governor, two members; §33(1)), which runs the bank (§32). The Generalrat (supervisory council, §§20-23) is appointed by the Federal Government for 5 years, reappointable, removable only for loss of conditions/serious misconduct; if the author codes the Generalrat instead, q8 would be 0.50."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "NBG §33(2)",
+      "quote": "Die Mitglieder des Direktoriums werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung erfolgt jeweils auf die Dauer von sechs Jahren; eine Wiederernennung ist zulässig.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Six-year term. 'Board' read as the Direktorium (Governing Board: governor, vice-governor, two members; §33(1)), which runs the bank (§32). The Generalrat (supervisory council, §§20-23) is appointed by the Federal Government for 5 years, reappointable, removable only for loss of conditions/serious misconduct; if the author codes the Generalrat instead, q8 would be 0.50."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "NBG §33(2)",
+      "quote": "Die Mitglieder des Direktoriums werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung erfolgt jeweils auf die Dauer von sechs Jahren; eine Wiederernennung ist zulässig.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment permitted. Generalrat members likewise reappointable (§23)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "NBG §33(4); for Generalrat §23 (same grounds)",
+      "quote": "Die Mitglieder des Direktoriums können aus ihrem Amt nur entlassen werden, wenn sie eine der Voraussetzungen für die Ausübung ihres Amtes (Abs. 3) nicht mehr erfüllen oder eine schwere Verfehlung begangen haben.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same grounds as governor; Generalrat: removable by the Federal Government only on the same non-policy grounds (§23)."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "NBG §33(3); for Generalrat §22(4)",
+      "quote": "Im aktiven Dienst des Bundes, eines Landes oder eines Organes der Europäischen Union stehende Personen sowie Mitglieder des Nationalrates, des Bundesrates, eines Landtages oder des Europäischen Parlaments, der Bundesregierung, einer Landesregierung oder der Europäischen Kommission können dem Direktorium nicht angehören.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same incompatibility rule as governor; §22(4) contains a parallel prohibition for the Generalrat."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBG §33(3) first sentence (eligibility conditions only)",
+      "quote": "Mitglieder des Direktoriums dürfen ihre Funktion nur hauptberuflich ausüben und können nur Personen sein, welche die österreichische Staatsbürgerschaft besitzen und vom Wahlrecht in den Nationalrat nicht ausgeschlossen sind.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P33/NOR40130231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "As for q6. Generalrat (§22(3)) has a soft 'should' qualification ('leitende Persönlichkeiten des praktischen Wirtschaftslebens, ferner Rechts- und Wirtschaftswissenschafter'); if the author codes the Generalrat, score could be 1."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms in NBG; checked §§20-24, 33-36",
+      "quote": "Scheidet ein Mitglied des Generalrates während seiner Funktionsperiode aus, hat die Bundesregierung ein neues Mitglied auf die Dauer von fünf Jahren zu ernennen.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P23/NOR40130228",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (§23): a replacement Generalrat member is appointed for a full five-year term — de facto staggering, not a staggering requirement. No such rule for the Direktorium. Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "NBG §40: State Commissioner appointed by the Finance Minister attends General Meeting and Generalrat with advisory vote; no government representative in the Direktorium",
+      "quote": "Der Bundesminister für Finanzen hat einen Staatskommissär und dessen Stellvertreter zu bestellen, die berechtigt sind, an den Generalversammlungen sowie den Sitzungen des Generalrates mit beratender Stimme teilzunehmen.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P40/NOR12056988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Finance Minister appoints a State Commissioner and deputy entitled to attend General Meetings and Generalrat sessions with an advisory (non-voting) vote. The Direktorium itself has no government member; if the author looks only at the Direktorium the score would be 1."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "NBG §2(2),(5): OeNB participates in the ESCB and acts per ECB guidelines; no instructions from governments (euro-area member; national law coded per H-4)",
+      "quote": "weder die Oesterreichische Nationalbank noch ein Mitglied ihrer Beschlußorgane darf hiebei Weisungen von Organen oder Einrichtungen der Europäischen Union, von Regierungen der Mitgliedstaaten der Europäischen Union oder von anderen Stellen einholen oder entgegennehmen.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A1P2/NOR40130220",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: neither the OeNB nor any member of its decision-making bodies may seek or take instructions from EU bodies, Member State governments or any other body. Monetary policy is formulated within the Eurosystem (ECB Governing Council, of which the governor is a member, §34(1)); government has no role. Per hypothesis H-4."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG §§47-49: monetary-policy operations under ECB general principles; no government role in setting rates (euro area, H-4)",
+      "quote": "Zur Erreichung der Ziele und Erfüllung der Aufgaben des ESZB ist die Oesterreichische Nationalbank berechtigt, gemäß den von der EZB aufgestellten allgemeinen Grundsätzen",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A10P47/NOR40130240",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: to achieve ESCB objectives the OeNB may, under general principles set by the ECB, conduct market and credit operations. Policy rates are set by the Eurosystem, not by government. Per hypothesis H-4."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "Banking supervision lies with the FMA (and ECB under SSM); OeNB performs on-site inspections, analyses and the supervisory database by assignment — BWG §79(3),(4); NBG §44b (financial-stability monitoring)",
+      "quote": "Die Oesterreichische Nationalbank hat ihr übertragene Prüfungen gemäß § 70 Abs. 1 Z 3 und § 70a Abs. 2, Gutachten im Rahmen der Bankaufsicht und Analysen gemäß Abs. 4a in eigener Verantwortung und im eigenen Namen durchzuführen.",
+      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40243474/NOR40243474.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (BWG §79(4)): the OeNB carries out inspections assigned to it, opinions in banking supervision and analyses on its own responsibility; the FMA must rely on them as far as possible. Supervisory decisions rest with the FMA, so supervision is shared. BWG is outside the central bank act — reading per H-3 is a hypothesis."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in NBG giving the OeNB a role in the government budget or debt; checked §§2, 7, 41-42, 44b",
+      "quote": "Gesetzentwürfe, die Bestimmungen von finanzmarktpolitischer Bedeutung enthalten oder sonst die Interessen der Oesterreichischen Nationalbank berühren, sind vor ihrer Einbringung in das gesetzgebende Organ der Oesterreichischen Nationalbank unter Einräumung einer angemessenen Frist zur Ermöglichung der Begutachtung zu übermitteln.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A1P7/NOR40203531",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (§7(3)): draft laws of financial-market relevance or affecting OeNB interests must be sent to the OeNB for comment before submission to Parliament. General consultation on legislation, not on the budget or public debt; read as no involvement (alternative 0.50 if the author treats it as a required technical opinion)."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "No provision on government override or conflict procedure in NBG; §2(2) defines price stability as the objective and §2(5) bars instructions",
+      "quote": "weder die Oesterreichische Nationalbank noch ein Mitglied ihrer Beschlußorgane darf hiebei Weisungen von Organen oder Einrichtungen der Europäischen Union, von Regierungen der Mitgliedstaaten der Europäischen Union oder von anderen Stellen einholen oder entgegennehmen.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A1P2/NOR40130220",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: no instructions may be sought or taken from governments. The law gives the government no override power; on its statutory objectives the central bank has the final word. Euro-area reading per H-4."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "NBG §2(2)",
+      "quote": "hat die Oesterreichische Nationalbank mit allen ihr zu Gebote stehenden Mitteln dahin zu wirken, das Ziel der Preisstabilität zu gewährleisten. Soweit dies ohne Beeinträchtigung des Ziels der Preisstabilität möglich ist, ist den volkswirtschaftlichen Anforderungen in Bezug auf Wirtschaftswachstum und Beschäftigungsentwicklung Rechnung zu tragen",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A1P2/NOR40130220",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the OeNB shall use all means to ensure price stability; growth and employment are taken into account only insofar as this does not impair price stability (lexicographic priority)."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "NBG §41(1) (cross-refers to Art. 123 TFEU) and §41(2); §42 second sentence",
+      "quote": "Überziehungs- und andere Kreditfazilitäten bei der Oesterreichischen Nationalbank für Organe oder Einrichtungen der Europäischen Union, für Zentralregierungen, regionale oder lokale Gebietskörperschaften oder für andere öffentlich-rechtliche Körperschaften, sonstige Einrichtungen des öffentlichen Rechts oder öffentliche Unternehmer der EU-Mitgliedstaaten sind gemäß Artikel 123 AEUV",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (§41(1)): overdraft and other credit facilities for EU bodies, central governments, regional/local authorities, other public bodies or public undertakings are prohibited under Art. 123 TFEU, as is direct purchase of their debt instruments. National article cross-refers to Art. 123 TFEU (H-4)."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "NBG §41(1) (direct purchase of debt prohibited) and §41(2) (no direct or indirect use of OeNB resources by Bund, Länder, municipalities)",
+      "quote": "Der Bund, die Länder und die Gemeinden dürfen auch sonst die Mittel der Oesterreichischen Nationalbank in keiner Weise, und zwar weder mittelbar noch unmittelbar, für ihre Zwecke in Anspruch nehmen, ohne daß sie den Gegenwert in Gold oder Devisen leisten.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (§41(2)): the Federal State, Länder and municipalities may not use OeNB resources in any way, directly or indirectly, without providing the equivalent in gold or foreign exchange. Secondary-market purchases of marketable securities are permitted in general terms by §47 Z 1 under ECB principles, with no explicit limit; if the author reads that as secondary purchases allowed without limits the score would be 0.50."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "NBG §41: lending to the public sector prohibited, so no financing conditions are set by the executive",
+      "quote": "Überziehungs- und andere Kreditfazilitäten bei der Oesterreichischen Nationalbank für Organe oder Einrichtungen der Europäischen Union, für Zentralregierungen, regionale oder lokale Gebietskörperschaften oder für andere öffentlich-rechtliche Körperschaften, sonstige Einrichtungen des öffentlichen Rechts oder öffentliche Unternehmer der EU-Mitgliedstaaten sind gemäß Artikel 123 AEUV",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition of lending coded as top score on the dependent lending items (no rule yet; to confirm in TRAIN). Gloss (§41(1)): overdraft and other credit facilities for EU bodies, central governments, regional/local authorities, other public bodies or public undertakings are prohibited under Art. 123 TFEU, as is direct purchase of their debt instruments. National article cross-refers to Art. 123 TFEU (H-4)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "NBG §41(1): prohibition covers central, regional and local governments, other public bodies and public undertakings; public credit institutions treated as private banks",
+      "quote": "Überziehungs- und andere Kreditfazilitäten bei der Oesterreichischen Nationalbank für Organe oder Einrichtungen der Europäischen Union, für Zentralregierungen, regionale oder lokale Gebietskörperschaften oder für andere öffentlich-rechtliche Körperschaften, sonstige Einrichtungen des öffentlichen Rechts oder öffentliche Unternehmer der EU-Mitgliedstaaten sind gemäß Artikel 123 AEUV",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition covers all public borrowers, coded as top score (to confirm in TRAIN). Note §83: the OeNB may discount ERP finance bills and finance ERP-Fund credits in secured form (transitional provision) — not scored as lending to government."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "NBG §41: lending to the public sector prohibited (no limit needed)",
+      "quote": "Überziehungs- und andere Kreditfazilitäten bei der Oesterreichischen Nationalbank für Organe oder Einrichtungen der Europäischen Union, für Zentralregierungen, regionale oder lokale Gebietskörperschaften oder für andere öffentlich-rechtliche Körperschaften, sonstige Einrichtungen des öffentlichen Rechts oder öffentliche Unternehmer der EU-Mitgliedstaaten sind gemäß Artikel 123 AEUV",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded as top score (to confirm in TRAIN). Gloss (§41(1)): overdraft and other credit facilities for EU bodies, central governments, regional/local authorities, other public bodies or public undertakings are prohibited under Art. 123 TFEU, as is direct purchase of their debt instruments. National article cross-refers to Art. 123 TFEU (H-4)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "NBG §41: lending to the public sector prohibited (no maturity clause needed)",
+      "quote": "Überziehungs- und andere Kreditfazilitäten bei der Oesterreichischen Nationalbank für Organe oder Einrichtungen der Europäischen Union, für Zentralregierungen, regionale oder lokale Gebietskörperschaften oder für andere öffentlich-rechtliche Körperschaften, sonstige Einrichtungen des öffentlichen Rechts oder öffentliche Unternehmer der EU-Mitgliedstaaten sind gemäß Artikel 123 AEUV",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded as top score rather than 'no mention of maturity' (0) — to confirm in TRAIN. Gloss (§41(1)): overdraft and other credit facilities for EU bodies, central governments, regional/local authorities, other public bodies or public undertakings are prohibited under Art. 123 TFEU, as is direct purchase of their debt instruments. National article cross-refers to Art. 123 TFEU (H-4)."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "NBG §41: lending to the public sector prohibited (no interest clause needed)",
+      "quote": "Überziehungs- und andere Kreditfazilitäten bei der Oesterreichischen Nationalbank für Organe oder Einrichtungen der Europäischen Union, für Zentralregierungen, regionale oder lokale Gebietskörperschaften oder für andere öffentlich-rechtliche Körperschaften, sonstige Einrichtungen des öffentlichen Rechts oder öffentliche Unternehmer der EU-Mitgliedstaaten sind gemäß Artikel 123 AEUV",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded as top score rather than 'not specified in law' — see H-Q7; to confirm in TRAIN. Gloss (§41(1)): overdraft and other credit facilities for EU bodies, central governments, regional/local authorities, other public bodies or public undertakings are prohibited under Art. 123 TFEU, as is direct purchase of their debt instruments. National article cross-refers to Art. 123 TFEU (H-4)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG §41(1): direct acquisition of public-sector debt instruments prohibited",
+      "quote": "ebenso verboten wie der unmittelbare Erwerb von Schuldtiteln von diesen Stellen durch die Oesterreichische Nationalbank.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A7P41/NOR40130235",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the direct purchase of debt instruments from these public bodies by the OeNB is equally prohibited."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in NBG on payment of the initial capital; §8 only states the amount and §78(2) mentions 'eingezahlte Grundkapital' on liquidation; checked §§8-9, 78",
+      "quote": "Das Grundkapital der Oesterreichischen Nationalbank beträgt zwölf Millionen Euro und ist in 150 000 Stück Stückaktien geteilt.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A2P8/NOR40130222",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (§8): share capital is EUR 12 million divided into 150,000 shares. Nothing on how/when it is paid. Silence -> 'No' per H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG §8",
+      "quote": "Das Grundkapital der Oesterreichischen Nationalbank beträgt zwölf Millionen Euro und ist in 150 000 Stück Stückaktien geteilt.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A2P8/NOR40130222",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: share capital is twelve million euro, divided into 150,000 no-par shares."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "No provision in NBG on capital maintenance or recapitalisation by the State; capital fixed by statute (§8); checked §§8-9, 67-69, 78",
+      "quote": "Das Grundkapital der Oesterreichischen Nationalbank beträgt zwölf Millionen Euro und ist in 150 000 Stück Stückaktien geteilt.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A2P8/NOR40130222",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Law silent on government capitalisation; capital is fixed in the Act, so any capital change needs an amendment. Coded 0.33 per H-2 silence logic (hypothesis). Not quasi-fiscal (H-5): §83 ERP financing is permissive ('kann'), not a mandate. Low certainty on this item."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in NBG for automatic recapitalisation; checked §§8-9, 67-69",
+      "quote": "Das Grundkapital der Oesterreichischen Nationalbank beträgt zwölf Millionen Euro und ist in 150 000 Stück Stückaktien geteilt.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A2P8/NOR40130222",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' per H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision in NBG on transfers from the Treasury; share capital is fixed by federal law (§8), so a capital transfer requires a legislative amendment",
+      "quote": "Das Grundkapital der Oesterreichischen Nationalbank beträgt zwölf Millionen Euro und ist in 150 000 Stück Stückaktien geteilt.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A2P8/NOR40130222",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Inference from §8 (capital set by statute); no explicit rule — hypothesis."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG §68a(1); §21(2) Z 4-5",
+      "quote": "Das Direktorium hat vor Beginn eines Geschäftsjahres eine Plankostenrechnung und einen Investitionsplan aufzustellen, die der Zustimmung des Generalrates bedürfen.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A12P68a/NOR40130253",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: before each financial year the Direktorium draws up a cost budget and investment plan requiring approval of the Generalrat (an organ of the bank). No government approval."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBG §16 Z 2 and §68(2): annual accounts approved by the General Meeting, whose sole shareholder is the Federal State, rights exercised by the Finance Minister (§9)",
+      "quote": "die Genehmigung des Jahresabschlusses und die Erteilung der Entlastung an den Generalrat und das Direktorium nach Anhörung des Berichtes der Rechnungsprüfer;",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A3P16/NOR40130225",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (§16 Z 2): the General Meeting approves the annual accounts and discharges the Generalrat and Direktorium. §9: sole shareholder is the Federal State, rights exercised by the Federal Minister of Finance. Adoption therefore involves the government as shareholder, not exclusively the bank's bodies. Alternative 1 if the General Meeting is treated as a bank organ."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "B-VG Art. 126b(2): Court of Audit (Rechnungshof) audits enterprises in which the Federal State holds at least 50% of capital — OeNB is wholly owned by the Bund (NBG §9). External auditor elected by the General Meeting (NBG §37(1))",
+      "quote": "Der Rechnungshof überprüft weiters die Gebarung von Unternehmungen, an denen der Bund allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern jedenfalls mit mindestens 50 vH des Stamm-, Grund- oder Eigenkapitals beteiligt ist",
+      "url": "https://ogd.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40110998/NOR40110998.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Court of Audit also audits the financial management of enterprises in which the Federal State holds at least 50% of the capital. Constitution read per H-3 (hypothesis). If the author codes only the NBG, the external auditor is elected by the General Meeting (= government as sole shareholder, §37(1)) -> 0.50."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "NBG §69(1)-(3)",
+      "quote": "Von dem verbleibenden Reingewinn erhält der Bund vorerst 90 vH, vom restlichen Teil des Reingewinnes erhält der Aktionär gemäß Beschluss der Generalversammlung eine Dividende bis 10 vH seines Anteils am Grundkapital. Der Rest ist gemäß Beschluss der Generalversammlung zu verwenden.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A12P69/NOR40167806",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: of the remaining net profit the Federal State first receives 90%; from the rest the shareholder receives, by General Meeting resolution, a dividend up to 10% of its share capital; the remainder is used as decided by the General Meeting."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.0,
+      "option": "Left to the discretion of the government",
+      "basis": "NBG §69(2)-(3): no general reserve fund rule; only a pension-reserve allocation (up to 10%); the residual after the 90% transfer is used as resolved by the General Meeting (sole shareholder = Federal State via Finance Minister, §9)",
+      "quote": "Der Rest ist gemäß Beschluss der Generalversammlung zu verwenden.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A12P69/NOR40167806",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the remainder is to be used as resolved by the General Meeting. Any allocation to general reserves comes out of this residual, decided by the shareholder (government). §69(2) pension-reserve allocation ('bis zu 10 vH') is a specific provision, not a general reserve. Alternatives 0.33/0.67 possible."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision in NBG for interim/advance profit payments; distribution decided by the General Meeting on the approved annual accounts (§16 Z 3, §69(3)); checked §§16, 67-69",
+      "quote": "die Beschlussfassung über die Verwendung des bilanzmäßigen Überschusses und Festsetzung des zu verteilenden Gewinnes;",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A3P16/NOR40130225",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (§16 Z 3): the General Meeting resolves on the use of the balance-sheet surplus and fixes the profit to be distributed — i.e., after year-end accounts. Silence on interim payments read as 'No' (H-2, to test)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "NBG §67(2): accounts drawn up under the ECB Governing Council's rules (Art. 26(4) ESCB Statute), which book unrealised gains to revaluation accounts; no explicit NBG clause on unrealised profits",
+      "quote": "Die Bilanz sowie die Gewinn- und Verlustrechnung sind unter Heranziehung der vom EZB-Rat gemäß Artikel 26 Abs. 4 des ESZB/EZB-Statutes erlassenen Vorschriften aufzustellen",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A12P67/NOR40171494",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the balance sheet and P&L are drawn up using the rules issued by the ECB Governing Council under Art. 26(4) ESCB Statute. Exclusion of unrealised gains follows from the ECB accounting rules by cross-reference (H-4); silence-based reading per H-2."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "NBG §32(5) (reports to the Finance Committee of the National Council at least twice a year); §44b(3) (reports to the Finance Minister); §68 (annual report to the General Meeting, i.e. the Finance Minister)",
+      "quote": "Der Gouverneur und der Vize-Gouverneur haben dem Finanzausschuß des Nationalrates unter Wahrung des Berufsgeheimnisses nach Artikel 38 ESZB/EZB-Statut mindestens zweimal pro Jahr über die erfolgten geld- und währungspolitischen Maßnahmen zu berichten.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A4P32/NOR12056978",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the governor and vice-governor must report to the Finance Committee of the National Council at least twice a year on monetary-policy measures taken. Executive receives the annual report (§68 via General Meeting) and financial-stability findings (§44b(3))."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "NBG §68(1) (annual accounts audited, submitted by 31 May); §37 (auditor = external audit firm with rotation; audit opinion per §274 UGB); §67(2)",
+      "quote": "Bis längstens 31. Mai des dem Geschäftsjahr folgenden Kalenderjahres hat das Direktorium einen Geschäftsbericht über das abgelaufene Geschäftsjahr sowie den um den Anhang erweiterten und von den Rechnungsprüfern geprüften Jahresabschluß dem Generalrat zur Genehmigung vorzulegen.",
+      "url": "https://www.ris.bka.gv.at/eli/bgbl/1984/50/A12P68/NOR40171495",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: by 31 May the Direktorium submits the annual report and the audited annual accounts with notes to the Generalrat. §37(1): auditor is an external audit firm subject to rotation. NBG does not state publication explicitly (§5(3) exempts from Firmenbuch registration); disclosure inferred."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

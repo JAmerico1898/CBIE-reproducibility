@@ -1,0 +1,521 @@
+{
+  "country": "Finland",
+  "iso_a3": "FIN",
+  "imf_country_code": 172,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Laki Suomen Pankista 214/1998 (Act on the Bank of Finland), consolidated (ajantasainen) text; last amendment pre-dates 2023 (latest bills listed HE 90/2021)",
+      "identifier": "214/1998",
+      "consolidated_url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Laki Finanssivalvonnasta 878/2008 (Act on the Financial Supervisory Authority), s.1",
+      "identifier": "878/2008",
+      "consolidated_url": "https://www.finlex.fi/fi/lainsaadanto/2008/878",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of Finland 731/1999 s.91 (English, in cbidata 2016 reprint 'BoFi Act 1998')",
+      "identifier": "731/1999",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/FI_CBLR_2016-12_BoFi%20Act%201998.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Finlex consolidated Act 214/1998 with list of amending bills (HE 6/1998 ... HE 90/2021)",
+        "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text; no amending act enacted in 2023-2026 per Finlex amendment list"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.75,
+      "option": "A council of the central bank board, executive branch, and legislative branch",
+      "basis": "Act 214/1998 s.13(1) (President of the Republic appoints the Chairman of the Board = Governor, s.13(2)); s.11(2)(1) (Parliamentary Supervisory Council, a governing body of the Bank elected by Parliament (s.9-10), makes the proposal to the Council of State)",
+      "quote": "pankkivaltuuston tehtävänä ... on: 1) tehdä valtioneuvostolle esitys johtokunnan puheenjohtajan viran täyttämisestä; ... Tasavallan presidentti nimittää johtokunnan puheenjohtajan seitsemän vuoden toimikaudeksi.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the PSC proposes to the Council of State the filling of the post of Board Chairman; the President of the Republic appoints the Chairman for seven years. Three-way process: Bank organ (PSC, composed of members elected by Parliament) + executive (Council of State/President). Alternative 0.00 (President alone, one member of executive) considered; chosen 0.75 because the nominating initiative lies with the Bank's parliamentary organ."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Act 214/1998 s.13(1): Governor (Chairman of the Board) appointed for seven-year term",
+      "quote": "Johtokuntaan kuuluu puheenjohtaja ja enintään viisi muuta jäsentä. Tasavallan presidentti nimittää johtokunnan puheenjohtajan seitsemän vuoden toimikaudeksi. Muut jäsenet nimittää pankkivaltuusto viiden vuoden toimikaudeksi.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: The Board has a Chairman and up to five other members. The President appoints the Chairman for a seven-year term; the PSC appoints the other members for five-year terms."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Act 214/1998 s.13(3): same person may be appointed Chairman of the Board for two terms",
+      "quote": "Sama henkilö voidaan nimittää johtokunnan jäseneksi enintään kolmeksi toimikaudeksi. Johtokunnan puheenjohtajaksi voidaan sama henkilö kuitenkin nimittää kahdeksi toimikaudeksi, vaikka hän on toiminut aikaisemmin johtokunnan jäsenenä.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a person may be appointed Board member for at most three terms; however the same person may be appointed Chairman for two terms even if previously a Board member. Governor limited to two terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Act 214/1998 s.16(1)",
+      "quote": "Tasavallan presidentti voi erottaa johtokunnan puheenjohtajan ja pankkivaltuusto johtokunnan muun jäsenen ainoastaan, jos hän ei enää täytä niitä vaatimuksia, joita hänen tehtävänsä edellyttävät, tai jos hän on syyllistynyt vakavaan rikkomukseen.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the President may dismiss the Chairman, and the PSC another Board member, only if he/she no longer fulfils the conditions required for the duties or has been guilty of serious misconduct (mirrors ESCB Statute art. 14.2)."
+    },
+    "cbie_board_q5": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Act 214/1998 s.17(1),(3): Board members (incl. Governor) may not hold any secondary occupation, defined to include a public office ('virka'), unless the PSC grants a permit",
+      "quote": "Johtokunnan jäsen ei saa ottaa vastaan eikä pitää sivutointa, ellei pankkivaltuusto hakemuksesta myönnä hänelle siihen lupaa.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a Board member may neither accept nor hold a secondary occupation unless the PSC on application grants a permit. Not an absolute prohibition: permit possible, but granted by the Bank's Parliamentary Supervisory Council, not the executive. Nearest option chosen is 0.50; alternative 1.00 (prohibited by law, since government cannot authorise) considered. Also s.10(2): a PSC member must resign if appointed to the Council of State."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act 214/1998 s.13(1): eligibility criteria apply to every Board member post, Governor included",
+      "quote": "Kelpoisuusvaatimuksena johtokunnan jäsenen virkaan on virkaan soveltuva ylempi korkeakoulututkinto ja hyvä perehtyneisyys rahatalouteen tai rahoitustoimintaan sekä käytännössä osoitettu johtamistaito ja johtamiskokemus.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: eligibility requires an appropriate higher academic degree, good knowledge of monetary economy or financial operations, and proven management skills and experience."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "Act 214/1998 s.13(1): other Board members appointed by the Parliamentary Supervisory Council, which s.9 makes one of the Bank's governing bodies",
+      "quote": "Johtokuntaan kuuluu puheenjohtaja ja enintään viisi muuta jäsentä. Tasavallan presidentti nimittää johtokunnan puheenjohtajan seitsemän vuoden toimikaudeksi. Muut jäsenet nimittää pankkivaltuusto viiden vuoden toimikaudeksi.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: other Board members appointed by the PSC for five-year terms. The PSC is a governing body of the Bank (s.9 'Suomen Pankin toimielimiä ovat pankkivaltuusto ja johtokunta') but its nine members are elected by Parliament (s.10); alternative 0.50 (legislative branch) considered."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Act 214/1998 s.13(1): other Board members five-year term",
+      "quote": "Johtokuntaan kuuluu puheenjohtaja ja enintään viisi muuta jäsentä. Tasavallan presidentti nimittää johtokunnan puheenjohtajan seitsemän vuoden toimikaudeksi. Muut jäsenet nimittää pankkivaltuusto viiden vuoden toimikaudeksi.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: other members appointed by the PSC for five-year terms."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Act 214/1998 s.13(3): Board member may be appointed for at most three terms",
+      "quote": "Sama henkilö voidaan nimittää johtokunnan jäseneksi enintään kolmeksi toimikaudeksi. Johtokunnan puheenjohtajaksi voidaan sama henkilö kuitenkin nimittää kahdeksi toimikaudeksi, vaikka hän on toiminut aikaisemmin johtokunnan jäsenenä.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: maximum three terms for a Board member. Reappointment is capped (not unlimited) but the cap (three terms) exceeds the codebook's 'two consecutive terms'; nearest option 0.50 chosen, alternative 0.00 ('Yes') considered."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Act 214/1998 s.16(1): PSC may dismiss another Board member only on the two non-policy grounds",
+      "quote": "Tasavallan presidentti voi erottaa johtokunnan puheenjohtajan ja pankkivaltuusto johtokunnan muun jäsenen ainoastaan, jos hän ei enää täytä niitä vaatimuksia, joita hänen tehtävänsä edellyttävät, tai jos hän on syyllistynyt vakavaan rikkomukseen.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: dismissal of other members only if they no longer fulfil the requirements or are guilty of serious misconduct; appeal to administrative court (s.16(2))."
+    },
+    "cbie_board_q11": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Act 214/1998 s.17(1),(3): permit of the PSC required for any secondary occupation including public office",
+      "quote": "Johtokunnan jäsen ei saa ottaa vastaan eikä pitää sivutointa, ellei pankkivaltuusto hakemuksesta myönnä hänelle siihen lupaa.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: same rule as for the Governor; authorising body is the PSC, not the executive. Coded consistently with cbie_board_q5; alternative 1.00 considered."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act 214/1998 s.13(1)",
+      "quote": "Kelpoisuusvaatimuksena johtokunnan jäsenen virkaan on virkaan soveltuva ylempi korkeakoulututkinto ja hyvä perehtyneisyys rahatalouteen tai rahoitustoimintaan sekä käytännössä osoitettu johtamistaito ja johtamiskokemus.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: same eligibility criteria for all Board members."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms in Act 214/1998; checked ss.9-17 (terms set individually: 7 years Chairman, 5 years members)",
+      "quote": "",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence coded 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act 214/1998 s.13(1) Board composition (Chairman + up to five members appointed by President/PSC, no ex officio government member); s.10(2) PSC member must resign if appointed to the Council of State",
+      "quote": "Pankkivaltuutettu on velvollinen eroamaan, jos hänet kutsutaan valtioneuvoston jäseneksi tai nimitetään johtokunnan jäseneksi",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a PSC member must resign if appointed a member of the Council of State (government) or of the Board. No government representative sits on either governing body."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Act 214/1998 s.3(1) (BoF implements monetary policy defined by the ECB Governing Council); s.4(1) (no instructions from anyone other than the ECB)",
+      "quote": "Suomen Pankin tehtävänä on toteuttaa osaltaan Euroopan keskuspankin neuvoston määrittelemää rahapolitiikkaa.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank's task is to contribute to implementing the monetary policy defined by the ECB Governing Council. Government has no role; policy formulated within the Eurosystem. Euro-area: national law coded per hypothesis H-4."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act 214/1998 s.3(1), s.4(1): monetary policy (incl. policy rates) set within ESCB, no government instructions",
+      "quote": "Hoitaessaan Euroopan keskuspankkijärjestelmän tehtäviä Suomen Pankki tai sen toimielimen jäsen ei saa pyytää tai ottaa vastaan toimintaansa koskevia määräyksiä muulta kuin Euroopan keskuspankilta.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: when performing ESCB tasks, neither the BoF nor members of its bodies may seek or take instructions from anyone other than the ECB. Euro-area: national law coded per hypothesis H-4."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "Act 878/2008 on the Financial Supervisory Authority s.1(2): FIN-FSA operates in connection with the Bank of Finland; Act 214/1998 s.14(1) carves FIN-FSA matters out of the Board's remit",
+      "quote": "Finanssivalvonta toimii Suomen Pankin yhteydessä. Sitä koskevien asioiden käsittely valtioneuvostossa kuuluu valtiovarainministeriölle.",
+      "url": "https://www.finlex.fi/fi/lainsaadanto/2008/878",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the FIN-FSA operates in connection with the Bank of Finland; matters concerning it are handled in government by the Ministry of Finance. Supervision lies with an authority housed in, but separate from, the central bank (and with the ECB under the SSM for significant banks). Act 878/2008 text read is the current consolidated version; s.1 wording unchanged since 2009 enactment (not verified against a 2023 snapshot)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in Act 214/1998 giving the Bank a role in the government budget or debt; checked ss.3-5, 11, 26-27",
+      "quote": "",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence coded 'No involvement' per H-2. s.4(2) only a general duty to cooperate with the Council of State as necessary."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Act 214/1998 s.4(1) (no instructions except from ECB) and s.2 (price stability primary objective); no government override procedure",
+      "quote": "Hoitaessaan Euroopan keskuspankkijärjestelmän tehtäviä Suomen Pankki tai sen toimielimen jäsen ei saa pyytää tai ottaa vastaan toimintaansa koskevia määräyksiä muulta kuin Euroopan keskuspankilta.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No conflict-resolution procedure exists; the government cannot instruct the Bank on ESCB tasks. Coded 1.00 by the independence clause. Euro-area: national law coded per hypothesis H-4."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Act 214/1998 s.2(1)-(2)",
+      "quote": "Suomen Pankin ensisijaisena tavoitteena on perustamissopimuksen mukaisesti pitää yllä hintavakautta.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in accordance with the Treaty, the primary objective of the Bank of Finland is to maintain price stability; other economic-policy objectives supported without prejudice to it."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Act 214/1998 s.6(1)",
+      "quote": "Suomen Pankki ei saa antaa luottoa Euroopan unionin toimielimille tai laitoksille, Euroopan unionin jäsenvaltiolle, sen alueelliselle, paikalliselle tai muulle viranomaiselle taikka muulle julkisyhteisölle.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank may not grant credit to EU institutions, EU Member States, their regional, local or other authorities, or other public entities."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Act 214/1998 s.6(1)-(2): credit and subscription of public debt instruments prohibited",
+      "quote": "Suomen Pankki ei myöskään saa merkitä 1 momentissa tarkoitettujen yhteisöjen liikkeeseen laskemia velkasitoumuksia.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: nor may the Bank subscribe debt instruments issued by those entities. Secondary-market purchases are not addressed in the national act (s.5 general power to trade securities); coded 'Not allowed' since all direct lending/primary subscription is prohibited. Alternative 0.50/0.75 (secondary market) considered."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Act 214/1998 s.6: lending to government prohibited, so no financing terms are set by government",
+      "quote": "Suomen Pankki ei saa antaa luottoa Euroopan unionin toimielimille tai laitoksille, Euroopan unionin jäsenvaltiolle, sen alueelliselle, paikalliselle tai muulle viranomaiselle taikka muulle julkisyhteisölle.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending prohibited; coded at the most independent option (convention for prohibition, to confirm in TRAIN)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Act 214/1998 s.6(1),(3): prohibition extends to all public entities and to companies controlled by them (except credit institutions)",
+      "quote": "Mitä 1 ja 2 momentissa säädetään, koskee luottolaitoksia lukuun ottamatta myös yrityksiä, joissa 1 momentissa tarkoitetulla julkisyhteisöllä on määräysvalta.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the prohibition also applies to companies controlled by public entities, except credit institutions. No public borrower allowed; coded at the most independent option (convention for prohibition, to confirm in TRAIN)."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Act 214/1998 s.6: lending prohibited, limit is zero",
+      "quote": "Suomen Pankki ei saa antaa luottoa Euroopan unionin toimielimille tai laitoksille, Euroopan unionin jäsenvaltiolle, sen alueelliselle, paikalliselle tai muulle viranomaiselle taikka muulle julkisyhteisölle.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded at the most independent option (convention, to confirm in TRAIN)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Act 214/1998 s.6: advances prohibited, no maturity applicable",
+      "quote": "Suomen Pankki ei saa antaa luottoa Euroopan unionin toimielimille tai laitoksille, Euroopan unionin jäsenvaltiolle, sen alueelliselle, paikalliselle tai muulle viranomaiselle taikka muulle julkisyhteisölle.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded at the most independent option (convention, to confirm in TRAIN)."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Act 214/1998 s.6: advances prohibited, no interest clause applicable",
+      "quote": "Suomen Pankki ei saa antaa luottoa Euroopan unionin toimielimille tai laitoksille, Euroopan unionin jäsenvaltiolle, sen alueelliselle, paikalliselle tai muulle viranomaiselle taikka muulle julkisyhteisölle.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded at the most independent option; five-level scale (H-Q7) not used."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act 214/1998 s.6(2)",
+      "quote": "Suomen Pankki ei myöskään saa merkitä 1 momentissa tarkoitettujen yhteisöjen liikkeeseen laskemia velkasitoumuksia.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank may not subscribe (primary market) debt instruments issued by public entities."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on payment of initial capital in Act 214/1998; s.8 only states the Bank has primary capital and a reserve fund",
+      "quote": "Suomen Pankilla on kantarahasto ja vararahasto. Vararahastoa voidaan käyttää kantarahaston korotukseen tai alijäämän kattamiseen siten kuin 21 §:ssä säädetään.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank has primary capital and a reserve fund; the reserve fund may be used to increase primary capital or cover a deficit as per s.21. No payment provisions."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Act 214/1998 s.8: capital not quantified",
+      "quote": "Suomen Pankilla on kantarahasto ja vararahasto. Vararahastoa voidaan käyttää kantarahaston korotukseen tai alijäämän kattamiseen siten kuin 21 §:ssä säädetään.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No amount stated for the primary capital."
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "Constitution of Finland (731/1999) s.91(1): the Bank operates under the guarantee of Parliament; Act 214/1998 s.8, s.21(3) losses covered from reserve fund",
+      "quote": "The Bank of Finland operates under the guarantee and supervision of the Parliament, as laid down by law.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/FI_CBLR_2016-12_BoFi%20Act%201998.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Constitution s.91 read in the English translation in the cbidata 2016 reprint (Finnish original: 'Suomen Pankki toimii eduskunnan takuulla ja valvonnassa'). State (Parliament) guarantee read as obligation to maintain capital integrity; alternative 0.33 (silence on capitalisation) considered. Constitution included per H-3."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalisation in Act 214/1998; checked ss.8, 21; s.21(3) losses beyond reserve fund may be left uncovered",
+      "quote": "Siltä osin kuin vararahasto ei riitä, tappio voidaan jättää kattamatta toistaiseksi.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: to the extent the reserve fund is insufficient, the loss may be left uncovered for the time being. No automatic capital contribution."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision in Act 214/1998 on treasury transfers to the Bank; checked ss.8, 21. Bank operates under Parliament's guarantee (Constitution s.91), so any transfer would require Parliament",
+      "quote": "",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence per H-2; inferred from parliamentary guarantee. Alternative 1.00 considered."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "No provision in Act 214/1998 for government approval of the Bank's budget; s.14(1)-(2) Board responsible for administration; s.11 PSC tasks list no budget approval by government",
+      "quote": "Pankin toiminta on järjestettävä tehokkaalla ja taloudellisella tavalla.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank's activities shall be organised efficiently and economically. Budget decided within the Bank's own bodies; silence on government role per H-2."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act 214/1998 s.11(1)(1)-(3), s.19(3): Board draws up accounts; PSC (a Bank governing body) confirms balance sheet and P&L",
+      "quote": "päättää tilintarkastajien lausunnon perusteella pankin tuloslaskelman ja taseen vahvistamisesta;",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: PSC decides, on the basis of the auditors' report, on confirming the Bank's profit and loss account and balance sheet."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "Act 214/1998 s.18 (Parliament elects five auditors, at least two KHT/JHT certified), s.22 (audit by Parliament-elected auditors; ESCB external auditors per Statute)",
+      "quote": "Eduskunta valitsee Suomen Pankin tilinpäätöstä ja kirjanpitoa sekä hallintoa tarkastamaan viisi tilintarkastajaa ja kullekin heistä yhden varajäsenen.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Parliament elects five auditors (and deputies) to audit the Bank's accounts and administration. Not the state audit office (VTV), but auditors chosen by a state organ (Parliament); nearest option 0.50. Alternatives 1.00 / 0.00 considered."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Act 214/1998 s.21(2)",
+      "quote": "Suomen Pankin voitosta, sen jälkeen kun Euroopan keskuspankkijärjestelmässä kertyvä rahoitustulo on tilinpäätöksessä otettu huomioon, käytetään puolet vararahaston kartuttamiseen. Muu osa ylijäämästä siirretään käytettäväksi valtion tarpeisiin.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: half of the profit, after ESCB monetary income, goes to the reserve fund; the rest is transferred for the needs of the State; PSC may decide otherwise for financial-condition reasons; Parliament decides use of the State's share."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Act 214/1998 s.21(2): fixed 50% to reserve fund; PSC may deviate",
+      "quote": "Pankkivaltuusto voi päättää voiton käyttämisestä toisin, jos se pankin taloudellisen aseman tai vararahaston suuruuden vuoksi on perusteltua.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the PSC may decide on other use of profit if justified by the Bank's financial position or size of the reserve fund. Statutory rule (half) dominant; discretion lies with a Bank organ, not government. Alternative 0.67 considered."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim profit payments in Act 214/1998; s.11(1)(3) and s.21: profit distributed only on PSC decision after annual accounts",
+      "quote": "päättää johtokunnan esityksestä pankin tilikauden tulosta koskevista toimenpiteistä;",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: PSC decides, on proposal of the Board, on measures concerning the Bank's result for the financial year. Silence read as 'No' given year-end distribution mechanism (H-2 test case)."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision in Act 214/1998 excluding unrealised profits from distributable profit; s.20(2) only permits provisions for exchange-rate/market-price variations",
+      "quote": "Tilinpäätöksessä voidaan tehdä varauksia, jos se pankin rahastojen reaaliarvon turvaamiseksi taikka valuuttakurssien tai arvopaperien markkinahintojen muutoksista aiheutuvien tuloksen vaihtelujen tasaamiseksi on tarpeen.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: provisions may be made to safeguard real value of funds or smooth result variations from exchange rates/market prices. Permissive, not an exclusion of unrealised gains; silence read as 'Yes' per H-2 test. ESCB accounting guideline not in national law. Alternative 1.00 considered."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Act 214/1998 s.11(1)(4)-(5) (annual report to Parliament; reports on monetary policy as necessary); s.14(4) Board reports regularly to PSC; s.27 information to parliamentary committee",
+      "quote": "antaa eduskunnalle vuosittain kertomus pankin toiminnasta ja hallinnosta sekä pankkivaltuuston käsittelemistä tärkeimmistä asioista;",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: PSC reports annually to Parliament on the Bank's activities and administration. Accountability is to Parliament (not the executive); top option chosen as reporting to legislature at least annually. Alternative 0.75/0.25 considered."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Act 214/1998 s.19(2) (accounts published by end April; balance sheet monthly), s.18, s.22 (audit incl. ESCB independent external auditors approved by EU Council)",
+      "quote": "Tilinpäätös, joka käsittää taseen, tuloslaskelman ja niiden liitetiedot sekä toimintakertomuksen, on laadittava helmikuun loppuun mennessä ja julkaistava huhtikuun loppuun mennessä.",
+      "url": "https://www.finlex.fi/fi/laki/ajantasa/1998/19980214",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: annual accounts (balance sheet, P&L, notes, annual report) drawn up by end-February and published by end-April. Audited by Parliament-elected auditors (min. two certified KHT/JHT) and by EU-Council-approved independent external auditors (s.22(4))."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

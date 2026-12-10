@@ -1,0 +1,515 @@
+{
+  "country": "Germany",
+  "iso_a3": "DEU",
+  "imf_country_code": 134,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Gesetz über die Deutsche Bundesbank (BBankG), Neufassung 22.10.1992, zuletzt geändert 19.7.2024 (only §31 changed since 2013)",
+      "identifier": "BGBl. I 1992 S. 1782",
+      "consolidated_url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Kreditwesengesetz (KWG) §7",
+      "identifier": "KWG",
+      "consolidated_url": "https://www.gesetze-im-internet.de/kredwg/__7.html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "buzer.de change log BBankG",
+        "url": "https://www.buzer.de/gesetz/866/l.htm",
+        "accessed": "2026-10-29",
+        "result": "no change to coded provisions; amendments 2020, 2021, 2024 touch §31 only"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G1-1.",
+      "quote": "Die Mitglieder des Vorstands werden vom Bundespräsidenten bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National text not coded (block rule): BBankG §7(3) — Vorstand members appointed by the Federal President on proposal of the Federal Government/Bundesrat."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G1-1.",
+      "quote": "Die Mitglieder werden für acht Jahre, ausnahmsweise auch für kürzere Zeit, mindestens jedoch für fünf Jahre bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National §7(3): eight years, exceptionally shorter, at least five (block value applies)."
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G1-1. No provision on reappointment in BBankG (checked §7).",
+      "quote": "Die Mitglieder werden für acht Jahre, ausnahmsweise auch für kürzere Zeit, mindestens jedoch für fünf Jahre bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "BBankG silent on reappointment; block value applies."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G1-1. No provision on dismissal in BBankG (checked §§7, 12, 38).",
+      "quote": "Die Mitglieder des Vorstands werden vom Bundespräsidenten bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "BBankG silent on dismissal (R-G1-1 names DEU); ESCB template value."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G2-1. No provision on other offices in BBankG (checked §7).",
+      "quote": "Die Mitglieder des Vorstands werden vom Bundespräsidenten bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G2-1; national §7(2) also sets a qualification requirement.",
+      "quote": "Die Mitglieder des Vorstands müssen besondere fachliche Eignung besitzen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§7(2): Vorstand members must have special professional aptitude."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G2-1.",
+      "quote": "Die Mitglieder des Vorstands werden vom Bundespräsidenten bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National §7(3): Federal President appoints on proposal of Federal Government / Bundesrat; not coded (block)."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G2-1.",
+      "quote": "Die Mitglieder werden für acht Jahre, ausnahmsweise auch für kürzere Zeit, mindestens jedoch für fünf Jahre bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National §7(3): eight years (min. five)."
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G2-1. No provision on reappointment in BBankG (checked §7).",
+      "quote": "Die Mitglieder werden für acht Jahre, ausnahmsweise auch für kürzere Zeit, mindestens jedoch für fünf Jahre bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G3-1. No provision on dismissal in BBankG (checked §7).",
+      "quote": "Die Mitglieder des Vorstands werden vom Bundespräsidenten bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G3-1. No provision on other offices in BBankG (checked §7).",
+      "quote": "Die Mitglieder des Vorstands werden vom Bundespräsidenten bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G3-1; national §7(2) applies to all Vorstand members.",
+      "quote": "Die Mitglieder des Vorstands müssen besondere fachliche Eignung besitzen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G3-1. No standing staggering rule in BBankG (checked §7).",
+      "quote": "Die Mitglieder werden für acht Jahre, ausnahmsweise auch für kürzere Zeit, mindestens jedoch für fünf Jahre bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G3-1. Vorstand = President, Vice-President and four members (§7(2)); no government member.",
+      "quote": "Der Vorstand besteht aus dem Präsidenten und dem Vizepräsidenten und vier weiteren Mitgliedern.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§13(2): government 'soll' invite the President to its deliberations — not a government seat on the board."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, H-4 v2 verdict (Eurosystem counts as central bank alone).",
+      "quote": "Die Deutsche Bundesbank ist als Zentralbank der Bundesrepublik Deutschland integraler Bestandteil des Europäischen Systems der Zentralbanken.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "BBankG §12: independent of federal government instructions; no override."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Not blocked; national law. BBankG §3: the Bundesbank, as integral part of the ESCB, takes part in its tasks; policy rates are set within the Eurosystem, no government role. By analogy with H-4 v2 (Eurosystem = central bank).",
+      "quote": "Die Deutsche Bundesbank ist als Zentralbank der Bundesrepublik Deutschland integraler Bestandteil des Europäischen Systems der Zentralbanken.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No rate-setting role for the federal government in BBankG; H-2 table II.2 'no evidence' — medium."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "Not blocked; R-G4-3: separate national agency (BaFin) is the supervisor, Bundesbank conducts ongoing monitoring in cooperation; ECB/SSM counts as CB supervision → 0.50.",
+      "quote": "Die Bundesanstalt und die Deutsche Bundesbank arbeiten nach Maßgabe dieses Gesetzes zusammen. Unbeschadet weiterer gesetzlicher Maßgaben umfasst die Zusammenarbeit die laufende Überwachung der Institute durch die Deutsche Bundesbank.",
+      "url": "https://www.gesetze-im-internet.de/kredwg/__7.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "KWG §7(1): BaFin and Bundesbank cooperate; Bundesbank does ongoing monitoring; §7(2) Bundesbank must follow BaFin guidelines. R-G4-3 lists DEU among separate-agency NCBs."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "Not blocked; R-G4-5: advice on monetary matters only, no approval of budget/debt → 0.00.",
+      "quote": "Die Deutsche Bundesbank hat die Bundesregierung in Angelegenheiten von wesentlicher währungspolitischer Bedeutung zu beraten und ihr auf Verlangen Auskunft zu geben.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§13(1): Bundesbank advises the Federal Government on matters of major monetary-policy significance."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Not blocked; R-G4-7: no conflict clause; bank independent of government instructions; H-2 table II.5 → 1.00.",
+      "quote": "Die Deutsche Bundesbank ist bei der Ausübung der Befugnisse, die ihr nach diesem Gesetz zustehen, von Weisungen der Bundesregierung unabhängig.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§12 sentence 1: independent of federal government instructions; no override procedure in BBankG."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Not blocked; objectives article §3: primary objective price stability. R-G4-11: support of EU/general economic policy without prejudice does not lower euro-area NCBs.",
+      "quote": "Sie wirkt an der Erfüllung seiner Aufgaben mit dem vorrangigen Ziel mit, die Preisstabilität zu gewährleisten",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§12 s.2 adds support of the federal government's general economic policy only as far as compatible with the ESCB task — outside the objectives article and subordinate; cf. ROU 0.75 (R-G4-11), but euro-area support clauses keep 1.00. Payment-system stability in §3 is a task, not an objective."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending).",
+      "quote": "dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§20: with public administrations only §19 Nr. 2–7 business (no loans); intraday overdrafts only — not an advance (IV.1 coding note)."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending).",
+      "quote": "am offenen Markt Forderungen, börsengängige Wertpapiere und Edelmetalle endgültig (per Kasse oder Termin) oder im Rahmen von Rückkaufsvereinbarungen kaufen oder verkaufen",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§19 Nr.1 open-market purchases with credit institutions/market participants; cascade wins."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending).",
+      "quote": "dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending).",
+      "quote": "dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending).",
+      "quote": "dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending).",
+      "quote": "dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending). R-G5-15.",
+      "quote": "dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Euro-area block value; R-G5-4 prohibition cascade (Treaty art. 123); H-2 table IV.1 names DEU (enumerated powers exclude government lending).",
+      "quote": "am offenen Markt Forderungen, börsengängige Wertpapiere und Edelmetalle endgültig (per Kasse oder Termin) oder im Rahmen von Rückkaufsvereinbarungen kaufen oder verkaufen",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Not blocked; R-G6-1: act sets up the bank's capital (amount and state ownership) → 1.00.",
+      "quote": "Ihr Grundkapital im Betrage von 2,5 Milliarden Euro steht dem Bund zu.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§2: share capital EUR 2.5bn belongs to the Federation."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Not blocked; capital quantified at EUR 2.5bn (§2).",
+      "quote": "Ihr Grundkapital im Betrage von 2,5 Milliarden Euro steht dem Bund zu.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G6-4. No provision on capital maintenance by government in BBankG (checked §§2, 26, 27).",
+      "quote": "Ihr Grundkapital im Betrage von 2,5 Milliarden Euro steht dem Bund zu.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G6-4. No provision on recapitalisation in BBankG.",
+      "quote": "Ihr Grundkapital im Betrage von 2,5 Milliarden Euro steht dem Bund zu.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G6-4. No provision on treasury transfers in BBankG.",
+      "quote": "Ihr Grundkapital im Betrage von 2,5 Milliarden Euro steht dem Bund zu.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Block value applies."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Not blocked; R-G6-8: the bank itself draws up its cost plan and investment plan before the year; only transmitted to MoF and Federal Court of Audit (§26(5)), no approval.",
+      "quote": "Vor Beginn eines Geschäftsjahres stellt die Deutsche Bundesbank eine Plankostenrechnung und einen Investitionsplan auf.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§26(4); §26(5) transmission to BMF/BRH, no approval. Explicit budget clause, so OC-4 carry-forward does not arise."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G7-1.",
+      "quote": "Der Vorstand hat sobald wie möglich den Jahresabschluß aufzustellen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§26(3): Vorstand draws up the accounts; no external approval."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G7-1.",
+      "quote": "Der Abschluss ist durch einen oder mehrere vom Vorstand im Einvernehmen mit dem Bundesrechnungshof bestellte Wirtschaftsprüfer zu prüfen und alsdann zu veröffentlichen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§26(3): auditors appointed by the Vorstand in agreement with the Bundesrechnungshof, which also audits on that basis — not coded (block)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G7-1.",
+      "quote": "Der Reingewinn ist in nachstehender Reihenfolge zu verwenden: 1.zwanzig vom Hundert des Gewinns, jedoch mindestens zweihundertfünfzig Millionen Euro, sind einer gesetzlichen Rücklage, soweit sie den Betrag von 2,5 Milliarden Euro unterschreitet, bis zu ihrer Auffüllung zuzuführen",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§27 statutory waterfall; matches block value."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G7-1.",
+      "quote": "Der Reingewinn ist in nachstehender Reihenfolge zu verwenden: 1.zwanzig vom Hundert des Gewinns, jedoch mindestens zweihundertfünfzig Millionen Euro, sind einer gesetzlichen Rücklage, soweit sie den Betrag von 2,5 Milliarden Euro unterschreitet, bis zu ihrer Auffüllung zuzuführen",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§27 Nr.1: 20% (min. EUR 250m) to legal reserve until EUR 2.5bn; matches block value."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Not blocked; R-G7-11: no provision for partial payments based on an estimate (checked §§26, 27); only the year-end residual is paid to the Federation.",
+      "quote": "2.der Restbetrag ist an den Bund abzuführen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Not blocked; R-G7-12: no express inclusion of unrealised gains; valuation under HGB rules for corporations.",
+      "quote": "Soweit sich aus Satz 2 keine Abweichungen ergeben, sind für die Wertansätze die Vorschriften des Handelsgesetzbuchs für Kapitalgesellschaften entsprechend anzuwenden.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§26(2)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Not blocked; R-G4-12: annual accounts and plan/actual analysis transmitted to the Finance Ministry and the Bundestag each year.",
+      "quote": "Der Deutsche Bundestag erhält den Jahresabschluss, die Plan/Ist-Analyse und die Prüfungsberichte des Wirtschaftsprüfers.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§26(5); also §13(1) advice/information to the Federal Government on request. No separate annual-report clause in BBankG."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Euro-area block value (DEU, founder, block from 1998); conventions.md Euro-area block values, R-G4-14.",
+      "quote": "Der Abschluss ist durch einen oder mehrere vom Vorstand im Einvernehmen mit dem Bundesrechnungshof bestellte Wirtschaftsprüfer zu prüfen und alsdann zu veröffentlichen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§26(3): audited by external Wirtschaftsprüfer then published."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

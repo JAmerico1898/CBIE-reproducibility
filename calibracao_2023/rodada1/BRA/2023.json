@@ -1,0 +1,545 @@
+{
+  "country": "Brazil",
+  "iso_a3": "BRA",
+  "imf_country_code": 223,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Lei Complementar nº 179, de 24 de fevereiro de 2021 (autonomia do BCB)",
+      "identifier": "LC 179/2021",
+      "consolidated_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Lei nº 4.595, de 31 de dezembro de 1964 (compilada)",
+      "identifier": "Lei 4.595/1964",
+      "consolidated_url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constituição da República Federativa do Brasil de 1988 (arts. 52 III d, 164)",
+      "identifier": "CF/1988",
+      "consolidated_url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Lei Complementar nº 101, de 4 de maio de 2000 (LRF; arts. 5 §6, 7, 9 §5, 28, 39)",
+      "identifier": "LC 101/2000",
+      "consolidated_url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Lei nº 13.820, de 2 de maio de 2019 (relações financeiras União-BCB)",
+      "identifier": "Lei 13.820/2019",
+      "consolidated_url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13820.htm",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Lei nº 9.069, de 29 de junho de 1995 (art. 8, composição do CMN)",
+      "identifier": "Lei 9.069/1995",
+      "consolidated_url": "https://www.planalto.gov.br/ccivil_03/leis/l9069.htm",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Planalto consolidated texts (LC 179/2021, Lei 4.595/1964, CF art. 164, LC 101/2000, Lei 13.820/2019)",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+        "accessed": "2026-10-29",
+        "result": "TRAIN blind coding of law in force in 2023"
+      },
+      {
+        "source": "cbidata.org BR_CBLA_2019-05 PDF (confirms the author's catalog entry for 2019-05 is Lei 13.820/2019)",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/BR_CBLA_2019-05_Lei%204595%20de%201964%20(POR).pdf",
+        "accessed": "2026-10-29",
+        "result": "legislation PDF only"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "LC 179/2021 art. 4 caput; Constitution art. 52, III, d",
+      "quote": "O Presidente e os Diretores do Banco Central do Brasil serão indicados pelo Presidente da República e por ele nomeados, após aprovação de seus nomes pelo Senado Federal.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "President of the Republic nominates and appoints after Senate approval (also Constitution art. 52, III, d). Executive nominates, legislature confirms; no central bank involvement, so 0.75 excluded. Chose the legislative option because a separate body (Senate) must approve; alternative reading is 0.00 (appointment by one member of the executive). Hypothesis; check vs benchmark."
+    },
+    "cbie_board_q2": {
+      "score": 0.25,
+      "option": "Equal to 4 years",
+      "basis": "LC 179/2021 art. 4 §1",
+      "quote": "O mandato do Presidente do Banco Central do Brasil terá duração de 4 (quatro) anos, com início no dia 1º de janeiro do terceiro ano de mandato do Presidente da República.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor's term is 4 years."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "LC 179/2021 art. 4 §3",
+      "quote": "O Presidente e os Diretores do Banco Central do Brasil poderão ser reconduzidos 1 (uma) vez, por decisão do Presidente da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment allowed once (max two terms)."
+    },
+    "cbie_board_q4": {
+      "score": 0.5,
+      "option": "For policy reasons at the legislative branch's discretion",
+      "basis": "LC 179/2021 art. 5 caput I-IV and §1",
+      "quote": "IV - quando apresentarem comprovado e recorrente desempenho insuficiente para o alcance dos objetivos do Banco Central do Brasil. § 1º ... compete ao Conselho Monetário Nacional submeter ao Presidente da República a proposta de exoneração, cujo aperfeiçoamento ficará condicionado à prévia aprovação, por maioria absoluta, do Senado Federal.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Grounds: on request, incapacitating illness, criminal/improbity conviction (non-policy) and 'proven and recurrent insufficient performance' in reaching the BCB's objectives (policy ground), the latter only on CMN proposal with prior approval by an absolute majority of the Senate. Coded as policy reasons at the legislative branch's discretion; alternatives 0.83 (if performance read as objective ground) or 0.17."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision barring other offices in LC 179/2021 (art. 10 I-II vetoed) or Lei 4.595/1964; checked LC 179 arts. 1-14, Lei 4.595 arts. 8-16",
+      "quote": "Art. 10. É vedado ao Presidente e aos Diretores do Banco Central do Brasil: I - (VETADO); II - (VETADO); III - participar do controle societário ou exercer qualquer atividade profissional ... junto a instituições do Sistema Financeiro Nacional, após o exercício do mandato",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "LC 179 art. 10 items I-II (which would have barred other offices) were vetoed; only a 6-month post-mandate quarantine in the financial sector remains. No provision in LC 179 or Lei 4.595 bars holding other government offices; per hypothesis H-2 silence = 0.00."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LC 179/2021 art. 3",
+      "quote": "todos nomeados pelo Presidente da República entre brasileiros idôneos, de reputação ilibada e de notória capacidade em assuntos econômico-financeiros ou com comprovados conhecimentos que os qualifiquem para a função.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Integrity, reputation and notable economic-financial capacity required."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "LC 179/2021 art. 4 caput; Constitution art. 52, III, d",
+      "quote": "O Presidente e os Diretores do Banco Central do Brasil serão indicados pelo Presidente da República e por ele nomeados, após aprovação de seus nomes pelo Senado Federal.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "President of the Republic nominates and appoints after Senate approval (also Constitution art. 52, III, d). Executive nominates, legislature confirms; no central bank involvement, so 0.75 excluded. Chose the legislative option because a separate body (Senate) must approve; alternative reading is 0.00 (appointment by one member of the executive). Hypothesis; check vs benchmark."
+    },
+    "cbie_board_q8": {
+      "score": 0.25,
+      "option": "Equal to 4 years",
+      "basis": "LC 179/2021 art. 4 §2",
+      "quote": "Os mandatos dos Diretores do Banco Central do Brasil terão duração de 4 (quatro) anos, observando-se a seguinte escala:",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Directors' terms are 4 years."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "LC 179/2021 art. 4 §3",
+      "quote": "O Presidente e os Diretores do Banco Central do Brasil poderão ser reconduzidos 1 (uma) vez, por decisão do Presidente da República",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment allowed once."
+    },
+    "cbie_board_q10": {
+      "score": 0.5,
+      "option": "For policy reasons at the legislative branch's discretion",
+      "basis": "LC 179/2021 art. 5 caput I-IV and §1",
+      "quote": "IV - quando apresentarem comprovado e recorrente desempenho insuficiente para o alcance dos objetivos do Banco Central do Brasil. § 1º ... compete ao Conselho Monetário Nacional submeter ao Presidente da República a proposta de exoneração, cujo aperfeiçoamento ficará condicionado à prévia aprovação, por maioria absoluta, do Senado Federal.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Grounds: on request, incapacitating illness, criminal/improbity conviction (non-policy) and 'proven and recurrent insufficient performance' in reaching the BCB's objectives (policy ground), the latter only on CMN proposal with prior approval by an absolute majority of the Senate. Coded as policy reasons at the legislative branch's discretion; alternatives 0.83 (if performance read as objective ground) or 0.17."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision barring other offices in LC 179/2021 (art. 10 I-II vetoed) or Lei 4.595/1964; checked LC 179 arts. 1-14, Lei 4.595 arts. 8-16",
+      "quote": "Art. 10. É vedado ao Presidente e aos Diretores do Banco Central do Brasil: I - (VETADO); II - (VETADO); III - participar do controle societário ou exercer qualquer atividade profissional ... junto a instituições do Sistema Financeiro Nacional, após o exercício do mandato",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "LC 179 art. 10 items I-II (which would have barred other offices) were vetoed; only a 6-month post-mandate quarantine in the financial sector remains. No provision in LC 179 or Lei 4.595 bars holding other government offices; per hypothesis H-2 silence = 0.00."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LC 179/2021 art. 3",
+      "quote": "todos nomeados pelo Presidente da República entre brasileiros idôneos, de reputação ilibada e de notória capacidade em assuntos econômico-financeiros ou com comprovados conhecimentos que os qualifiquem para a função.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same requirement applies to all 9 board members."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LC 179/2021 art. 4 §2 I-IV",
+      "quote": "I - 2 (dois) Diretores terão mandatos com início no dia 1º de março do primeiro ano de mandato do Presidente da República; II - 2 (dois) Diretores terão mandatos com início no dia 1º de janeiro do segundo ano",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Directors' terms staggered: 2 start in each year of the President's term."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LC 179/2021 art. 3 (composition of the Diretoria Colegiada); art. 6 (no ministerial link)",
+      "quote": "A Diretoria Colegiada do Banco Central do Brasil terá 9 (nove) membros, sendo um deles o seu Presidente",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board = Governor + 8 Directors; no ex officio government representatives. Art. 6: autarchy with 'ausência de vinculação a Ministério'."
+    },
+    "cbie_policy_q1": {
+      "score": 0.67,
+      "option": "Central bank participates but has little influence",
+      "basis": "Lei 4.595/1964 art. 2; LC 179/2021 art. 2; Lei 9.069/1995 art. 8 (CMN composition)",
+      "quote": "As metas de política monetária serão estabelecidas pelo Conselho Monetário Nacional, competindo privativamente ao Banco Central do Brasil conduzir a política monetária necessária para cumprimento das metas estabelecidas.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "CMN (Finance Minister as chair, Planning Minister, BCB Governor) formulates monetary and credit policy (Lei 4.595 art. 2) and sets the targets; BCB has exclusive conduct. BCB is 1 of 3 CMN votes. Alternative: 1.00 if the author reads LC 179 art. 2 as BCB alone."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LC 179/2021 art. 2; Lei 4.595/1964 art. 10 V and XII (as amended by LC 179)",
+      "quote": "competindo privativamente ao Banco Central do Brasil conduzir a política monetária necessária para cumprimento das metas estabelecidas.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "BCB conducts monetary policy exclusively and sets the remuneration of its rediscount and open-market operations by its own regulation. The policy rate (Selic/Copom) itself is not named in statute."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Lei 4.595/1964 art. 10 IX",
+      "quote": "Art. 10. Compete privativamente ao Banco Central da República do Brasil: ... IX - Exercer a fiscalização das instituições financeiras e aplicar as penalidades previstas;",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Supervision is a private competence of the BCB; CMN only issues rules (art. 4 VIII)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision giving the BCB a role in approving or opining on the government budget/debt; checked LC 179/2021, Lei 4.595/1964 arts. 4, 10, 11, LC 101/2000 arts. 7, 9, 39",
+      "quote": "II - Promover, como agente do Governo Federal, a colocação de empréstimos internos ou externos, podendo, também, encarregar-se dos respectivos serviços;",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lei 4.595 art. 11 II: the BCB acts only as the government's agent in placing loans, not as an approving or advisory body. Per H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 0.8,
+      "option": "Government, on policy issues not clearly defined as the central bank's goals",
+      "basis": "No conflict-resolution procedure in statute; LC 179/2021 arts. 1, 2, 6; Lei 4.595/1964 art. 4 caput and XXVI",
+      "quote": "O Banco Central do Brasil é autarquia de natureza especial caracterizada pela ausência de vinculação a Ministério, de tutela ou de subordinação hierárquica, pela autonomia técnica, operacional, administrativa e financeira",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit procedure. BCB has exclusive conduct of monetary policy towards its statutory objectives (LC 179 arts. 1-2) and no hierarchical subordination, while the CMN (government) sets targets and hears appeals from BCB decisions (Lei 4.595 art. 4 XXVI). Alternative 1.00."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "LC 179/2021 art. 1 and sole paragraph",
+      "quote": "Art. 1º O Banco Central do Brasil tem por objetivo fundamental assegurar a estabilidade de preços. Parágrafo único. Sem prejuízo de seu objetivo fundamental, o Banco Central do Brasil também tem por objetivos zelar pela estabilidade e pela eficiência do sistema financeiro, suavizar as flutuações",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Price stability is the 'fundamental' objective; financial stability, smoothing activity and full employment only 'without prejudice' to it."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Constitution art. 164 §1",
+      "quote": "§ 1º É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira.",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Constitutional prohibition of direct and indirect loans to the Treasury."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "Constitution art. 164 §2; LC 101/2000 art. 39 I and §§2-3; Lei 4.595/1964 art. 10 XII",
+      "quote": "§ 2º O banco central poderá comprar e vender títulos de emissão do Tesouro Nacional, com o objetivo de regular a oferta de moeda ou a taxa de juros.",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Purchases at issuance barred (LRF art. 39 I) except direct rollover of maturing federal debt in its own portfolio (§2) at the auction's average rate (§3). Secondary-market purchases allowed for monetary policy with no quantitative cap. Alternative 0.25 if the rollover exception is read as primary-market buying with limits."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Constitution art. 164 §1 (advances prohibited)",
+      "quote": "É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to the Treasury are prohibited (Constitution art. 164 §1), so there is no lending whose terms could be set. Coded at the most independent option on the working hypothesis that the author scores the lending sub-items at 1 when lending is prohibited (CWN 1992 practice). Not yet a TRAIN-confirmed convention. Alternative 0.67: LRF art. 39 §3 fixes the terms of the rollover purchase."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Constitution art. 164 §1; Lei 4.595/1964 art. 12",
+      "quote": "É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional e a qualquer órgão ou entidade que não seja instituição financeira.",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to the Treasury are prohibited (Constitution art. 164 §1), so there is no lending whose terms could be set. Coded at the most independent option on the working hypothesis that the author scores the lending sub-items at 1 when lending is prohibited (CWN 1992 practice). Not yet a TRAIN-confirmed convention. Note: the BCB may lend to public financial institutions (art. 12, LRF art. 28 §2) as part of normal liquidity operations."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Constitution art. 164 §1 (advances prohibited)",
+      "quote": "É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to the Treasury are prohibited (Constitution art. 164 §1), so there is no lending whose terms could be set. Coded at the most independent option on the working hypothesis that the author scores the lending sub-items at 1 when lending is prohibited (CWN 1992 practice). Not yet a TRAIN-confirmed convention."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Constitution art. 164 §1 (advances prohibited)",
+      "quote": "É vedado ao banco central conceder, direta ou indiretamente, empréstimos ao Tesouro Nacional",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to the Treasury are prohibited (Constitution art. 164 §1), so there is no lending whose terms could be set. Coded at the most independent option on the working hypothesis that the author scores the lending sub-items at 1 when lending is prohibited (CWN 1992 practice). Not yet a TRAIN-confirmed convention."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Constitution art. 164 §1 (advances prohibited); LC 101/2000 art. 39 §3",
+      "quote": "A operação mencionada no § 2o deverá ser realizada à taxa média e condições alcançadas no dia, em leilão público.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to the Treasury are prohibited (Constitution art. 164 §1), so there is no lending whose terms could be set. Coded at the most independent option on the working hypothesis that the author scores the lending sub-items at 1 when lending is prohibited (CWN 1992 practice). Not yet a TRAIN-confirmed convention. The only permitted direct purchase (rollover) is at the market auction's average rate."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LC 101/2000 art. 39 I and §2 (cross-referenced by Lei 4.595/1964 art. 10 XII)",
+      "quote": "Art. 39. Nas suas relações com ente da Federação, o Banco Central do Brasil está sujeito às vedações constantes do art. 35 e mais às seguintes: I - compra de título da dívida, na data de sua colocação no mercado, ressalvado o disposto no § 2o deste artigo;",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Primary-market purchase prohibited, except direct purchase to roll over maturing federal debt held by the BCB (§2). Coded as prohibited since the exception only refinances existing holdings."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Lei 4.595/1964 art. 8 (patrimony defined only generically); no provision on payment of initial capital",
+      "quote": "com personalidade jurídica e patrimônio próprios este constituído dos bens, direitos e valores que lhe são transferidos na forma desta Lei",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Patrimony is the transferred assets; no precise provisions on payment of an initial capital."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision quantifying authorized capital; checked Lei 4.595/1964 art. 8, LC 179/2021, Lei 13.820/2019",
+      "quote": "",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lei 13.820 art. 4 §2 sets only a minimum equity floor (1.5% of total assets) for loss absorption, not an authorized capital."
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "Lei 13.820/2019 art. 6 (referenced by LC 179/2021 art. 6 §4); art. 4 §3",
+      "quote": "Sempre que, no 20º (vigésimo) dia do mês, o patrimônio líquido do Banco Central do Brasil atingir valor igual ou inferior a 0,25% (vinte e cinco centésimos por cento) do ativo total, a União, até o último dia útil do mesmo mês, efetuará emissão de títulos",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13820.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Union must recapitalize the BCB (bond issuance) to restore equity to 0.5% of assets; residual losses become a Union obligation (art. 4 §3)."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Lei 13.820/2019 arts. 6 and 7 §2",
+      "quote": "devendo a União, em até 5 (cinco) dias úteis a partir da comunicação, efetuar a recomposição da carteira nos termos do caput deste artigo.",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13820.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital top-up is automatic on a threshold trigger (art. 6) and the securities top-up is triggered by a BCB communication (art. 7 §2), with no further approval."
+    },
+    "cbie_finindep_q5": {
+      "score": 1.0,
+      "option": "The decision is based on technical criteria",
+      "basis": "Lei 13.820/2019 arts. 4 §3, 6, 7",
+      "quote": "em montante necessário para que seu patrimônio líquido atinja o valor de 0,5% (cinco décimos por cento) do ativo total. Parágrafo único. A emissão de títulos de que trata este artigo dar-se-á de forma direta em favor do Banco Central do Brasil, sem contrapartida financeira.",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13820.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Transfers set by numerical thresholds. Note LC 101/2000 art. 7 §1 (negative result 'consignado em dotação específica no orçamento') is an older budget rule; the later and specific Lei 13.820 governs."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Lei 4.595/1964 art. 4 XXVII; LC 101/2000 art. 5 §6; LC 179/2021 art. 6 §1",
+      "quote": "XXVII - aprovar o regimento interno e as contas do Banco Central do Brasil e decidir sobre seu orçamento e sobre seus sistemas de contabilidade",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "CMN decides on the BCB budget; administrative expenses are included in the Union budget law (LRF art. 5 §6)."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Lei 4.595/1964 art. 4 XXVII",
+      "quote": "XXVII - aprovar o regimento interno e as contas do Banco Central do Brasil e decidir sobre seu orçamento e sobre seus sistemas de contabilidade, bem como sobre a forma e prazo de transferência de seus resultados para o Tesouro Nacional",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "CMN (government-chaired council) approves the BCB accounts."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Lei 4.595/1964 art. 4 XXVII; LC 179/2021 art. 6 §1",
+      "quote": "sem prejuízo da competência do Tribunal de Contas da União.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4595.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Accounts subject to the Federal Court of Accounts (TCU) and the Executive's internal control system (LC 179 art. 6 §1)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Lei 13.820/2019 arts. 2-3 (referenced by LC 179/2021 art. 6 §4)",
+      "quote": "O resultado positivo apurado no balanço semestral do Banco Central do Brasil, após a constituição de reservas, será considerado obrigação da referida entidade com a União",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13820.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statute prescribes allocation: FX-related result to a result reserve, remainder to the Union, earmarked for debt repayment."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Lei 13.820/2019 art. 3 and §1",
+      "quote": "A parcela do resultado positivo ... que corresponder ao resultado financeiro positivo de suas operações com reservas cambiais e das operações com derivativos cambiais ... será destinada à constituição de reserva de resultado.",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/L13820.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reserve allocation is formula-based (art. 3 §1). The calculation procedure is set by a joint BCB-Ministry of Finance act (§2)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "LC 179/2021 art. 6 §3 (supersedes semi-annual transfers of Lei 13.820/2019 art. 2)",
+      "quote": "Os balanços do Banco Central do Brasil serão apurados anualmente e abrangerão o período de 1º de janeiro a 31 de dezembro, inclusive para fins de destinação ou cobertura de seus resultados e constituição de reservas.",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Since LC 179/2021 results are allocated on the annual balance, so no partial payment before year-end. Lei 13.820 art. 2 still says 'balanço semestral' (older text). Alternative 0.00 if the author reads 13.820's semi-annual rule."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LC 179/2021 art. 6 §4; Lei 13.820/2019 art. 3",
+      "quote": "Os resultados do Banco Central do Brasil, consideradas todas as suas receitas e despesas, de qualquer natureza, serão apurados pelo regime de competência",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Results on an accrual basis, including all revenues of any nature. Only the FX-reserve/derivative result is ring-fenced (13.820 art. 3); other unrealized gains are not excluded from distribution. Alternative 1.00 if the author treats the FX ring-fence as excluding unrealized profits."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "LC 179/2021 art. 11; LC 101/2000 art. 9 §5; Lei 4.595/1964 art. 4 §2",
+      "quote": "O Presidente do Banco Central do Brasil deverá apresentar, no Senado Federal, em arguição pública, no primeiro e no segundo semestres de cada ano, relatório de inflação e relatório de estabilidade financeira",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Semi-annual reports to the Senate (LC 179 art. 11) and to Congress committees (LRF art. 9 §5); the BCB reports on monetary budgets to the CMN (Lei 4.595 art. 4 §2)."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "LC 179/2021 art. 6 §§3, 5; Lei 4.595/1964 art. 4 XXVII; LC 101/2000 art. 7 §3",
+      "quote": "As demonstrações financeiras do Banco Central do Brasil serão elaboradas em conformidade com o padrão contábil aprovado na forma do inciso XXVII do caput do art. 4º da Lei nº 4.595",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual statements under a CMN-approved accounting standard, approved by the CMN and controlled by the TCU. Statute requires no independent external auditor. Quarterly balances with notes (LRF art. 7 §3)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "country": "Cyprus",
+  "iso_a3": "CYP",
+  "imf_country_code": 423,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Ο περί της Κεντρικής Τράπεζας της Κύπρου Νόμος του 2002 (138(I)/2002), consolidated as amended to 170(I)/2017 (text in force throughout 2023; next amendment 114(I)/2024 touches only ss.2, 7A, 66A)",
+      "identifier": "N.138(I)/2002",
+      "consolidated_url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Central Bank of Cyprus Laws of 2002 to 2017 - CBC unofficial English consolidation (cbidata.org reprint 2017-12)",
+      "identifier": "N.138(I)/2002 as amended to 170(I)/2017",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/CY_CBLR_2017-12_The%20CBCY%20Law%202002.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Republic of Cyprus 1960, Arts. 118-121 (Governor of the Issuing Bank), English text (cbidata.org)",
+      "identifier": "Constitution 1960",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/CY_Constitution_1960_The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "CyLaw consolidated text, amendment history list",
+        "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text; amending laws 166(I)/2003, 34(I)/2007, 86(I)/2013, 103(I)/2013, 66(I)/2014, 139(I)/2014, 144(I)/2014, 107(I)/2016, 170(I)/2017, then 114(I)/2024 - no amendment 2018-2023"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "CBC Law 138(I)/2002 s.18(1); Constitution Art.118(1)",
+      "quote": "Τηρουμένης της παραγράφου 1 του Άρθρου 118 του Συντάγματος, ο Διοικητής και ο Υποδιοικητής διορίζονται από τον Πρόεδρο και Αντιπρόεδρο της Δημοκρατίας.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: subject to Art.118(1) Constitution, the Governor and Deputy Governor are appointed by the President and Vice-President of the Republic (presidential system: head of the executive). Vice-Presidency vacant in practice since 1963."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "CBC Law s.18(3)",
+      "quote": "Η θητεία του Διοικητή και του Υποδιοικητή είναι πενταετής και δύναται να ανανεώνεται",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor's term is five years and may be renewed."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "CBC Law s.18(3): term renewable, no limit on renewals",
+      "quote": "Η θητεία του Διοικητή και του Υποδιοικητή είναι πενταετής και δύναται να ανανεώνεται",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: five-year term which may be renewed; no cap on number of terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "CBC Law s.18(4) (as amended by 34(I)/2007); Constitution Art.118(4) and Art.153(8)",
+      "quote": "ο Διοικητής και ο Υποδιοικητής απομακρύνονται από τη θέση τους, μόνο εάν κατά την κρίση του συμβουλίου, το οποίο συνίσταται σύμφωνα με την όγδοη παράγραφο του Άρθρου 153 του Συντάγματος, δεν πληρούν πλέον τις απαραίτητες προϋποθέσεις για την εκτέλεση των καθηκόντων τους ή έχουν υποπέσει σε βαρύ παράπτωμα.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor/Deputy removed only if, in the opinion of the Council set up under Art.153(8) Constitution (judicial body), they no longer fulfil the conditions or are guilty of serious misconduct. Caveat: Constitution Art.118(4) (read) still states President and Vice-President 'may, at any time, terminate the appointment'; s.18(4) is expressly 'subject to' it. Statute text and EU-law primacy (ESCB Statute 14.2) support 0.83; a higher-norm reading (H-3) would give 0.00."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CBC Law s.19(1)",
+      "quote": "Ο Διοικητής και ο Υποδιοικητής οφείλουν κατά τη διάρκεια της θητείας τους να αφιερώνουν ολόκληρο το χρόνο τους αποκλειστικά στην υπηρεσία της Τράπεζας και να μην ασχολούνται με οποιαδήποτε άλλη εργασία, επάγγελμα ή επιχείρηση.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor and Deputy must devote their entire time exclusively to the Bank and not engage in any other work, profession or business."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law s.18(2); Constitution Art.118(1) ('fit and proper persons')",
+      "quote": "Ο Διοικητής και ο Υποδιοικητής είναι πολίτες της Δημοκρατίας και πρόσωπα κατάλληλα και αναγνωρισμένης οικονομικής πείρας.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor and Deputy shall be citizens, fit and proper persons of recognised experience in economic matters."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "CBC Law s.13(1): the seven directors (2 executive, 5 non-executive) appointed by the Council of Ministers; Deputy Governor (s.18(1)) appointed by the President",
+      "quote": "Οι σύμβουλοι, διορίζονται από το Υπουργικό Συμβούλιο και είναι πολίτες της Δημοκρατίας, αναγνωρισμένης επιστημονικής κατάρτισης, ή και αναγνωρισμένης οικονομικής και επιχειρηματικής πείρας",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: directors are appointed by the Council of Ministers and must be citizens of recognised professional qualifications and/or economic and business experience. Board = Governor, Deputy Governor, 2 executive + 5 non-executive directors (s.12); Deputy Governor appointed by President (0.00) - majority of the rest of the board gives 0.25."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "CBC Law s.13(2) (directors) and s.18(3) (Deputy Governor): five years",
+      "quote": "Κάθε σύμβουλος διορίζεται για περίοδο πέντε ετών, η οποία δύναται να ανανεώνεται",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: each director appointed for five years, renewable."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "CBC Law s.13(2): directors' term renewable without limit",
+      "quote": "Κάθε σύμβουλος διορίζεται για περίοδο πέντε ετών, η οποία δύναται να ανανεώνεται",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: five-year term which may be renewed."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "CBC Law s.13(2) and s.13(4)(c)",
+      "quote": "απομακρύνεται από τη θέση του με απόφαση του Υπουργικού Συμβουλίου, κατόπιν πρότασης του Υπουργού και αφού αυτό ακούσει τις απόψεις του Διοικητή, εφόσον δεν πληροί τις απαραίτητες προϋποθέσεις για την εκτέλεση των καθηκόντων του ή έχει υποπέσει σε βαρύ παράπτωμα",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a director is removed by Council of Ministers decision, on the Minister's recommendation after hearing the Governor, only if no longer fulfilling the conditions for office or guilty of serious misconduct. Deputy Governor: s.18(4) same grounds."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CBC Law s.14(a),(d) (incompatibilities); s.13(4)(d); s.17A(2) executive directors full-time",
+      "quote": "Κανένα πρόσωπο δε δύναται να διορισθεί ως σύμβουλος εφόσον κατέχει οποιαδήποτε θέση που είναι ασυμβίβαστη με την ιδιότητά του ως σύμβουλος και ειδικότερα εφόσον- (α) Είναι υπουργός, ή μέλος της Βουλής των Αντιπροσώπων",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: no person may be appointed director if holding an incompatible position, in particular minister, MP, municipal councillor, armed forces, or holder of a public office (s.14(d), exceptions for university teaching posts and representing the Republic in international financial organisations). Disqualification events vacate the seat (s.13(4)(d))."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law s.13(1)",
+      "quote": "Οι σύμβουλοι, διορίζονται από το Υπουργικό Συμβούλιο και είναι πολίτες της Δημοκρατίας, αναγνωρισμένης επιστημονικής κατάρτισης, ή και αναγνωρισμένης οικονομικής και επιχειρηματικής πείρας",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: directors must have recognised professional (scientific) qualifications and/or recognised economic and business experience."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms in CBC Law ss.12-18 (checked); s.13(3) only fills casual vacancies with a new full 5-year term",
+      "quote": "",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence on staggering coded 'No' per hypothesis H-2. s.13(3) (replacement director appointed for a fresh five-year term) may produce de facto staggering but does not require it."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law s.12 (composition) and s.14(a),(d) (ministers and public office holders disqualified)",
+      "quote": "Το Διοικητικό Συμβούλιο της Τράπεζας αποτελείται από το Διοικητή, τον Υποδιοικητή, δύο εκτελεστικούς συμβούλους και πέντε μη εκτελεστικούς συμβούλους.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board comprises the Governor, Deputy Governor, two executive and five non-executive directors; no ex officio government member, and ministers/public officers are disqualified."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "CBC Law s.6(2)(a) (contributes, as integral part of ESCB, to definition and implementation of monetary policy) and s.7 (no instructions from Government); H-4",
+      "quote": "Η Τράπεζα και τα μέλη των οργάνων της, δε ζητούν ούτε δέχονται οδηγίες από κοινοτικά όργανα ή οργανισμούς, την Κυβέρνηση της Δημοκρατίας ή οποιαδήποτε κυβέρνηση άλλου κράτους μέλους ή οποιοδήποτε άλλο οργανισμό",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (s.7): the Bank and members of its organs neither seek nor take instructions from EU bodies, the Government or any other body. Monetary policy is formulated within the ESCB with no government role. Caveat: Constitution Art.119(4) (read) still says the Governor 'shall, with regard to the financial policy relating to his office, carry out the decisions of the Council of Ministers' - superseded by EU law primacy; flagged. Euro-area treatment per H-4 (hypothesis)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law s.5A, s.6(2)(a), s.39 (monetary operations); national interest-rate section 40 repealed by 34(I)/2007 - rates set within the ESCB, no government role",
+      "quote": "Η Τράπεζα και τα μέλη των οργάνων της, δε ζητούν ούτε δέχονται οδηγίες από κοινοτικά όργανα ή οργανισμούς, την Κυβέρνηση της Δημοκρατίας ή οποιαδήποτε κυβέρνηση άλλου κράτους μέλους ή οποιοδήποτε άλλο οργανισμό",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Policy rates set by the Eurosystem of which the CBC is part; government has no say (s.7). Per H-4 (hypothesis)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "CBC Law s.6(2)(d): granting of authorisation and supervision of authorised credit institutions; s.15A",
+      "quote": "the granting of authorization and supervision of the authorised credit institutions without prejudice to the provisions of the Business of Credit Institutions Law",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/CY_CBLR_2017-12_The%20CBCY%20Law%202002.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Quote from CBC English consolidation (Greek s.6(2)(δ) same content). National law entrusts bank supervision to the CBC; since 2014 shared with ECB/SSM for significant institutions (EU regulation, not national law) - a reading counting SSM would give 0.50."
+    },
+    "cbie_policy_q4": {
+      "score": 0.5,
+      "option": "Legally required to provide opinion on technical aspects",
+      "basis": "CBC Law s.51(c) (CBC manages public debt incl. issuance of government securities unless Council of Ministers decides otherwise, within arrangements with the Minister); s.53 (advice); s.54(2) (consulted on draft laws on its tasks)",
+      "quote": "είναι ο διαχειριστής του δημόσιου χρέους, περιλαμβανομένης και της έκδοσης αξιογράφων της Κυβέρνησης, εκτός εάν το Υπουργικό Συμβούλιο αποφασίσει άλλως πως",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank is manager of the public debt, including issuance of government securities, unless the Council of Ministers decides otherwise. No approval power over budget/debt; technical/agency role only. Advice under s.53 is discretionary ('may'); consultation under s.54(2) is mandatory but limited to drafts on its own tasks. 0.00 is the alternative reading."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "CBC Law s.5(1) (price stability primary objective) and s.7 (no instructions); no conflict-resolution procedure giving government a final say",
+      "quote": "Η Τράπεζα και τα μέλη των οργάνων της, δε ζητούν ούτε δέχονται οδηγίες από κοινοτικά όργανα ή οργανισμούς, την Κυβέρνηση της Δημοκρατίας ή οποιαδήποτε κυβέρνηση άλλου κράτους μέλους ή οποιοδήποτε άλλο οργανισμό",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No override mechanism in the CBC Law; government cannot instruct the Bank. Caveat: Constitution Art.119(4) (Governor carries out Council of Ministers' decisions on financial policy) not repealed; superseded by EU law (TFEU 130) - flagged."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "CBC Law s.5(1)-(2)",
+      "quote": "Πρωταρχικός σκοπός της Τράπεζας είναι η διασφάλιση της σταθερότητας των τιμών.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the primary objective of the Bank is to ensure price stability; without prejudice to it, the Bank supports the State's general economic policy (s.5(2)). Financial stability is a task (s.6(2)(e), s.47A), not a co-equal objective."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "CBC Law s.49(1)(a)(i), cross-referring to Art.101 EC Treaty (now Art.123 TFEU) and Reg. 3603/93 (H-4)",
+      "quote": "η Τράπεζα δεν– (i) παρέχει προκαταβολές ή οποιαδήποτε άλλη πιστωτική διευκόλυνση σε κοινοτικά όργανα ή οργανισμούς, στην Κυβέρνηση, σε επαρχιακές, ή άλλες δημόσιες αρχές, αρχές τοπικής αυτοδιοίκησης, νομικά πρόσωπα δημοσίου δικαίου ή δημόσιες επιχειρήσεις·",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank shall not grant advances or any other credit facility to EU bodies, the Government, regional or other public authorities, local authorities, public-law bodies or public undertakings."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "CBC Law s.49(1)(a)(i)-(ii): credit and direct purchase of government debt at issue prohibited",
+      "quote": "(ii) αγοράζει απευθείας τίτλους των αναφερόμενων στην υποπαράγραφο (i) οργανισμών ή φορέων κατά την έκδοσή τους.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank shall not purchase directly at issue debt instruments of those bodies. Secondary-market purchases are not barred (s.39(2)(a) general open-market power, no specific limit) - an alternative reading would give 0.50. Advances and any other credit facility to the Government and public bodies prohibited (s.49(1)(a)(i)); no financing conditions arise. Prohibition coded as top score on dependent lending items (no confirmed rule). Transitional s.49(3): pre-2002 claims converted into a 30-year loan at 3% (still outstanding in 2023) - legacy, not new lending."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "CBC Law s.49(1)(a)(i)",
+      "quote": "η Τράπεζα δεν– (i) παρέχει προκαταβολές ή οποιαδήποτε άλλη πιστωτική διευκόλυνση σε κοινοτικά όργανα ή οργανισμούς, στην Κυβέρνηση, σε επαρχιακές, ή άλλες δημόσιες αρχές, αρχές τοπικής αυτοδιοίκησης, νομικά πρόσωπα δημοσίου δικαίου ή δημόσιες επιχειρήσεις·",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and any other credit facility to the Government and public bodies prohibited (s.49(1)(a)(i)); no financing conditions arise. Prohibition coded as top score on dependent lending items (no confirmed rule). Transitional s.49(3): pre-2002 claims converted into a 30-year loan at 3% (still outstanding in 2023) - legacy, not new lending."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "CBC Law s.49(1)(a)(i) and (2): prohibition covers government, local authorities, public bodies and public undertakings; publicly-owned banks treated as private banks",
+      "quote": "η Τράπεζα δεν– (i) παρέχει προκαταβολές ή οποιαδήποτε άλλη πιστωτική διευκόλυνση σε κοινοτικά όργανα ή οργανισμούς, στην Κυβέρνηση, σε επαρχιακές, ή άλλες δημόσιες αρχές, αρχές τοπικής αυτοδιοίκησης, νομικά πρόσωπα δημοσίου δικαίου ή δημόσιες επιχειρήσεις·",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and any other credit facility to the Government and public bodies prohibited (s.49(1)(a)(i)); no financing conditions arise. Prohibition coded as top score on dependent lending items (no confirmed rule). Transitional s.49(3): pre-2002 claims converted into a 30-year loan at 3% (still outstanding in 2023) - legacy, not new lending."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "CBC Law s.49(1)(a)(i)",
+      "quote": "η Τράπεζα δεν– (i) παρέχει προκαταβολές ή οποιαδήποτε άλλη πιστωτική διευκόλυνση σε κοινοτικά όργανα ή οργανισμούς, στην Κυβέρνηση, σε επαρχιακές, ή άλλες δημόσιες αρχές, αρχές τοπικής αυτοδιοίκησης, νομικά πρόσωπα δημοσίου δικαίου ή δημόσιες επιχειρήσεις·",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and any other credit facility to the Government and public bodies prohibited (s.49(1)(a)(i)); no financing conditions arise. Prohibition coded as top score on dependent lending items (no confirmed rule). Transitional s.49(3): pre-2002 claims converted into a 30-year loan at 3% (still outstanding in 2023) - legacy, not new lending."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "CBC Law s.49(1)(a)(i)",
+      "quote": "η Τράπεζα δεν– (i) παρέχει προκαταβολές ή οποιαδήποτε άλλη πιστωτική διευκόλυνση σε κοινοτικά όργανα ή οργανισμούς, στην Κυβέρνηση, σε επαρχιακές, ή άλλες δημόσιες αρχές, αρχές τοπικής αυτοδιοίκησης, νομικά πρόσωπα δημοσίου δικαίου ή δημόσιες επιχειρήσεις·",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and any other credit facility to the Government and public bodies prohibited (s.49(1)(a)(i)); no financing conditions arise. Prohibition coded as top score on dependent lending items (no confirmed rule). Transitional s.49(3): pre-2002 claims converted into a 30-year loan at 3% (still outstanding in 2023) - legacy, not new lending."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "CBC Law s.49(1)(a)(i)",
+      "quote": "η Τράπεζα δεν– (i) παρέχει προκαταβολές ή οποιαδήποτε άλλη πιστωτική διευκόλυνση σε κοινοτικά όργανα ή οργανισμούς, στην Κυβέρνηση, σε επαρχιακές, ή άλλες δημόσιες αρχές, αρχές τοπικής αυτοδιοίκησης, νομικά πρόσωπα δημοσίου δικαίου ή δημόσιες επιχειρήσεις·",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and any other credit facility to the Government and public bodies prohibited (s.49(1)(a)(i)); no financing conditions arise. Prohibition coded as top score on dependent lending items (no confirmed rule). Transitional s.49(3): pre-2002 claims converted into a 30-year loan at 3% (still outstanding in 2023) - legacy, not new lending. H-Q7 five-level scale not applied (no advances)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law s.49(1)(a)(ii)",
+      "quote": "(ii) αγοράζει απευθείας τίτλους των αναφερόμενων στην υποπαράγραφο (i) οργανισμών ή φορέων κατά την έκδοσή τους.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank shall not purchase directly at issue debt instruments of government and public bodies."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "CBC Law s.56(1) states ownership and amount of paid-up capital but no provision on the modalities/payment of initial capital (checked ss.56-59)",
+      "quote": "Το κεφάλαιο της Τράπεζας κατέχεται εξ ολοκλήρου από το κράτος και ανέρχεται σε τριάντα εκατομμύρια ευρώ.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the capital is wholly owned by the State and amounts to thirty million euro. No payment provisions; coded No (H-2, hypothesis)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law s.56(1): capital EUR 30 million",
+      "quote": "Το κεφάλαιο της Τράπεζας κατέχεται εξ ολοκλήρου από το κράτος και ανέρχεται σε τριάντα εκατομμύρια ευρώ.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: capital wholly State-owned, thirty million euro."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "CBC Law s.56(2) proviso",
+      "quote": "Νοείται ότι οποιαδήποτε αύξηση του κεφαλαίου που συνεπάγεται επιπρόσθετη καταβολή από το κράτος γίνεται κατόπιν συμφωνίας μεταξύ της Τράπεζας και του Υπουργικού Συμβουλίου.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: any capital increase entailing additional payment by the State is made after agreement between the Bank and the Council of Ministers. No duty to maintain capital integrity; no quasi-fiscal mandate (H-5)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "CBC Law s.56(2): State contribution requires agreement with Council of Ministers; no automatic mechanism",
+      "quote": "Νοείται ότι οποιαδήποτε αύξηση του κεφαλαίου που συνεπάγεται επιπρόσθετη καταβολή από το κράτος γίνεται κατόπιν συμφωνίας μεταξύ της Τράπεζας και του Υπουργικού Συμβουλίου.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss as V.3."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "CBC Law s.56(2): State payment requires agreement of the Council of Ministers (executive), not an act of the legislature",
+      "quote": "Νοείται ότι οποιαδήποτε αύξηση του κεφαλαίου που συνεπάγεται επιπρόσθετη καταβολή από το κράτος γίνεται κατόπιν συμφωνίας μεταξύ της Τράπεζας και του Υπουργικού Συμβουλίου.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Executive (Council of Ministers) agreement mapped to 'approval by the Treasury'."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law s.62",
+      "quote": "Το Συμβούλιο είναι υπεύθυνο για την κατάρτιση και έγκριση του ετήσιου προϋπολογισμού της Τράπεζας.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board is responsible for preparing and approving the Bank's annual budget; it is only communicated to the House of Representatives (s.62(2))."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBC Law ss.57(1), 61: the Bank prepares the annual financial statements and the Board publishes them in the annual report; no government approval step",
+      "quote": "Το Συμβούλιο καταρτίζει και δημοσιεύει ετήσια έκθεση για τα πεπραγμένα της Τράπεζας για κάθε οικονομικό έτος, στην οποία περιλαμβάνονται οι ετήσιες οικονομικές καταστάσεις της Τράπεζας.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board prepares and publishes an annual report for each financial year including the annual financial statements. Auditors' report goes to the Board, copy to Minister 'for information' (s.60(2)). Adoption not stated expressly; inferred."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "CBC Law s.60(1)(b): Auditor General of the Republic may carry out financial and management audit of non-ESCB activities",
+      "quote": "ο Γενικός Ελεγκτής της Δημοκρατίας δύναται να ασκεί οικονομικό και διαχειριστικό έλεγχο των δραστηριοτήτων της Τράπεζας, που δε σχετίζονται με τα απορρέοντα από το Ευρωπαϊκό Σύστημα Κεντρικών Τραπεζών καθήκοντα",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Auditor General may carry out financial and management audit of the Bank's activities not related to ESCB tasks, provided independence is not affected. Statutory accounts are audited by independent external auditors under Art.27 ESCB Statute (s.60(1)(a)); the state-audit power is partial - 0.50/1.00 readings possible."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "CBC Law s.59",
+      "quote": "το υπόλοιπο, μετά την αφαίρεση του ποσού που αναφέρεται στην παράγραφο (α), μεταφέρεται στο Γενικό Κυβερνητικό Λογαριασμό σε πίστη του Πάγιου Ταμείου της Κυβέρνησης, εκτός εάν το Συμβούλιο αποφασίσει την περαιτέρω παρακράτηση κερδών",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: after the reserve allocation, the balance is transferred to the Consolidated Fund unless the Board decides further retention due to exceptional circumstances."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "CBC Law s.59(a); s.58(1)",
+      "quote": "Μεταφέρεται στο Γενικό Αποθεματικό Κεφάλαιο είκοσι τοις εκατόν (20%) των καθαρών κερδών για το αντίστοιχο οικονομικό έτος· εάν το Γενικό Αποθεματικό Κεφάλαιο μειωθεί κάτω από το κεφάλαιο της Τράπεζας, τότε το Συμβούλιο δυνατό να μεταφέρει ... ποσό που δεν υπερβαίνει το πενήντα τοις εκατόν (50%)",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 20% of net profit goes to the General Reserve Fund; if the Fund is below capital, the Board may transfer up to 50% until it equals capital. Fixed statutory rate with bounded Board discretion (also s.59(b) exceptional retention) - 0.67 is the alternative reading."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim/partial profit payments in CBC Law ss.57-59 (checked); s.59 distributes the net profit of the financial year, determined after year-end (s.57(1)-(2))",
+      "quote": "το υπόλοιπο, μετά την αφαίρεση του ποσού που αναφέρεται στην παράγραφο (α), μεταφέρεται στο Γενικό Κυβερνητικό Λογαριασμό σε πίστη του Πάγιου Ταμείου της Κυβέρνησης, εκτός εάν το Συμβούλιο αποφασίσει την περαιτέρω παρακράτηση κερδών",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'No' per hypothesis H-2 (V.11 test)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "CBC Law s.57(2): net profit determined under ESCB accounting standards adopted by the ECB (which exclude unrealised gains from distributable income)",
+      "quote": "Η Τράπεζα καθορίζει το καθαρό κέρδος ή την καθαρή ζημιά της για κάθε οικονομικό έτος σύμφωνα με εγκεκριμένες λογιστικές αρχές, που εκάστοτε ισχύουν για το Ευρωπαϊκό Σύστημα Κεντρικών Τραπεζών",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank determines its net profit/loss under the accounting standards applying to the ESCB as adopted by the ECB. Exclusion of unrealised gains follows from the ECB accounting guideline by cross-reference (H-4 hypothesis)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "CBC Law s.55(1)-(2); Constitution Art.119(5) (half-yearly reports to President and Vice-President, laid before the House)",
+      "quote": "η Τράπεζα καταθέτει κατ' έτος, έκθεση για τη νομισματική πολιτική του προηγούμενου και του τρέχοντος έτους στον Πρόεδρο της Δημοκρατίας και στη Βουλή των Αντιπροσώπων.",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank lays annually a report on monetary policy of the previous and current year before the President of the Republic and the House of Representatives; Governor appears before House committees when asked (s.55(2))."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "CBC Law s.60(1)(a) (audit under Art.27 ESCB Statute by independent external auditors), s.61 (annual report with financial statements published), s.57(3) monthly summary balance sheet",
+      "quote": "Οι ετήσιες οικονομικές καταστάσεις της Τράπεζας ελέγχονται σύμφωνα με το Άρθρο 27 του Καταστατικού",
+      "url": "http://www.cylaw.org/nomoi/enop/non-ind/2002_1_138/full.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: annual financial statements audited under Art.27 ESCB Statute (independent external auditors); published in the annual report (s.61)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

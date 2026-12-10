@@ -1,0 +1,521 @@
+{
+  "country": "Latvia",
+  "iso_a3": "LVA",
+  "imf_country_code": 941,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Law on Latvijas Banka (Latvijas Bankas likums), adopted 23.09.2021, Latvijas Vestnesis 193, 06.10.2021, in force 01.01.2023 - English translation, cbidata.org copy (catalogued by the author as '2021-10 Reprint, Law on the Bank of Latvia 1992')",
+      "identifier": "cbidata LV_CBLR_2021-10; likumi.lv id 326575",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Republic of Latvia (English, cbidata.org copy) - no central bank/currency provisions",
+      "identifier": "cbidata LV_Constitution_2007",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_Constitution_2007_Constitution%20of%20Latvia.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "likumi.lv consolidated text id 326575 (curl --http1.1 + browser)",
+        "url": "https://likumi.lv/ta/id/326575-latvijas-bankas-likums",
+        "accessed": "2026-10-29",
+        "result": "unreachable (timeout / ERR_ABORTED); amendments to the 2021 Law during 2022-2023 could not be verified"
+      },
+      {
+        "source": "cbidata.org LV_CBLR_2021-10 PDF",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+        "accessed": "2026-10-29",
+        "result": "Author's latest catalog file is in fact the NEW 2021 Law on Latvijas Banka (not the 1992 law): adopted 23.09.2021, in force 01.01.2023; coded as the law governing 2023. The 1992 law was repealed on 01.01.2023 (Transitional Provision 1). Per H-1 a reform would be dated 2021 (enactment); author's history shows none 2021-2023 - main expected change is II.3 (FCMC merged into LB)."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Law on Latvijas Banka (2021) s.12(1)",
+      "quote": "The Governor of Latvijas Banka shall be elected to the office by the Saeima upon recommendation of at least 10 members of the Saeima.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor elected by parliament (Saeima) on nomination by MPs; no executive role."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "s.13(1) (applies to all Council members incl. Governor, s.11(2))",
+      "quote": "The term of office of a member of the Council of Latvijas Banka shall be five years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor is a Council member (s.11(2))."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "s.13(3); Transitional Provision 8",
+      "quote": "The same person may be a member of the Council of Latvijas Banka for no more than two successive terms.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Transitional para. 8 applies the limit to members elected after entry into force (1 Jan 2023)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "s.14(1)-(2) (cross-ref. ESCB Statute art. 14.2)",
+      "quote": "The Saeima may remove a member of the Council of Latvijas Banka from the office prior to the time period specified in Section 13, Paragraph one of this Law only if: ... he or she has committed a serious misconduct",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Grounds limited to resignation, loss of qualification conditions, serious misconduct (ESCB art. 14.2 cross-referred by national law, H-4); Governor may appeal to the CJEU."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision in Law on Latvijas Banka 2021; checked ss.11-19, 74; Constitution has no CB provisions",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2: the 2021 Law has no incompatibility clause; s.19(5) only refers to the Law On Prevention of Conflict of Interest in Activities of Public Officials (general law, not coded per H-3). s.16(4) lets the Governor attend Cabinet meetings."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.12(3)",
+      "quote": "who has acquired at least a master's degree or a degree equivalent thereto; ... who is competent in the issues of macroeconomics and financial market analysis",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Citizenship, master's degree, managerial experience, competence in macroeconomics/financial markets, impeccable reputation."
+    },
+    "cbie_board_q7": {
+      "score": 0.75,
+      "option": "A council of the central bank board, executive branch, and legislative branch",
+      "basis": "s.12(2)",
+      "quote": "Other members of the Council of Latvijas Banka shall be elected to the office by the Saeima upon recommendation of the Governor of Latvijas Banka.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Nomination by the Governor (central bank) and election by parliament: two separate bodies, mixed CB/legislature procedure; 0.50 (legislature) is the literal alternative. Same reasoning as EST TRAIN for mixed CB-proposal/outside-appointment."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "s.13(1)",
+      "quote": "The term of office of a member of the Council of Latvijas Banka shall be five years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "s.13(3)",
+      "quote": "The same person may be a member of the Council of Latvijas Banka for no more than two successive terms.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "s.14(1)-(2)",
+      "quote": "The Saeima may remove a member of the Council of Latvijas Banka from the office ... only if: ... he or she has committed a serious misconduct within the meaning of Article 14.2 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Other members may appeal removal to a court under the Administrative Procedure Law."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision in Law on Latvijas Banka 2021; checked ss.11-19, 74",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2; general conflict-of-interest law not coded (H-3)."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.12(4)",
+      "quote": "who has acquired at least a master's degree or a degree equivalent thereto; 3) who has an impeccable reputation; 4) who has accumulated adequate experience for the office",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "s.13(1)-(2); no staggering clause",
+      "quote": "If a member of the Council of Latvijas Banka leaves the office before expiry of the term of office, the Saeima shall elect a new member ... for a five-year term of office.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2: no requirement to stagger terms; replacements get a fresh full term."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.11(2), s.12; s.3(2)",
+      "quote": "The Council of Latvijas Banka shall consist of seven members of the Council of Latvijas Banka (including the Governor of Latvijas Banka and his or her two Deputy Governors).",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government representatives on the Council; s.16(4) is the reverse (Governor may attend Cabinet)."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "s.3(1)-(2), s.5(1)1, s.29(1)",
+      "quote": "Latvijas Banka shall participate in the definition of the monetary policy and implement it in conformity with the Statute and the legal acts of the European Central Bank.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro area (H-4): policy formulated within the Eurosystem; no-instructions clause s.3(2). No government role."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.5(1)1, s.29(1)",
+      "quote": "participate in the definition of the monetary policy and implement it",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Policy rates set by the Eurosystem in which LB participates; no government role (H-4)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "s.5(1)4, s.48(3), s.49(1); Transitional Provision 1 (FCMC law repealed)",
+      "quote": "Latvijas Banka shall govern and supervise the operation of the financial market and its participants (except for the case when these tasks are performed by the European Central Bank in accordance with ... Regulation No 1024/2013)",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "From 1 Jan 2023 the FCMC is merged into LB, the sole national supervisor (ECB SSM for significant banks). Under the 1992 law supervision lay with the FCMC. H-1 counter-signal: author's history shows no reform 2021-2023; if author kept the old value he has not recoded the new law. 0.50 possible if SSM sharing is counted."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "s.5(1)16",
+      "quote": "consult the Saeima and the Cabinet on monetary policy issues and other issues related to the performance of the tasks of Latvijas Banka, including on issues of economic and fiscal policy which affect the effectiveness of monetary policy implementation",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "General advisory task only; no role in approving or opining on the budget or debt. 0.50 possible if the fiscal-policy consultation duty is read as a required opinion."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "s.3(1)-(2), s.4(1)",
+      "quote": "such legal entities are not entitled to give instructions to Latvijas Banka, members of the Council of Latvijas Banka ... or try otherwise influence them",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No override/conflict procedure; independence and no-instructions clause, price stability primary objective (H-4)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "s.4(1)-(2)",
+      "quote": "In accordance with the Treaty on the Functioning of the European Union, the primary objective of the operation of Latvijas Banka is to maintain price stability.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Financial stability and EU economic policies supported 'without prejudice to the primary objective'."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National law delegates explicitly to TFEU art. 123 (H-4): overdrafts/credit facilities to public bodies prohibited."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Monetary financing prohibited; secondary-market purchases not addressed by national law (H-4)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited; most independent option applied (hypothesis: author scores IV.3-IV.7 at 1 when advances are prohibited). s.35: LB may act as fiscal agent only."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited; most independent option applied (hypothesis: author scores IV.3-IV.7 at 1 when advances are prohibited). s.35: LB may act as fiscal agent only."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited; most independent option applied (hypothesis: author scores IV.3-IV.7 at 1 when advances are prohibited). s.35: LB may act as fiscal agent only."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited; most independent option applied (hypothesis: author scores IV.3-IV.7 at 1 when advances are prohibited). s.35: LB may act as fiscal agent only."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited; most independent option applied (hypothesis: author scores IV.3-IV.7 at 1 when advances are prohibited). s.35: LB may act as fiscal agent only."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.6 (cross-ref. TFEU art. 123, ESCB Statute art. 21)",
+      "quote": "Latvijas Banka is prohibited to perform monetary financing in accordance with Article 123 of the Treaty on the Functioning of the European Union and Article 21 of the Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "TFEU art. 123 prohibits direct purchase of public debt instruments; cross-referred by s.6."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "s.20",
+      "quote": "The capital of Latvijas Banka is 100 million euros.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2: amount stated but no provisions on how/when capital is paid."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.20",
+      "quote": "The capital of Latvijas Banka is 100 million euros.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "s.23(3); no recapitalisation clause",
+      "quote": "The reserve capital shall be formed for the covering of the potential losses. Such part of the losses for the covering of which there is not enough reserve capital shall be covered from the profit of the subsequent periods",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypotheses H-2/H-5: losses covered from reserves and future profits only; no state capitalisation or quasi-fiscal mandate. Transitional para. 6 (state budget covers legacy FCMC claims) is not capitalisation."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision; checked ss.20-26",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision; checked ss.20-26",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "low",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Law silent on treasury-to-bank transfers; any such transfer would need the State budget law. Silence rule for V.5 untested (H-2)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.21(1)",
+      "quote": "Latvijas Banka has its own budget to be approved by the Council of Latvijas Banka.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s.22(2)",
+      "quote": "Financial statements and annual reports shall be approved by the Council of Latvijas Banka.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "s.84(1)-(3)",
+      "quote": "Other audits at Latvijas Banka shall be performed by the State Audit Office",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Financial statements audited by independent external auditors (ECB-recommended, EU Council-approved), but the State Audit Office audits LB's other (non-ESCB) activities. 0.50/1.00 possible if only the financial-statement audit counts."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "s.23(1)",
+      "quote": "transfer the following into the State basic budget: 1) the part of the profit ... by the rate of the enterprise income tax ... 2) payments for the use of the State capital in the amount of 50 per cent of the profit",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Shares of profit to State budget fixed by law; remainder to reserve capital (s.23(3))."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "s.23(2)-(3)",
+      "quote": "After carrying out the deductions referred to in this Section, the remainder of the profit of Latvijas Banka shall be transferred to the reserve capital.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reserve allocation set by statutory formula; Council may reduce the 50% State share to increase reserves (s.23(2)), so 0.67 (CB discretion) is the alternative."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "s.23(1)",
+      "quote": "Latvijas Banka shall, within three working days after the Council of Latvijas Banka has approved the annual report, transfer the following into the State basic budget",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Transfers only after approval of the annual report; no interim payments."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "s.22(2)",
+      "quote": "Latvijas Banka shall prepare financial statements in accordance with the legal acts on accounting and financial statements of the European Central Bank binding on the European System of Central Banks.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Law does not mention unrealised profits; ECB accounting rules (cross-referred) exclude unrealised gains from distributable profit. H-2/H-4."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "s.83",
+      "quote": "Latvijas Banka shall, not less than twice a year, provide information to the responsible committee of the Saeima on the operation of Latvijas Banka",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual report to the Saeima within 3 working days of approval + at least twice-yearly reporting to the Saeima committee; executive informed only ad hoc (s.23(2), s.51(2)). 0.75 is the alternative."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "s.22(2), s.84(1), s.83(1)",
+      "quote": "The audit of financial statements of Latvijas Banka shall be performed by independent external auditors recommended by the Governing Council of the European Central Bank and approved by the Council of the European Union.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LV_CBLR_2021-10_Law%20on%20the%20Bank%20of%20Latvia%201992.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual financial statements under ECB accounting rules, independently audited, submitted to the Saeima."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

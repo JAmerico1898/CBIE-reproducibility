@@ -1,0 +1,515 @@
+{
+ "country": "South Korea",
+ "iso_a3": "KOR",
+ "imf_country_code": 542,
+ "year": 2023,
+ "mode": "TRAIN",
+ "not_in_romelli": false,
+ "statutes": [
+  {
+   "title": "한국은행법 (Bank of Korea Act), as amended by Act No. 15427 of 13 Mar 2018 (version in force 13 Mar 2018 - 16 May 2024)",
+   "identifier": "법률 제15427호",
+   "consolidated_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Bank of Korea Act, English reprint 2018-03 (cbidata.org)",
+   "identifier": "KR_CBLR_2018-03",
+   "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/KR_CBLR_2018-03_Bank%20of%20Korea%20Act.pdf",
+   "accessed": "2026-10-29"
+  }
+ ],
+ "amendment_check": {
+  "amended": false,
+  "enacted_on": null,
+  "in_force_on": null,
+  "sources_checked": [
+   {
+    "source": "law.go.kr version history (연혁) of 한국은행법, lsId 001550",
+    "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=251083&efYd=20240517",
+    "accessed": "2026-10-29",
+    "result": "Only amendment after 2018: Act 19409 (enacted 2023-05-16, in force 2024-05-17, via 국가유산기본법) rewording art. 53-3 (commemorative coins); no CBIE-relevant change. Full text diffed against 2018 version."
+   }
+  ]
+ },
+ "questions": {
+  "cbie_board_q1": {
+   "score": 0.25,
+   "option": "By executive branch collectively (e.g. council of ministers)",
+   "basis": "BOK Act art. 33(1): Governor appointed by the President after deliberation of the State Council (cabinet) and a National Assembly confirmation hearing (non-binding).",
+   "quote": "총재는 국무회의 심의와 국회 인사청문을 거쳐 대통령이 임명한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The Governor shall be appointed by the President after deliberation by the State Council and a confirmation hearing of the National Assembly.' Cabinet deliberation read as collective executive; the hearing is non-binding, so not a council incl. legislature. Alternative 0.00 (President alone)."
+  },
+  "cbie_board_q2": {
+   "score": 0.25,
+   "option": "Equal to 4 years",
+   "basis": "BOK Act art. 33(2): Governor's term is 4 years.",
+   "quote": "총재의 임기는 4년으로 하며, 한 차례만 연임할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The term of office of the Governor shall be four years, and he/she may be reappointed only once.'"
+  },
+  "cbie_board_q3": {
+   "score": 0.5,
+   "option": "Restricted to two consecutive terms",
+   "basis": "BOK Act art. 33(2): Governor may be reappointed only once.",
+   "quote": "총재의 임기는 4년으로 하며, 한 차례만 연임할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: '...may be reappointed only once' = max two consecutive terms."
+  },
+  "cbie_board_q4": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "BOK Act art. 18(1): MPC members (art. 13(1) includes the Governor as member/chair; art. 13(4) defines 'member') may not be dismissed against their will except for disqualification (art. 17), mental/physical incapacity, or breach of statutory duties.",
+   "quote": "위원은 다음 각 호의 어느 하나에 해당하는 경우를 제외하고는 임기 중 그 의사(意思)에 반하여 해임되지 아니한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'No member shall be dismissed against his/her will during the term except...' (grounds: art. 17 disqualification, incapacity, breach of duty under this Act). 'Member' (위원) covers all seven incl. Governor."
+  },
+  "cbie_board_q5": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "BOK Act art. 20: MPC members (incl. Governor) may not concurrently hold office as National Assembly/local council member or national/local public official, or any other remunerated post. Art. 41 additionally bars other duties without approval of the appointing authority.",
+   "quote": "위원은 재직 중 다음 각 호의 어느 하나에 해당하는 직(職)을 겸하거나 영리를 목적으로 하는 사업을 해서는 아니 된다. 1. 국회의원 또는 지방의회의원의 직 2. 국가공무원 또는 지방공무원의 직",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'No member shall, while in office, concurrently hold: 1. National Assembly or local council member; 2. state or local public official...' Government office is flatly barred by art. 20; art. 41's approval clause concerns other duties."
+  },
+  "cbie_board_q6": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "No provision on positive qualifications for the Governor: art. 13(3) sets expertise requirements only for members under art. 13(1) items 3-7; art. 33 sets none; art. 17 lists only negative disqualifications. Checked arts. 13, 17, 33.",
+   "quote": "제1항제3호부터 제7호까지의 위원은 금융ㆍ경제 또는 산업에 관하여 풍부한 경험이 있거나 탁월한 지식을 가진 사람으로서",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Quote shows the expertise requirement is limited to items 3-7 (not the Governor, item 1). Per hypothesis H-2 (silence = No)."
+  },
+  "cbie_board_q7": {
+   "score": 0.0,
+   "option": "By one or more members of the executive branch",
+   "basis": "BOK Act art. 13(3): five appointed MPC members are appointed by the President on recommendation of the Minister of Economy and Finance, the Governor, the FSC chair, the Korea Chamber of Commerce and Industry chair and the Korea Federation of Banks chair; art. 36(1): Senior Deputy Governor appointed by the President on the Governor's recommendation.",
+   "quote": "대통령령으로 정하는 바에 따라 추천기관의 추천을 받아 대통령이 임명한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: '...appointed by the President upon recommendation of the recommending institutions.' Appointing authority is the President alone; recommendations partly from the BOK and private bodies. Alternatives 0.25/0.75 if mixed nomination is credited."
+  },
+  "cbie_board_q8": {
+   "score": 0.25,
+   "option": "Equal to 4 years",
+   "basis": "BOK Act art. 15(1): term of the five appointed MPC members is 4 years; art. 36(2): Senior Deputy Governor (ex officio MPC member) 3 years.",
+   "quote": "제13조제1항제3호부터 제7호까지의 위원의 임기는 4년으로 하며, 연임할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The term of office of members under Art. 13(1) 3-7 shall be four years, and they may be reappointed.' 5 of 6 non-governor members have 4 years; deputy governor 3 years."
+  },
+  "cbie_board_q9": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "BOK Act art. 15(1): appointed members may be reappointed (no limit); art. 36(2): Senior Deputy Governor reappointable once.",
+   "quote": "제13조제1항제3호부터 제7호까지의 위원의 임기는 4년으로 하며, 연임할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: '...four years, and they may be reappointed' (unrestricted)."
+  },
+  "cbie_board_q10": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "BOK Act art. 18(1): members may be dismissed only for disqualification (art. 17), incapacity, or breach of statutory duties.",
+   "quote": "위원은 다음 각 호의 어느 하나에 해당하는 경우를 제외하고는 임기 중 그 의사(意思)에 반하여 해임되지 아니한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'No member shall be dismissed against his/her will during the term except...' non-policy grounds only."
+  },
+  "cbie_board_q11": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "BOK Act art. 20: MPC members may not hold legislative or public-official posts or other paid posts.",
+   "quote": "위원은 재직 중 다음 각 호의 어느 하나에 해당하는 직(職)을 겸하거나 영리를 목적으로 하는 사업을 해서는 아니 된다. 1. 국회의원 또는 지방의회의원의 직 2. 국가공무원 또는 지방공무원의 직",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: see I.5."
+  },
+  "cbie_board_q12": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "BOK Act art. 13(3): appointed members must have abundant experience or outstanding knowledge in finance, economy or industry.",
+   "quote": "제1항제3호부터 제7호까지의 위원은 금융ㆍ경제 또는 산업에 관하여 풍부한 경험이 있거나 탁월한 지식을 가진 사람으로서",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'Members under items 3-7 shall be persons with abundant experience or outstanding knowledge of finance, economy or industry.'"
+  },
+  "cbie_board_q13": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "BOK Act art. 15(2) (added 2018): a late-appointed member's term is deemed to start at the predecessor's expiry, fixing the term schedule; Addenda of Act 15427 art. 2 gives one seat a one-off 3-year term to stagger expiries.",
+   "quote": "전임위원의 임기만료 즉시 임명되지 아니한 위원의 경우(전임위원과 추천기관이 같은 경우를 말한다) 제1항의 임기는 전임위원의 임기만료 즉시 개시된 것으로 본다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'For a member not appointed immediately on the predecessor's expiry, the term shall be deemed to start immediately upon that expiry.' Addendum art. 2 (English reprint, cbidata): the first post-2018 appointee to that seat serves 'three years'. No explicit 'staggering' wording; alternative 0."
+  },
+  "cbie_board_q14": {
+   "score": 0.5,
+   "option": "No, but without voting rights",
+   "basis": "BOK Act art. 13(1): no government official sits on the MPC; art. 91: Vice Minister of Economy and Finance or FSC Vice-Chair may attend MPC meetings and speak (non-voting).",
+   "quote": "기획재정부차관 또는 금융위원회 부위원장은 금융통화위원회 회의에 열석(列席)하여 발언할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The Vice Minister of Economy and Finance or the Vice Chairman of the FSC may attend and speak at MPC meetings.' Attendance optional ('may'); alternative 1.00 if only mandatory membership counts."
+  },
+  "cbie_policy_q1": {
+   "score": 1.0,
+   "option": "Central bank alone",
+   "basis": "BOK Act arts. 12 and 28: the MPC is the BOK's policy-making body and decides monetary and credit policy; art. 6(1): inflation target set by BOK in consultation with government.",
+   "quote": "한국은행에 정책결정기구로서 금융통화위원회를 둔다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The MPC shall be established in the BOK as its policy-making body.' Art. 6(1) '한국은행은 정부와 협의하여 물가안정목표를 정한다' (BOK sets the inflation target in consultation with the Government) - alternative 0.67."
+  },
+  "cbie_policy_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "BOK Act art. 28 item 3: MPC decides standards and interest rates for BOK rediscount and other credit to financial institutions.",
+   "quote": "한국은행의 금융기관에 대한 재할인 또는 그 밖의 여신업무(與信業務)의 기준 및 이자율",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'standards and interest rates of rediscount and other credit operations of the BOK to financial institutions' (MPC power)."
+  },
+  "cbie_policy_q3": {
+   "score": 1.0,
+   "option": "Banking supervision not entrusted to the central bank",
+   "basis": "BOK Act art. 88(1): BOK may only request the Financial Supervisory Service (established under the FSC Act) to examine banks and allow joint examinations; supervision lies with FSC/FSS.",
+   "quote": "「금융위원회의 설치 등에 관한 법률」에 따라 설립된 금융감독원(이하 “금융감독원”이라 한다)에 구체적 범위를 정하여 금융기관에 대한 검사를 요구할 수 있으며",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'may request the FSS... to examine financial institutions within a specified scope.' BOK has request/joint-examination rights only; alternative 0.50 if read as shared supervision."
+  },
+  "cbie_policy_q4": {
+   "score": 0.0,
+   "option": "No involvement at all",
+   "basis": "No provision giving the BOK a role in approving or opining on the government budget or debt; art. 93 only requires government to hear MPC on important monetary/financial policies; art. 75(2) debt ceiling set by National Assembly. Checked arts. 75, 90-94.",
+   "quote": "정부는 금융통화에 관한 중요한 정책을 수립할 때에는 금융통화위원회의 의견을 들어야 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The Government shall hear the MPC's opinion when formulating important policies on money and finance' - not budget/debt. Per H-2."
+  },
+  "cbie_policy_q5": {
+   "score": 0.2,
+   "option": "The executive branch on policy issues, subject to due process and possible protest by the bank",
+   "basis": "BOK Act art. 92: Minister of Economy and Finance may request reconsideration of an MPC decision conflicting with government economic policy; if MPC re-adopts by 5+ votes, the President makes the final decision; the request must be made public.",
+   "quote": "제1항에 따른 재의 요구가 있는 경우에 금융통화위원회가 위원 5명 이상의 찬성으로 전과 같은 의결을 하였을 때에는 대통령이 이를 최종 결정한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'Where the MPC re-adopts the same resolution with 5 or more votes, the President shall make the final decision.'"
+  },
+  "cbie_obj": {
+   "score": 1.0,
+   "option": "Price stability is the single or primary objective",
+   "basis": "BOK Act art. 1(1): purpose is price stability through monetary and credit policy; art. 1(2): BOK shall pay attention to financial stability; art. 4(1): harmonise with government economic policy only so far as not impairing price stability.",
+   "quote": "효율적인 통화신용정책의 수립과 집행을 통하여 물가안정을 도모함으로써 국민경제의 건전한 발전에 이바지함을 목적으로 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'to contribute to sound development of the national economy by pursuing price stability through efficient monetary and credit policy.' Financial stability is a consideration ('유의'), subordinate."
+  },
+  "cbie_lending_q1": {
+   "score": 0.33,
+   "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+   "basis": "BOK Act art. 75(1)-(2): BOK may extend overdrafts/other credit to government and underwrite government bonds directly; the total, together with all government debt, may not exceed the borrowing ceiling resolved by the National Assembly.",
+   "quote": "제1항에 따른 여신과 직접 인수한 국채의 총액은 금융기관과 일반에 대하여 정부가 부담하는 모든 채무를 합하여 국회가 의결한 기채(起債) 한도를 초과할 수 없다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The total of such credit and directly underwritten bonds, together with all government debt, shall not exceed the borrowing ceiling resolved by the National Assembly.' Overall debt ceiling = loose (H-5)."
+  },
+  "cbie_lending_q2": {
+   "score": 0.25,
+   "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+   "basis": "BOK Act art. 75(1): BOK may directly underwrite government bonds; art. 76: may directly underwrite government-guaranteed bonds; subject to art. 75(2) ceiling.",
+   "quote": "한국은행은 정부에 대하여 당좌대출 또는 그 밖의 형식의 여신을 할 수 있으며, 정부로부터 국채를 직접 인수할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The BOK may extend overdrafts or other credit to the Government and may directly underwrite government bonds.' Limit = art. 75(2) NA ceiling."
+  },
+  "cbie_lending_q3": {
+   "score": 1.0,
+   "option": "Central bank defines terms and conditions",
+   "basis": "BOK Act art. 75(3): interest rate and other conditions of credit to government are set by the MPC.",
+   "quote": "제1항에 따른 여신에 대한 이율이나 그 밖의 조건은 금융통화위원회가 정한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'Interest rates and other conditions of the credit shall be determined by the MPC.'"
+  },
+  "cbie_lending_q4": {
+   "score": 0.33,
+   "option": "All of the above plus public enterprises",
+   "basis": "BOK Act art. 75: government; art. 77: government agencies (government-designated corporations performing public functions), loans guaranteed by government; local governments not mentioned. Art. 80 allows crisis credit to for-profit enterprises by 4+ MPC votes.",
+   "quote": "한국은행은 정부대행기관의 예금을 받고, 이에 대하여 대출할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": true,
+   "note": "Gloss: 'The BOK may accept deposits from government agencies and lend to them.' Art. 80 crisis lending to for-profit firms could support 0.00 under a literal reading; flagged."
+  },
+  "cbie_lending_q5": {
+   "score": 1.0,
+   "option": "As an absolute cash amount",
+   "basis": "BOK Act art. 75(2): the limit is the borrowing ceiling (amount) resolved by the National Assembly, not a percentage of revenue, expenditure or BOK liabilities.",
+   "quote": "국회가 의결한 기채(起債) 한도를 초과할 수 없다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": true,
+   "note": "Gloss: 'shall not exceed the borrowing ceiling resolved by the National Assembly.' Ceiling is an amount voted by the legislature; mapping uncertain."
+  },
+  "cbie_lending_q6": {
+   "score": 0.0,
+   "option": "No mention of maturity in the law",
+   "basis": "No provision on maturity of credit to government; art. 75(3) delegates 'other conditions' to MPC. Checked arts. 75-78.",
+   "quote": "제1항에 따른 여신에 대한 이율이나 그 밖의 조건은 금융통화위원회가 정한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Per hypothesis H-2 (silence = 0.00)."
+  },
+  "cbie_lending_q7": {
+   "score": 0.5,
+   "option": "Interest rates not specified in law",
+   "basis": "BOK Act art. 75(3): interest rate set by MPC; law does not require market rates.",
+   "quote": "제1항에 따른 여신에 대한 이율이나 그 밖의 조건은 금융통화위원회가 정한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'Interest rates... shall be determined by the MPC.' Printed option used; per H-Q7 the author's scale may put this at 0.25 or 0.75."
+  },
+  "cbie_lending_q8": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "BOK Act arts. 75(1) and 76(1): BOK may directly underwrite government and government-guaranteed bonds (primary market).",
+   "quote": "한국은행은 원리금 상환에 대하여 정부가 보증한 채권을 직접 인수할 수 있다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The BOK may directly underwrite bonds whose principal and interest are guaranteed by the Government.' Also art. 75(1) direct underwriting of government bonds."
+  },
+  "cbie_finindep_q1": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "BOK Act art. 2: BOK is a special juridical person without capital; no provision on payment of initial capital.",
+   "quote": "한국은행은 무자본 특수법인으로 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The BOK shall be a special juridical person without capital.'"
+  },
+  "cbie_finindep_q2": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "BOK Act art. 2: no capital, hence no authorized capital quantified.",
+   "quote": "한국은행은 무자본 특수법인으로 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: see V.1."
+  },
+  "cbie_finindep_q3": {
+   "score": 1.0,
+   "option": "Government should maintain central capital integrity",
+   "basis": "BOK Act art. 100: losses are covered from reserves and, where insufficient, by the Government under the National Finance Act.",
+   "quote": "적립금이 부족할 때에는 「국가재정법」에서 정하는 바에 따라 정부가 보전한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'where reserves are insufficient, the Government shall compensate [the loss] as prescribed by the National Finance Act.'"
+  },
+  "cbie_finindep_q4": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "BOK Act art. 100: government loss coverage runs through the National Finance Act (budget process); no automatic contribution upon BOK request. Checked arts. 2, 99-100.",
+   "quote": "적립금이 부족할 때에는 「국가재정법」에서 정하는 바에 따라 정부가 보전한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Mandatory but not automatic on request; alternative 1.00 if the 'shall compensate' duty is read as automatic."
+  },
+  "cbie_finindep_q5": {
+   "score": 0.0,
+   "option": "The transfer requires an act of the legislature",
+   "basis": "BOK Act art. 100: government compensation of losses 'as prescribed by the National Finance Act', i.e. through budget appropriation approved by the National Assembly.",
+   "quote": "적립금이 부족할 때에는 「국가재정법」에서 정하는 바에 따라 정부가 보전한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Interpretation: National Finance Act route = budget appropriation; alternative 0.50 (Treasury approval)."
+  },
+  "cbie_finindep_q6": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "BOK Act art. 98(1)-(2): budget is finalised by MPC resolution, but salary-type and other budget items prescribed by decree require prior approval of the Minister of Economy and Finance.",
+   "quote": "제1항의 예산 중 급여성 경비 등 대통령령으로 정하는 예산에 대해서는 미리 기획재정부장관의 승인을 받아야 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'For budget items such as salary-type expenses prescribed by Presidential Decree, prior approval of the Minister of Economy and Finance shall be obtained.' Ex-ante partial approval, so not exclusive; alternative 0.50."
+  },
+  "cbie_finindep_q7": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "BOK Act art. 29 item 3: MPC deliberates and decides the budget and settlement of accounts; art. 98(4) only requires submission of the audited settlement to the NA committee and MoEF (no approval).",
+   "quote": "한국은행의 예산 및 결산에 관한 사항",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'matters concerning budget and settlement of accounts of the BOK' (MPC decision powers, art. 29)."
+  },
+  "cbie_finindep_q8": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "BOK Act art. 95: BOK is audited every year by the Board of Audit and Inspection.",
+   "quote": "한국은행은 매년 감사원의 감사를 받는다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The BOK shall be audited annually by the Board of Audit and Inspection.'"
+  },
+  "cbie_finindep_q9": {
+   "score": 1.0,
+   "option": "Prescribed by the statute / central bank charter",
+   "basis": "BOK Act art. 99: net profit after depreciation: 30% to legal reserve; optional special-purpose reserves with government approval; remainder paid to government revenue.",
+   "quote": "한국은행은 결산상 순이익금을 제1항과 제2항에 따라 처분한 후 나머지가 있을 때에는 이를 정부에 세입(歲入)으로 납부하여야 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'After disposal under (1) and (2), any remainder shall be paid to the Government as revenue.'"
+  },
+  "cbie_finindep_q10": {
+   "score": 1.0,
+   "option": "The decision is just on objective criteria established precisely by the statute",
+   "basis": "BOK Act art. 99(1): 30% of net profit to reserves each year.",
+   "quote": "결산상 순이익금의 100분의 30을 매년 적립하여야 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: '30/100 of the net profit shall be set aside annually as reserves.' Special-purpose reserves (art. 99(2)) need government approval - noted."
+  },
+  "cbie_finindep_q11": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "No provision allowing interim payments; art. 99 distributes the settled net profit for each fiscal year after settlement. Checked arts. 97-100.",
+   "quote": "한국은행은 회계연도마다 결산상 순이익금을 자산의 감가상각에 충당한 후",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'for each fiscal year, the BOK shall apply the settled net profit to depreciation...' Per hypothesis H-2."
+  },
+  "cbie_finindep_q12": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "No provision excluding unrealized gains from distributable profit; art. 99 uses 'settled net profit' (결산상 순이익금) without exclusion. Checked arts. 97-101.",
+   "quote": "한국은행은 회계연도마다 결산상 순이익금을 자산의 감가상각에 충당한 후",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": true,
+   "note": "Silence read as 'not excluded' per hypothesis H-2 (to test); alternative 1.00."
+  },
+  "cbie_report_q1": {
+   "score": 1.0,
+   "option": "Reports to the executive branch and informs at least annually to Congress.",
+   "basis": "BOK Act art. 102(1): annual report submitted to the Government and published; art. 96(1): report on monetary policy and financial stability submitted to the National Assembly at least twice a year.",
+   "quote": "한국은행은 매년 2회 이상 통화신용정책의 수행상황과 거시 금융안정상황에 대한 평가보고서를 작성하여 국회에 제출하여야 한다.",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The BOK shall prepare and submit to the National Assembly, at least twice a year, a report on monetary policy conduct and macro-financial stability.'"
+  },
+  "cbie_report_q2": {
+   "score": 1.0,
+   "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+   "basis": "BOK Act art. 98(4): externally audited annual settlement (financial statements, schedules and audit report of an accounting firm) submitted to NA committee and MoEF; art. 101: balance sheet published monthly.",
+   "quote": "총재는 회계연도가 끝난 후 2개월 이내에 외부감사를 받은 해당 연도 결산서(재무제표와 그 부속명세서 및 「공인회계사법」 제23조에 따른 회계법인의 감사보고서를 포함한다)를",
+   "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=202626&efYd=20180313",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'Within two months after the fiscal year, the Governor shall submit the externally audited settlement (financial statements, schedules and the accounting firm's audit report)...'"
+  }
+ },
+ "computed": {
+  "cbie_board": null,
+  "cbie_policy": null,
+  "cbie_obj": null,
+  "cbie_lending": null,
+  "cbie_finindep": null,
+  "cbie_report": null,
+  "cbie_index": null,
+  "cbie_board_ref": null,
+  "cbie_policy_ref": null,
+  "cbie_obj_ref": null,
+  "cbie_lending_ref": null,
+  "cbie_finindep_ref": null,
+  "cbie_report_ref": null,
+  "cbie_index_ref": null
+ }
+}

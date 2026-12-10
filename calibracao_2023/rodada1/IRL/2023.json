@@ -1,0 +1,527 @@
+{
+  "country": "Ireland",
+  "iso_a3": "IRL",
+  "imf_country_code": 178,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Central Bank Act 1942 (Revised, updated to 5 December 2022; Law Reform Commission) - cbidata 2022-12 reprint",
+      "identifier": "No. 22 of 1942",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Central Bank Act 1942 (Revised, updated to 1 August 2026) - used to check 2023 amendments",
+      "identifier": "No. 22 of 1942",
+      "consolidated_url": "https://revisedacts.lawreform.ie/eli/1942/act/22/revised/en/pdf?annotations=true",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Central Bank Reform Act 2010 (Revised)",
+      "identifier": "No. 23 of 2010",
+      "consolidated_url": "https://revisedacts.lawreform.ie/eli/2010/act/23/front/revised/en/html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Central Bank of Ireland (Surplus Income) Regulations 1943",
+      "identifier": "S.I. No. 93 of 1943",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLA_1943-03_Central%20Bank%20of%20Ireland%20(Surplus%20Income)%20Regulations%201943.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "LRC Revised Act 1942 (to 1 Aug 2026) annotations",
+        "url": "https://revisedacts.lawreform.ie/eli/1942/act/22/revised/en/pdf?annotations=true",
+        "accessed": "2026-10-29",
+        "result": "2023 amendments (Central Bank (Individual Accountability Framework) Act 2023, 5/2023) touch enforcement provisions only; no 2023 change to coded provisions (ss.5-32M, Sch.1)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "CBA 1942 s.19(1)",
+      "quote": "\"The Governor shall be appointed by the President on the advice of the Government\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "President acts formally, but on the advice of the Government (cabinet) -> executive collectively. Alternative reading: head of state as 'King' option (0.50)."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "CBA 1942 s.19(3)",
+      "quote": "\"A person appointed as Governor holds office for 7 years from the date of the person's appointment\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.19(4)",
+      "quote": "\"The President, on the advice of the Government, may appoint a person holding office as Governor for a further period of 7 years ... This subsection applies whether the person was appointed under subsection (1) or this subsection.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment unlimited (applies also to reappointed Governors)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "CBA 1942 s.21(1)-(2),(4)",
+      "quote": "\"remove the Governor from office on the ground that the Governor has, because of ill-health, become permanently incapacitated ... remove the Governor from office on one or more specified grounds of serious misconduct.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s.21(4) allows referral to the CJEU consistent with ESCB Statute art.14.2."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CBA 1942 s.19(2),(5),(7)(d)-(f)",
+      "quote": "\"A person is not eligible for appointment as Governor if the person-- (a) is a member of either House of the Oireachtas ... (b) is a member of the European Parliament ... (c) is a member of a local authority\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Incompatibility with elected political office (and directorships of financial institutions, s.19(5)); no explicit bar on other executive offices."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in CBA 1942 on qualifications of the Governor; checked s.19 (only ineligibility grounds) and s.24(1) (applies to appointed Commission members only)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence -> 'No')."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "CBA 1942 s.18CA(1)(b); s.23B(1)",
+      "quote": "\"(b) at least 6, but no more than 8, other members appointed by the Minister.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Commission = Governor, Head of Central Banking, Head of Financial Regulation (appointed by the Commission with the Minister's consent, s.23B), Secretary General of Dept of Finance, and 6-8 members appointed by the Minister for Finance."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "CBA 1942 s.24B(2); s.23C(2)",
+      "quote": "\"an appointed member of the Commission holds office as such for a period of 5 years\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Heads of Function: up to 5 years (s.23C(2))."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "CBA 1942 s.24B(4); s.23C(2)",
+      "quote": "\"An appointed member of the Commission shall not be entitled to serve more than 2 terms of office.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Heads of Function: reappointment allowed, total term not exceeding 10 years."
+    },
+    "cbie_board_q10": {
+      "score": 0.0,
+      "option": "At the executive branch's discretion",
+      "basis": "CBA 1942 s.25(3)",
+      "quote": "\"The Minister may remove an appointed member of the Commission from office-- (a) for proven misconduct or incompetence, or (b) if in the Minister's opinion it is necessary or desirable to do so to enable the Commission to function effectively.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Ground (b) is open-ended ministerial opinion -> discretion. Alternative: 0.17 if read as policy grounds. Heads of Function removable by the Commission for notified reasons (s.23C(7))."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CBA 1942 s.24(2); s.23B(4); s.25(2)(e)-(g)",
+      "quote": "\"A person is not eligible for appointment as a member of the Commission if he or she-- (a) is a member of either House of the Oireachtas\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Incompatibility with elected office for appointed members and Heads of Function; note the Secretary General of the Dept of Finance sits ex officio (captured in q14)."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.24(1); s.23B(1)",
+      "quote": "\"The Minister may appoint a person as a member of the Commission if and only if the Minister is of the opinion that the person has relevant knowledge of-- (a) accountancy, ... (c) banking, ... (f) economics\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Heads of Function: 'suitably qualified persons' (s.23B(1))."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.24B(3)",
+      "quote": "\"Of the first 8 persons appointed as members of the Commission-- (a) 2 or 3 ... first term of 5 years, (b) 2 or 3 ... first term of 4 years, and (c) 2 or 3 ... first term of 3 years.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "CBA 1942 s.18CA(1)(a)(iv); Sch.1 para 4",
+      "quote": "\"The Commission comprises-- (a) the persons for the time being holding or performing the duties of the following offices: ... (iv) Secretary General of the Department of Finance\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Secretary General of the Department of Finance is an ex officio voting member; Schedule 1 gives no voting restriction."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "CBA 1942 s.19A(2); s.6(1),(1A),(1B)",
+      "quote": "\"The Governor has sole responsibility for the performance of the functions imposed, and the exercise of powers conferred, on the Bank by or under the Rome Treaty or the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Monetary policy is an ESCB function; national law gives no role to government and s.6(1B) bars directions. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.6(1); s.19A(2)",
+      "quote": "\"The Bank shall perform all functions imposed, and exercise all powers conferred, on the Bank by or under the Rome Treaty or the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Policy rates set within the Eurosystem (ECB Governing Council); no government role. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "CBA 1942 s.5A(11)(b); s.6A(2)(b); s.18B(2)",
+      "quote": "\"the proper and effective regulation of financial service providers and markets, while ensuring that the best interests of consumers of financial services are protected\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Single integrated regulator since 2010; Commission must integrate central banking and financial regulation functions. SSM role of the ECB not coded (national law). Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in CBA 1942 giving the Bank a role in approving or opining on the government budget or debt; checked s.5A(1), s.6A(2)(d)",
+      "quote": "\"(d) the provision of analysis and comment to support national economic policy development\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s.6A(2)(d) is a general objective, not a legal requirement to opine on budget/debt. Per hypothesis H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "CBA 1942 s.6(1A)-(1B); s.6A(5); s.19B",
+      "quote": "\"nothing in the Central Bank Acts 1942 to 2010 authorises any person or authority to give any direction to, or require any action ... by, the Bank, the Governor or the Commission if compliance ... would be inconsistent with the Rome Treaty or the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s.19B: on budgetary issues with independence implications the Governor's decision is final."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "CBA 1942 s.6A(1)",
+      "quote": "\"In discharging its functions and exercising its powers as part of the European System of Central Banks, the primary objective of the Bank is to maintain price stability.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Other objectives in s.6A(2) (financial stability etc.); s.6A(6) support of EU policies without prejudice to price stability."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank Act 1942 (rev. to 5 Dec 2022) s.5A(10) and s.6(1); no national provision on advances/credit to government (checked Parts II, III, IIIA; ss.7-8 repealed; s.5B lists powers without any lending to the State)",
+      "quote": "\"(10) The Bank is required to perform its functions and exercise its powers in a manner consistent with the Rome Treaty and the ESCB Statute.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Irish law contains no own lending clause; it binds the Bank to the Rome Treaty (TFEU art.123 prohibits overdraft/credit facilities to public bodies and direct primary-market purchase). Scored as prohibition; dependent lending items set to the top option since no lending is permitted. Per hypothesis H-4 (euro area: national law, Treaty only where national law cross-refers). Alternative (silence => 'no legal limits') would give 0."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.9(1)-(2)",
+      "quote": "\"The capital of the Bank shall be the sum of forty thousand pounds whereof the sum of twenty-four thousand pounds shall be paid to the Bank by the Minister on the appointed day\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.9(1)",
+      "quote": "\"The capital of the Bank shall be the sum of forty thousand pounds\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "CBA 1942 s.9(1)-(2); no provision on maintenance of capital or recapitalisation",
+      "quote": "\"whereof the residue shall be paid to the Bank by the Minister at such time or times as may be agreed upon by the Board and the Minister.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only capital payments by the Minister out of the Central Fund are provided; no duty to maintain capital integrity."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in CBA 1942 for automatic recapitalisation; checked s.9, ss.32F-32J",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "CBA 1942 s.9(1)-(2)",
+      "quote": "\"the residue shall be paid to the Bank by the Minister at such time or times as may be agreed upon by the Board and the Minister.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only treasury-to-bank transfer in the Act is the capital, timed by agreement with the Minister for Finance and charged on the Central Fund."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.5,
+      "option": "Ex-post approval by the government",
+      "basis": "CBA 1942 s.32C; s.32D(3); s.32I(2); s.18B(1); s.19B",
+      "quote": "\"The Bank may apply an amount under subsection (1) only if the Minister so approves.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Commission manages the Bank's affairs and the Governor decides budgetary issues touching independence (s.19B), but regulatory-function estimates go to the Minister (s.32C), levy regulations need ministerial approval (s.32D(3)) and shortfall funding needs ministerial approval (s.32I). Mixed -> middle option; option label does not fit exactly."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.32J(3)-(6)",
+      "quote": "\"the Bank shall prepare and transmit to the Comptroller and Auditor General a statement of accounts for the financial year concerned. The statement shall be in a form approved by the Minister after consulting the Bank.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Bank prepares its accounts; government only approves the form and lays them before the Oireachtas; no government adoption."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.32J(5),(7)",
+      "quote": "\"The Comptroller and Auditor General shall audit, certify and report on the statement of accounts\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Additional ESCB art.27 audit possible (s.32J(7))."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "CBA 1942 s.32H(1)",
+      "quote": "\"The Bank shall pay its surplus income as and when determined under this section into the Exchequer in such manner as the Minister directs\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Destination of profits fixed by statute; determination of surplus delegated to Minister's regulations (s.32H(2)). Alternative 0.33/0."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.33,
+      "option": "The decision is made by the central bank in consultation with the government",
+      "basis": "CBA 1942 s.32H(2); S.I. 93/1943 regs 4-5",
+      "quote": "\"The Minister may, after consultation with the Bank, make regulations providing for the periodic determination of the Bank's surplus income and, in particular, such regulations may-- (a) enable provision to be made for reserves\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reserve framework set by Minister's regulations after consulting the Bank; S.I. 93/1943 lets the Board transfer to reserves as it thinks fit up to 20% of the balance (regulation-level, noted per H-3; current validity of the 1943 regs not verified)."
+    },
+    "cbie_finindep_q11": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "CBA 1942 s.32H(1)",
+      "quote": "\"may at any time pending such determination pay into the Exchequer such sums on account of surplus income as may be agreed on by the Minister and the Bank.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision in CBA 1942 excluding unrealised gains from surplus income; checked s.32H and S.I. 93/1943",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence read as not excluded)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "CBA 1942 s.32K(1),(3),(4); s.32L(5)-(6)",
+      "quote": "\"Within 6 months after the end of each financial year, the Bank shall prepare a report of its operations during the year and present the report to the Minister.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Report laid before each House (s.32K(3)); periodical returns to the Minister (s.32K(4)); annual performance statement laid before Oireachtas and Governor must appear before committees (s.32L). Alternative 0.75."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "CBA 1942 s.32J(3),(5),(6)",
+      "quote": "\"The Comptroller and Auditor General shall audit, certify and report on the statement of accounts and, as soon as practicable after completing the report, give it and the statement of accounts to the Minister.\"",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IE_CBLR_2022-12_Central%20Bank%20Act%201942.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Certification by the C&AG (public-sector auditor); ESCB art.27 external audit only optional (s.32J(7)). Alternative 1.00."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

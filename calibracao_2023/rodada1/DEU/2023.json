@@ -1,0 +1,521 @@
+{
+  "country": "Germany",
+  "iso_a3": "DEU",
+  "imf_country_code": 134,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Gesetz über die Deutsche Bundesbank (BBankG), Neufassung 22.10.1992, last amended Art. 8 G v. 19.7.2024 (only §31 changed since 2021)",
+      "identifier": "BGBl. I 1992 S. 1782",
+      "consolidated_url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Grundgesetz Art. 88",
+      "identifier": "GG",
+      "consolidated_url": "https://www.gesetze-im-internet.de/gg/art_88.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Kreditwesengesetz §7",
+      "identifier": "KWG",
+      "consolidated_url": "https://www.gesetze-im-internet.de/kredwg/__7.html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "buzer.de BBankG change list",
+        "url": "https://www.buzer.de/gesetz/866/l.htm",
+        "accessed": "2026-10-29",
+        "result": "no change to coded provisions 2021-2024 (only §31 staff rules: 2021, 2024)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "BBankG §7(3): President appointed by the Federal President on proposal of the Federal Government (after hearing the Vorstand).",
+      "quote": "Die Mitglieder des Vorstands werden vom Bundespräsidenten bestellt. Die Bestellung des Präsidenten und des Vizepräsidenten sowie eines weiteren Mitglieds erfolgt auf Vorschlag der Bundesregierung",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Members appointed by the Federal President; President on proposal of the Federal Government (collective cabinet). Federal President + cabinet both executive; coded 0.25 (collective executive)."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "BBankG §7(3) sentence 5: eight-year term, exceptionally shorter but at least five years.",
+      "quote": "Die Mitglieder werden für acht Jahre, ausnahmsweise auch für kürzere Zeit, mindestens jedoch für fünf Jahre bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "8 years as rule -> 6-8 band; exception allows down to 5 years (would be 0.50). Rule term coded."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision on reappointment in BBankG (checked §7 and whole act); reappointment not excluded -> 'Yes' per hypothesis H-2.",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2 (silence on reappointment -> not excluded)."
+    },
+    "cbie_board_q4": {
+      "score": 1.0,
+      "option": "No provision for dismissal",
+      "basis": "No provision for dismissal in BBankG (checked §7, §§11-13, §38). ESCB Statute art. 14.2 not cross-referenced by BBankG, so not used (H-4).",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypotheses H-2 and H-4. If the author applies ESCB Statute art. 14.2 the code would be 0.83 (non-policy reasons)."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision in BBankG prohibiting Vorstand members from holding other government offices (checked §7, §31-32).",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2. §7(4): members are in a public-law office relationship; no incompatibility clause."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §7(2): all Vorstand members (incl. President) must possess special professional suitability.",
+      "quote": "Die Mitglieder des Vorstands müssen besondere fachliche Eignung besitzen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "'Members of the Executive Board must have special professional qualifications.'"
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "BBankG §7(3): VP + 1 member proposed by Federal Government; other 3 members proposed by the Bundesrat in agreement with the Federal Government; all appointed by Federal President after hearing the Vorstand.",
+      "quote": "Die Bestellung des Präsidenten und des Vizepräsidenten sowie eines weiteren Mitglieds erfolgt auf Vorschlag der Bundesregierung, die der übrigen drei Mitglieder auf Vorschlag des Bundesrates im Einvernehmen mit der Bundesregierung.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Mixed: 2 of 5 executive (0.25), 3 of 5 Bundesrat (legislative chamber) with government consent. Coded 0.50 as dominant pattern; alternatives 0.25 or 0.75 (council incl. Vorstand hearing) plausible."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "BBankG §7(3) sentence 5 applies to all Vorstand members.",
+      "quote": "Die Mitglieder werden für acht Jahre, ausnahmsweise auch für kürzere Zeit, mindestens jedoch für fünf Jahre bestellt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "8 years rule, exceptionally at least 5."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision on reappointment in BBankG (checked §7); not excluded.",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_board_q10": {
+      "score": 1.0,
+      "option": "No provision for dismissal",
+      "basis": "No provision for dismissal in BBankG (checked §7, §38).",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypotheses H-2/H-4; with ESCB Statute art. 14.2 analogy would be 0.83."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision in BBankG prohibiting other offices for Vorstand members.",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §7(2) applies to all Vorstand members.",
+      "quote": "Die Mitglieder des Vorstands müssen besondere fachliche Eignung besitzen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms in BBankG (§7(3) sets term only).",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §7(2): Vorstand composed only of President, VP and four further members; no government representatives. §13(2) only invites the President to government deliberations.",
+      "quote": "Der Vorstand besteht aus dem Präsidenten und dem Vizepräsidenten und vier weiteren Mitgliedern.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government seat on the board."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "BBankG §3 (Bundesbank integral part of ESCB, participates in its tasks) and §12 (independent of instructions of the Federal Government).",
+      "quote": "Die Deutsche Bundesbank ist bei der Ausübung der Befugnisse, die ihr nach diesem Gesetz zustehen, von Weisungen der Bundesregierung unabhängig.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Monetary policy formulated within the ESCB; government has no role. Interpretation for euro-area NCB (H-4)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §3, §12, §19: rates set within the ESCB; no government role.",
+      "quote": "Sie wirkt an der Erfüllung seiner Aufgaben mit dem vorrangigen Ziel mit, die Preisstabilität zu gewährleisten",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Policy rates set by the ESCB/ECB, of which the Bundesbank is part; national act silent on government role."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "KWG §7(1)-(2): BaFin and Bundesbank cooperate; Bundesbank performs ongoing supervision, BaFin takes supervisory measures.",
+      "quote": "Die Bundesanstalt und die Deutsche Bundesbank arbeiten nach Maßgabe dieses Gesetzes zusammen. Unbeschadet weiterer gesetzlicher Maßgaben umfasst die Zusammenarbeit die laufende Überwachung der Institute durch die Deutsche Bundesbank.",
+      "url": "https://www.gesetze-im-internet.de/kredwg/__7.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Shared supervision BaFin/Bundesbank (KWG, not BBankG)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in BBankG giving the Bundesbank a role in the government budget or debt; §13(1) only general advice on monetary matters.",
+      "quote": "Die Deutsche Bundesbank hat die Bundesregierung in Angelegenheiten von wesentlicher währungspolitischer Bedeutung zu beraten",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advice on monetary policy matters is not a legal opinion on budget/debt."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "BBankG §12: independent of government instructions; supports general economic policy only insofar as compatible with ESCB tasks; no conflict-resolution procedure giving government priority.",
+      "quote": "Soweit dies unter Wahrung ihrer Aufgabe als Bestandteil des Europäischen Systems der Zentralbanken möglich ist, unterstützt sie die allgemeine Wirtschaftspolitik der Bundesregierung.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No override mechanism; central bank prevails on its objective."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "BBankG §3 (primary objective price stability); also Art. 88 GG.",
+      "quote": "Sie wirkt an der Erfüllung seiner Aufgaben mit dem vorrangigen Ziel mit, die Preisstabilität zu gewährleisten",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 88 GG: ECB 'dem vorrangigen Ziel der Sicherung der Preisstabilität verpflichtet' (https://www.gesetze-im-internet.de/gg/art_88.html)."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "BBankG §20: with Bund, Länder and other public administrations only the §19 Nr. 2-7 operations (not Nr. 1 loans) are permitted, plus intraday overdrafts; §21 (former cash advances) repealed; §25 limits other business.",
+      "quote": "Die Deutsche Bundesbank darf mit dem Bund, den Sondervermögen des Bundes, den Ländern und anderen öffentlichen Verwaltungen die in § 19 Nr. 2 bis 7 bezeichneten Geschäfte vornehmen; dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition follows from the enumerated-powers structure; Art. 123 TFEU not cross-referenced (H-4). Intraday overdrafts only."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "BBankG §19 Nr. 1: purchases of marketable securities on the open market with credit institutions and market participants, no quantitative limit; §20 excludes such operations with public administrations (no primary purchase).",
+      "quote": "am offenen Markt Forderungen, börsengängige Wertpapiere und Edelmetalle endgültig (per Kasse oder Termin) oder im Rahmen von Rückkaufsvereinbarungen kaufen oder verkaufen",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Secondary-market purchases of (incl. government) securities without statutory limit. Alternative 1.00 if author reads 'not allowed' for direct lending."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Advances prohibited (§20, see IV.1); no financing conditions set by government.",
+      "quote": "Die Deutsche Bundesbank darf mit dem Bund, den Sondervermögen des Bundes, den Ländern und anderen öffentlichen Verwaltungen die in § 19 Nr. 2 bis 7 bezeichneten Geschäfte vornehmen; dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to government prohibited (IV.1=1.00); worker's convention (not yet in conventions.md, inherited from Cukierman-style coding): when advances are prohibited the detail items of IV are coded at the top option. Needs TRAIN confirmation."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Advances prohibited (§20, see IV.1).",
+      "quote": "Die Deutsche Bundesbank darf mit dem Bund, den Sondervermögen des Bundes, den Ländern und anderen öffentlichen Verwaltungen die in § 19 Nr. 2 bis 7 bezeichneten Geschäfte vornehmen; dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to government prohibited (IV.1=1.00); worker's convention (not yet in conventions.md, inherited from Cukierman-style coding): when advances are prohibited the detail items of IV are coded at the top option. Needs TRAIN confirmation. Note §20 intraday overdrafts open to Bund, Länder and other public administrations."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Advances prohibited (§20, see IV.1); no limit formula needed.",
+      "quote": "Die Deutsche Bundesbank darf mit dem Bund, den Sondervermögen des Bundes, den Ländern und anderen öffentlichen Verwaltungen die in § 19 Nr. 2 bis 7 bezeichneten Geschäfte vornehmen; dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to government prohibited (IV.1=1.00); worker's convention (not yet in conventions.md, inherited from Cukierman-style coding): when advances are prohibited the detail items of IV are coded at the top option. Needs TRAIN confirmation."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Advances prohibited; only intraday overdrafts (§20).",
+      "quote": "Die Deutsche Bundesbank darf mit dem Bund, den Sondervermögen des Bundes, den Ländern und anderen öffentlichen Verwaltungen die in § 19 Nr. 2 bis 7 bezeichneten Geschäfte vornehmen; dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to government prohibited (IV.1=1.00); worker's convention (not yet in conventions.md, inherited from Cukierman-style coding): when advances are prohibited the detail items of IV are coded at the top option. Needs TRAIN confirmation. Intraday = within 6 months."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Advances prohibited (§20, see IV.1).",
+      "quote": "Die Deutsche Bundesbank darf mit dem Bund, den Sondervermögen des Bundes, den Ländern und anderen öffentlichen Verwaltungen die in § 19 Nr. 2 bis 7 bezeichneten Geschäfte vornehmen; dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to government prohibited (IV.1=1.00); worker's convention (not yet in conventions.md, inherited from Cukierman-style coding): when advances are prohibited the detail items of IV are coded at the top option. Needs TRAIN confirmation. H-Q7 five-level scale not invoked."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §19 Nr. 1 permits securities purchases only 'am offenen Markt' and §20 excludes §19 Nr. 1 operations with public administrations, so primary-market purchase from government is not permitted.",
+      "quote": "Die Deutsche Bundesbank darf mit dem Bund, den Sondervermögen des Bundes, den Ländern und anderen öffentlichen Verwaltungen die in § 19 Nr. 2 bis 7 bezeichneten Geschäfte vornehmen; dabei darf die Bank im Verlauf eines Tages Kontoüberziehungen zulassen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Implicit prohibition; Art. 123 TFEU not referenced in BBankG (H-4)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §2 (capital EUR 2.5bn held by the Bund) and §45(2)-(3) (capital formed from dissolved reserves; excess over EUR 2.5bn to legal reserve).",
+      "quote": "Die sich aus der Auflösung ergebenden Beträge werden in das Grundkapital eingestellt, bis dieses fünf Milliarden Deutsche Mark beträgt.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Payment of capital described via transitional provisions; borderline, could be read as 0."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §2: Grundkapital EUR 2.5 billion.",
+      "quote": "Ihr Grundkapital im Betrage von 2,5 Milliarden Euro steht dem Bund zu.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "No provision in BBankG on recapitalization by the government; losses covered by legal reserve (§27 Nr. 1).",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'law does not allow' (H-2 extension, untested for V.3). No quasi-fiscal mandate (H-5)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalization in BBankG.",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision on treasury transfers in BBankG; capital fixed by statute (§2), so any change requires an amending act.",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Inference from statutory fixing of capital; hypothesis."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §26(4): Bundesbank itself draws up cost plan and investment plan; §26(5) only transmits them to the Finance Ministry and Federal Court of Audit, no approval.",
+      "quote": "Vor Beginn eines Geschäftsjahres stellt die Deutsche Bundesbank eine Plankostenrechnung und einen Investitionsplan auf.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government approval of the budget."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BBankG §26(3): Vorstand draws up the annual accounts; audited and published; no government adoption.",
+      "quote": "Der Vorstand hat sobald wie möglich den Jahresabschluß aufzustellen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "BBankG §26(3),(6): external auditor appointed by Vorstand with agreement of the Bundesrechnungshof, whose audit report serves the Bundesrechnungshof's own audit; BRH reports to Bundestag.",
+      "quote": "Der Prüfungsbericht des Wirtschaftsprüfers dient dem Bundesrechnungshof als Grundlage für die von ihm durchzuführende Prüfung.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "State audit agency (Bundesrechnungshof) audits."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "BBankG §27: order of use of net profit prescribed.",
+      "quote": "Der Reingewinn ist in nachstehender Reihenfolge zu verwenden:",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "BBankG §27 Nr. 1: 20% of profit, at least EUR 250m, to legal reserve until EUR 2.5bn.",
+      "quote": "zwanzig vom Hundert des Gewinns, jedoch mindestens zweihundertfünfzig Millionen Euro, sind einer gesetzlichen Rücklage, soweit sie den Betrag von 2,5 Milliarden Euro unterschreitet, bis zu ihrer Auffüllung zuzuführen",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim payments in BBankG; §27 distributes the annual net profit (Reingewinn) of the closed financial year (§26(1)).",
+      "quote": "",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2 (silence read as 'No')."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "BBankG §26(2): HGB valuation rules for corporations apply (realisation/imparity principle), so unrealized gains are not recognised; provisions for general risks allowed.",
+      "quote": "Soweit sich aus Satz 2 keine Abweichungen ergeben, sind für die Wertansätze die Vorschriften des Handelsgesetzbuchs für Kapitalgesellschaften entsprechend anzuwenden.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Inference via HGB realisation principle."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "BBankG §26(5): annual accounts, plan/actual analysis and audit reports go to the Finance Ministry; the Bundestag receives them; §13(1) duty to advise/inform government.",
+      "quote": "Der Deutsche Bundestag erhält den Jahresabschluss, die Plan/Ist-Analyse und die Prüfungsberichte des Wirtschaftsprüfers.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reporting is financial rather than policy; no statutory monetary-policy report."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "BBankG §26(2)-(3): annual accounts with explanations disclosed, audited by external Wirtschaftsprüfer, then published.",
+      "quote": "Der Abschluss ist durch einen oder mehrere vom Vorstand im Einvernehmen mit dem Bundesrechnungshof bestellte Wirtschaftsprüfer zu prüfen und alsdann zu veröffentlichen.",
+      "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§26(2) allows ESCB-specific deviations from HGB (not from IAS); coded 1.00."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

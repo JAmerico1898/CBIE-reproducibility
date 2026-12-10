@@ -1,0 +1,521 @@
+{
+  "country": "Chile",
+  "iso_a3": "CHL",
+  "imf_country_code": 228,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Ley 18.840 Orgánica Constitucional del Banco Central de Chile (version in force 30-12-2023 to 11-12-2024, incl. Ley 21.641)",
+      "identifier": "Ley 18840",
+      "consolidated_url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitución Política de la República de Chile, arts. 108-109",
+      "identifier": "CPR",
+      "consolidated_url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "cbidata.org reprint 2023-12 (fallback, cross-check)",
+      "identifier": "CL_CBLR_2023-12",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/CL_CBLR_2023-12_Organic%20Law%20of%20the%20Central%20Bank%20of%20Chile%201989%20(SPA).pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "LeyChile version list (idNorma=30216)",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216",
+        "accessed": "2026-10-29",
+        "result": "TRAIN 2023: version 2023-12-30 (incl. Ley 21.641) read; no coded article changed in substance during 2023"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "LOC art. 8 inc. 2 (with art. 7): the President of the Republic designates the Council President (governor) from among the councillors",
+      "quote": "El Presidente del Consejo, que lo será también del Banco, será designado por el Presidente de la República de entre los miembros del Consejo",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Senate agreement applies only to councillor appointment (art. 7) and is ignored per R-G1-2. Named individual (President) -> 0.00."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "LOC art. 8 inc. 2: governor's term five years (or the shorter remaining councillor term)",
+      "quote": "durará cinco años en este cargo o el tiempo menor que le reste como consejero",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory 5-year term; the shorter remaining councillor term is set by law, not by the appointer (not the OC-1 discretion pattern)."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LOC art. 8 inc. 2: may be designated for new periods, no numerical cap",
+      "quote": "pudiendo ser designado para nuevos períodos",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Unlimited reappointment -> 'Yes' (I.3 coding note)."
+    },
+    "cbie_board_q4": {
+      "score": 0.67,
+      "option": "At the discretion of the central bank board",
+      "basis": "LOC art. 16: President of the Republic may dismiss the Council President only on a reasoned request of at least three councillors, for non-compliance with Council policies, with Senate consent",
+      "quote": "El Presidente de la República podrá destituir al Consejero que se desempeñe como Presidente del Consejo y del Banco, a petición fundada de, a lo menos, tres de sus miembros",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G1-6 (CHL LOC art. 16 is the rule's example)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "LOC art. 14 inc. 2: councillor post incompatible with any publicly paid employment and posts in state bodies",
+      "quote": "el cargo de consejero será incompatible con todo empleo o servicio retribuido con fondos fiscales o municipales",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "General incompatibility with public office (R-G2-2). Exception only where a law requires a councillor to sit on a body (art. 14 inc. 4)."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision setting professional qualifications for the governor or councillors in LOC 18.840; checked arts. 7, 8, 14, 14 bis",
+      "quote": "No podrá ser consejero el que tuviere dependencia de sustancias o drogas estupefacientes o sicotrópicas ilegales",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only a negative disqualification (art. 14 bis), which does not count (I.6 coding note names CHL)."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "LOC art. 7: councillors designated by the President of the Republic by supreme decree, with prior Senate agreement",
+      "quote": "El Consejo estará constituido por cinco consejeros, designados por el Presidente de la República, mediante decreto supremo expedido a través del Ministerio de Hacienda, previo acuerdo del Senado",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "I.7 coding note: CHL 'President with Senate consent' -> 0.00."
+    },
+    "cbie_board_q8": {
+      "score": 1.0,
+      "option": "More than 8 years",
+      "basis": "LOC art. 8 inc. 1: councillors serve ten years",
+      "quote": "Los miembros del Consejo durarán diez años en sus cargos",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LOC art. 8 inc. 1: councillors may be designated for new periods, no cap",
+      "quote": "pudiendo ser designados para nuevos períodos",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.17,
+      "option": "For policy reasons at the executive branch's discretion",
+      "basis": "LOC art. 17: President of the Republic, with Senate consent, may remove councillors who voted for agreements gravely breaching the bank's objective",
+      "quote": "El Presidente de la República, por causa justificada y previo consentimiento del Senado, podrá remover a alguno o la totalidad de los miembros del Consejo",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "R-G3-5 (CHL art. 17 is the rule's example; rule is low confidence, single case -> medium + needs_review). Distinct regime from art. 16, so I.10 != I.4 (R-G3-2). Art. 15 court removal for misconduct also exists."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "LOC art. 14 inc. 2 applies to all councillors; exception only when a law requires membership of a body (inc. 4)",
+      "quote": "el cargo de consejero será incompatible con todo empleo o servicio retribuido con fondos fiscales o municipales",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Exception fixed by law, not executive authorisation -> 1.00 (I.11 coding note; R-G3-9)."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision setting professional qualifications for councillors in LOC 18.840; checked arts. 7, 8, 14, 14 bis",
+      "quote": "No podrá ser consejero el que tuviere dependencia de sustancias o drogas estupefacientes o sicotrópicas ilegales",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Negative disqualification only; H-2 silence -> 0.00."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 8 inc. 1: councillors renewed in parts, one every two years (standing rule)",
+      "quote": "se renovarán por parcialidades, a razón de uno cada dos años",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "I.13 coding note cites CHL art. 8."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 19: Finance Minister may attend Council sessions with voice; not a member",
+      "quote": "El Ministro de Hacienda podrá asistir a las sesiones del Consejo, con derecho a voz",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Optional attendance by a non-member -> 1.00 (R-G3-12, CHL art. 19 example). The suspensive veto is scored in II.1."
+    },
+    "cbie_policy_q1": {
+      "score": 0.67,
+      "option": "Central bank participates but has little influence",
+      "basis": "LOC art. 19 inc. 3: Finance Minister may suspend any Council decision up to 15 days unless all councillors insist; art. 6 inc. 2 Council must consider the government's general economic policy",
+      "quote": "El Ministro tendrá el derecho de suspender, en la misma sesión a que asista, la aplicación de cualquier acuerdo o resolución que en ella adopte el Consejo por un plazo no superior a quince días",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-2: suspensive veto is a government procedural lever (CHL art. 19 is the rule's example) -> 0.67."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 34 No. 7: Bank sets interest rates and conditions of its operations; art. 3 regulation of money and credit",
+      "quote": "Fijar las tasas de interés, comisiones, sistemas de reajuste y demás condiciones aplicables a las operaciones que efectúe el Banco",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "LOC refers bank supervision to the Comisión para el Mercado Financiero (arts. 35 No. 7-8, 36); the Bank regulates but does not supervise banks",
+      "quote": "se encuentren bajo la fiscalización de la Comisión para el Mercado Financiero",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prudential supervision of banks lies with the CMF (Ley General de Bancos, not read in this run); the LOC grants the Bank regulatory powers and liquidity lending, which do not count as supervision (II.3 coding note)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "LOC art. 4: Bank advises the President of the Republic only when requested; no role in budget/debt approval",
+      "quote": "Asimismo, deberá asesorar al Presidente de la República, cuando éste lo solicite, en todas aquellas materias que digan relación con sus funciones",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-5: advice only -> 0.00, never 0.50."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "LOC art. 19 inc. 3: the Minister's suspension lapses if all councillors insist; no government override of Council decisions; art. 2 Bank governed exclusively by its own law",
+      "quote": "salvo que la totalidad de los consejeros insista en su aplicación, en cuyo caso no regirá la suspensión del mismo",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No conflict clause giving the executive the final word; the Council can override the suspensive veto unanimously (R-G4-7). The veto lowers II.1 instead (R-G4-2)."
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "LOC art. 3: objective is currency stability and the normal functioning of internal and external payments, with no priority",
+      "quote": "El Banco tendrá por objeto velar por la estabilidad de la moneda y el normal funcionamiento de los pagos internos y externos",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-9 (CHL art. 3 is the rule's example) -> 0.50."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "LOC art. 27 inc. 1 and 5 (and Constitution art. 109): no public spending or loan may be financed by Bank credit; Bank may not acquire State documents; only exception is war",
+      "quote": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade R-G5-4 (CHL art. 27 is listed as a cascade example); the war-time exception does not break the ban."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "LOC art. 27 inc. 1: Bank may not acquire documents issued by the State; secondary-market purchases only in exceptional, transitory liquidity situations (inc. 2)",
+      "quote": "De manera alguna podrá el Banco otorgar su garantía a cualquiera de las entidades señaladas, ni adquirir documentos emitidos por el Estado, sus organismos o empresas.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Express ban -> 1.00; the 2020 exceptional secondary-market power does not lower it (IV.2 coding note; R-G5-4)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "LOC art. 27 inc. 1 and 5 (and Constitution art. 109): no public spending or loan may be financed by Bank credit; Bank may not acquire State documents; only exception is war",
+      "quote": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade R-G5-4 (CHL art. 27 is listed as a cascade example); the war-time exception does not break the ban."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "LOC art. 27 inc. 1 and 5 (and Constitution art. 109): no public spending or loan may be financed by Bank credit; Bank may not acquire State documents; only exception is war",
+      "quote": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade R-G5-4 (CHL art. 27 is listed as a cascade example); the war-time exception does not break the ban."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "LOC art. 27 inc. 1 and 5 (and Constitution art. 109): no public spending or loan may be financed by Bank credit; Bank may not acquire State documents; only exception is war",
+      "quote": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade R-G5-4 (CHL art. 27 is listed as a cascade example); the war-time exception does not break the ban."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "LOC art. 27 inc. 1 and 5 (and Constitution art. 109): no public spending or loan may be financed by Bank credit; Bank may not acquire State documents; only exception is war",
+      "quote": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade R-G5-4 (CHL art. 27 is listed as a cascade example); the war-time exception does not break the ban."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "LOC art. 27 inc. 1 and 5 (and Constitution art. 109): no public spending or loan may be financed by Bank credit; Bank may not acquire State documents; only exception is war",
+      "quote": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade R-G5-4 (CHL art. 27 is listed as a cascade example); the war-time exception does not break the ban. IV.7 cascade value 1.00 (R-G5-15)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 27 inc. 1 and 5 (and Constitution art. 109): no public spending or loan may be financed by Bank credit; Bank may not acquire State documents; only exception is war",
+      "quote": "Ningún gasto público o préstamo podrá financiarse con créditos directos o indirectos del Banco.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade R-G5-4 (CHL art. 27 is listed as a cascade example); the war-time exception does not break the ban. Acquisition of State documents expressly barred (art. 27 inc. 1; Const. art. 109)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 5 sets initial capital; transitional art. 2 states how it is paid in (from capital and reserves, else from future surpluses)",
+      "quote": "El capital del Banco a que se refiere el artículo 5° se enterará con los fondos que la Institución contabilice como capital y reservas",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-1."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 5 inc. 1: initial capital quantified",
+      "quote": "El capital inicial del Banco será la suma de $ 500.000.000.000 (quinientos mil millones de pesos).",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "LOC art. 5 inc. 3: Bank may request the Finance Minister to increase capital, charged to the Budget Law",
+      "quote": "podrá solicitar al Ministro de Hacienda, con cargo a los fondos que se consulten en la Ley de Presupuestos de la Nación, el aumento de su capital",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "V.3 coding note cites CHL art. 5 for 0.67 (treasury/budget named as payer). No duty to cover losses (art. 77: deficits absorbed by reserves)."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 5 inc. 3: capital-contribution mechanism triggered by the Bank's reasoned request to the Finance Minister",
+      "quote": "El Banco, por acuerdo fundado de la mayoría del total de los miembros del Consejo, podrá solicitar al Ministro de Hacienda",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "R-G6-6: mechanism triggered by the bank's request -> 1.00 even if funding goes through the budget. Not automatic in a strict sense and CHL is not among the R-G6-6 examples -> flagged."
+    },
+    "cbie_finindep_q5": {
+      "score": 1.0,
+      "option": "The decision is based on technical criteria",
+      "basis": "LOC art. 5 inc. 3: transfer initiated by the Bank's own request, charged to the Budget Law",
+      "quote": "con cargo a los fondos que se consulten en la Ley de Presupuestos de la Nación, el aumento de su capital o la entrega de aportes específicos a su patrimonio",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-7 (CHL art. 5 inc. 3 is the rule's example)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "No provision on budget approval in LOC 18.840; art. 2 excludes all public-sector rules and art. 18 No. 3 gives the Council the administrative structure, staffing and pay",
+      "quote": "El Banco, en el ejercicio de sus funciones y atribuciones, se regirá exclusivamente por las normas de esta ley orgánica y no le serán aplicables, para ningún efecto legal, las disposiciones generales o especiales",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "No explicit budget clause (OC-4 / R-G6-9: silence is not uniform). Read as the Council deciding its budget with no government approval (R-G6-8). Flagged."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LOC art. 76 inc. 1 and art. 18 No. 9: the Council pronounces on the annual financial statements; no external approval",
+      "quote": "El Gerente general deberá presentar al Consejo, antes del 31 de enero de cada año, para que éste se pronuncie, los estados financieros correspondientes al último ejercicio",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "LOC art. 76 inc. 2: external auditors designated by the Council from the CMF register; art. 26 internal Revisor General",
+      "quote": "Los estados financieros deberán contar con la opinión de auditores externos, designados por el Consejo de entre aquellos que figuren registrados en la Comisión para el Mercado Financiero.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Auditors chosen by the CB -> 1.00 (V.8 coding note; R-G7-4 lists CHL at 1)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "LOC art. 77: statutory order of priority for surpluses (reserves up to 10% if the Council agrees, balance to the Treasury)",
+      "quote": "Los excedentes que se produzcan en cada ejercicio serán destinados, según el orden de prelación que se establece en este artículo, a los siguientes fines",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory waterfall -> 1.00 (V.9 coding note)."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.67,
+      "option": "The decision is left to the discretion of the central bank",
+      "basis": "LOC art. 77 a): reserve allocation up to 10% only if the Council agrees",
+      "quote": "A la constitución de reservas, si así lo acuerda el Consejo, hasta un 10% del total de los excedentes",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Optional allocation decided by the board -> 0.67 (V.10 coding note and R-G7-9 name CHL)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for partial payments to the Treasury during the year in LOC 18.840; checked arts. 75-77",
+      "quote": "Los excedentes que se produzcan en cada ejercicio serán destinados, según el orden de prelación",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 1.00 (R-G7-11 names CHL)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision including unrealised gains in distributable surplus in LOC 18.840; checked arts. 75-77",
+      "quote": "Los excedentes que se produzcan en cada ejercicio serán destinados, según el orden de prelación",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 1.00 (R-G7-12)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "LOC arts. 79-80 (and art. 4): annual report to the Finance Minister and the Senate by 30 April; policy evaluation and programme report by 30 September",
+      "quote": "deberá presentarse al Ministro de Hacienda y al Senado antes del 30 de abril de cada año",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-12."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "LOC arts. 75 inc. 2 and 76 inc. 2: annual statements with notes and external auditors' opinion published in the Diario Oficial; monthly statement",
+      "quote": "Los aludidos estados financieros, con sus respectivas notas y la opinión indicada en el inciso segundo del artículo 76, deberán publicarse, antes del 30 de abril de cada año, en el Diario Oficial",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=30216&idVersion=2023-12-30",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Accounting norms set by the Council with a CMF favourable report (art. 75 inc. 1); no clause authorising deviation from international standards."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

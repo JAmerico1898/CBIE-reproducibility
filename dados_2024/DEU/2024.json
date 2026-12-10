@@ -1,0 +1,546 @@
+{
+  "country": "Germany",
+  "iso_a3": "DEU",
+  "imf_country_code": 134,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Gesetz über die Deutsche Bundesbank (BBankG), Neufassung 22.10.1992 (BGBl. I S. 1782), zuletzt geändert durch Art. 8 G v. 19.7.2024 (BGBl. 2024 I Nr. 247)",
+      "identifier": "BBankG",
+      "consolidated_url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": true,
+    "enacted_on": "2024-07-19",
+    "in_force_on": "2024-07-25",
+    "note": "Only 2024 change: Art. 8 of the Gesetz über die Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals an Hochschulen des Bundes (19.7.2024, BGBl. 2024 I Nr. 247) adds § 31(7) BBankG (ordinance power on teaching load of Bundesbank university staff) and amends the § 31 heading. § 31 governs staff; it touches none of the 42 CBIE questions, so all cells carried forward. Previous amendment: Art. 14(3) G v. 28.6.2021.",
+    "sources_checked": [
+      {
+        "source": "gesetze-im-internet.de consolidated BBankG (Stand line)",
+        "url": "https://www.gesetze-im-internet.de/bbankg/BJNR007450957.html",
+        "accessed": "2026-10-29",
+        "result": "amended: 'zuletzt geändert durch Art. 8 G v. 19.7.2024 I Nr. 247' — only amendment since 28.6.2021"
+      },
+      {
+        "source": "Bundesgesetzblatt 2024 I Nr. 247 (official text, Art. 8 and Art. 10 Inkrafttreten)",
+        "url": "https://www.recht.bund.de/bgbl/1/2024/247/VO.html",
+        "accessed": "2026-10-29",
+        "result": "Art. 8 amends only § 31 BBankG (heading + new para 7 on teaching-load ordinance for Hochschule der Deutschen Bundesbank); in force 25.7.2024; no CBIE-relevant article touched"
+      },
+      {
+        "source": "ECB Opinions on draft national legislation (CON/2024/…), Germany",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "no 2024 ECB opinion on amendments to the BBankG found (page JS-rendered; checked via web search of ecb.europa.eu)"
+      },
+      {
+        "source": "IMF Germany 2024 Article IV (Country Report 24/229)",
+        "url": "https://www.imf.org/en/publications/cr/issues/2024/07/17/germany-2024-article-iv-consultation-press-release-staff-report-and-statement-by-the-552080",
+        "accessed": "2026-10-29",
+        "result": "no mention of Bundesbank law changes"
+      },
+      {
+        "source": "Bundesbank annual report 2024 / legal framework (web search)",
+        "url": "https://www.bundesbank.de/",
+        "accessed": "2026-10-29",
+        "result": "Bundesbank legal-framework pages not reachable by script (404 on /en/bundesbank/organisation/legal-framework); web search of Bundesbank sources found no 2024 legal/institutional change beyond the § 31 staff provision — weak negative"
+      },
+      {
+        "source": "Web search EN/DE ('Bundesbankgesetz Änderung 2024', 'Bundesbank Act amendment 2024')",
+        "url": "https://www.buzer.de/gesetz/16587/a316590.htm",
+        "accessed": "2026-10-29",
+        "result": "only Art. 8 G 19.7.2024 (§ 31) and Verordnung 29.8.2024 (BGBl. 2024 I Nr. 273) delegating the § 31(7) power to the Vorstand — staff matters, no CBIE impact"
+      },
+      {
+        "source": "cbidata.org legislations_list.json",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no new entry; latest DEU entry 2013-07 reprint"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (DEU 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: BBankG amended only in § 31 (staff; Art. 8 G 19.7.2024) — article not related to this question; carried forward."
+    }
+  },
+  "computed": {
+    "cbie_board": 0.94,
+    "cbie_policy": 0.7,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.8333,
+    "cbie_report": 1.0,
+    "cbie_index": 0.9122,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

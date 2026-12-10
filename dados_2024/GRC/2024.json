@@ -1,0 +1,545 @@
+{
+  "country": "Greece",
+  "iso_a3": "GRC",
+  "imf_country_code": 174,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Statute of the Bank of Greece (ratified by Law 3424/1927, as amended; latest substantive amendments ratified by Law 4099/2012 and Law 4170/2013), Tenth Edition",
+      "identifier": "BoG Statute, Tenth Edition (amendments in force up to December 2013); EN PDF last-modified 09 Sep 2022; Greek page links the same Edition I (10th)",
+      "consolidated_url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Bank of Greece legal framework > Statute page (EN and EL) and consolidated Statute PDF",
+        "url": "https://www.bankofgreece.gr/en/the-bank/legal-framework/statute",
+        "accessed": "2026-10-29",
+        "result": "no change: page lists the 1997/2000 (Laws 2609/1998, 2832/2000) and 2012 (Law 4099/2012) amendments only; the consolidated text offered is still the Tenth Edition 'includes all further amendments ... up to December 2013' (EN PDF last-modified 2022-09-09; EL page https://www.bankofgreece.gr/trapeza/nomiko-plaisio/katastatiko links the same Edition I). Statute art. 7: amendments require a General Meeting decision ratified by law."
+      },
+      {
+        "source": "Bank of Greece 91st Annual Ordinary General Meeting, 8 April 2024 - notice (agenda) and voting results (Athens Exchange filings)",
+        "url": "https://athens.euronext.com/documents/10180/7369390/53_2375_2024_English_2.pdf/cfac9fee-d38a-4255-a09a-cf900b626a5b",
+        "accessed": "2026-10-29",
+        "result": "no change: 12-item agenda (accounts 2023, profit appropriation under art. 71, remuneration, auditors, election of two General Council members) has no Statute amendment item; voting results confirm no amendment decision. Notice: https://athens.euronext.com/documents/10180/7345283/53_1826_2024_English_2.pdf/afe7434d-06f8-4ebd-9489-7ce897ae4b60"
+      },
+      {
+        "source": "ECB Opinions on draft national legislation 2024 (CON/2024/1-42, EUR-Lex CELEX 52024AB0001-0042)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:52024AB0001",
+        "accessed": "2026-10-29",
+        "result": "no change: titles of all 42 opinions of 2024 reviewed; none concerns the Bank of Greece Statute (Greek-specific requesting authority not confirmed item by item for generic-titled opinions, e.g. CON/2024/40 on ELA, but no title refers to the Bank of Greece or its statute). ECB opinion list page redirects to EUR-Lex."
+      },
+      {
+        "source": "IMF Article IV - Greece (2023 cycle concluded Jan 2024, PR 24/23; 2025 cycle concluded Mar 2025, PR 25/89, CR 25/85)",
+        "url": "https://www.imf.org/en/news/articles/2025/04/04/pr2589-greece-imf-executive-board-concludes-2025-article-iv-consultation",
+        "accessed": "2026-10-29",
+        "result": "no signal: imf.org returned 403 to script and browser; search summaries of PR 24/23 and PR 25/89 mention no central bank law change. Signal only; not read in full."
+      },
+      {
+        "source": "Bank of Greece Annual Report 2024 (legal/institutional developments)",
+        "url": "https://www.sustainabilityreports.com/bank-of-greece/2024/annual-report",
+        "accessed": "2026-10-29",
+        "result": "not read: PDF not retrieved in this run; search summaries mention new supervision of occupational pension funds (sectoral law, not the Statute)."
+      },
+      {
+        "source": "Web search EN/EL: 'Bank of Greece Statute amendment 2024 law ratified General Meeting', 'τροποποίηση Καταστατικού Τράπεζας της Ελλάδος 2024 κύρωση νόμος', 'CON/2024 Greece Bank of Greece'",
+        "url": "web search via WebSearch tool (no single URL); top hits incl. https://nbg.gr/en/group/press-office/articles/a-24-1-25-allages-dikaiwmata-en",
+        "accessed": "2026-10-29",
+        "result": "no change: no 2024 law ratifying a Statute amendment found; Law 5131/2024 (HFSF absorption into HCAP) does not amend the Statute."
+      },
+      {
+        "source": "cbidata.org legislations list",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: 11 Greece entries, latest 2013-07 amendment; no 2023-2025 entry."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (GRC 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.94,
+    "cbie_policy": 0.6,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.8333,
+    "cbie_report": 1.0,
+    "cbie_index": 0.8956,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "country": "China",
+  "iso_a3": "CHN",
+  "imf_country_code": 924,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Law of the People's Republic of China on the People's Bank of China (1995, amended 27 Dec 2003)",
+      "identifier": "Presidential Order No. 46 (1995); NPCSC Decision of 27 Dec 2003",
+      "consolidated_url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Law on The People's Bank of China 1995 (cbidata.org 2015-08 reprint, cross-check)",
+      "identifier": "CN_CBLR_2015-08",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/CN_CBLR_2015-08_Law%20on%20The%20People%E2%80%99s%20Bank%20of%20China%201995.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the People's Republic of China (cbidata.org 2004 text)",
+      "identifier": "CN_Constitution_2004",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/CN_Constitution_2004_Constitution%20law%20of%20People's%20Republic%20of%20China.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "NPC English consolidated text",
+        "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+        "accessed": "2026-10-29",
+        "result": "no change: last amendment 27 Dec 2003; 2020 draft revision not adopted by 2023"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "PBC Law art. 10(2): Governor nominated by the Premier, decided by the NPC (or its Standing Committee), appointed by the President.",
+      "quote": "The candidate for the Governor of the People’s Bank of China shall be nominated by the Premier of the State Council and decided by the National People’s Congress",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Executive nominates, legislature decides; coded as legislative appointment (nomination by executive treated as non-decisive)."
+    },
+    "cbie_board_q2": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. Art. 10 sets no term for the Governor.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence = not mentioned). Constitution art. 87 gives the State Council a 5-year term; the Governor is not named there, so not used (H-3). If the author reads the Governor as a State Council member, 0.50."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. Reappointment not excluded.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2: silence read as reappointment allowed."
+    },
+    "cbie_board_q4": {
+      "score": 0.33,
+      "option": "At the legislative branch's discretion",
+      "basis": "PBC Law art. 10(2): Governor 'appointed or removed' by the President on decision of the NPC/NPCSC; no grounds for removal specified. Constitution art. 63: NPC may remove officials.",
+      "quote": "the Governor shall be decided by the Standing Committee of the National People’s Congress and appointed or removed by the President of the People’s Republic of China.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Removal without stated grounds, decided by the legislature."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "PBC Law art. 14 bars concurrent posts only in banking institutions, enterprises or foundations, not in government.",
+      "quote": "they may not assume concurrent positions in any other banking institutions, enterprises or foundations.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. No qualification requirement for the Governor.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "PBC Law art. 10(2): Deputy Governors appointed and removed by the Premier.",
+      "quote": "The Deputy Governors of the People’s Bank of China shall be appointed or removed by the Premier of the State Council.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board = Governor + Deputy Governors (art. 11, governor-responsibility system)."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. No term for Deputy Governors.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. Reappointment not excluded.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_board_q10": {
+      "score": 0.0,
+      "option": "At the executive branch's discretion",
+      "basis": "PBC Law art. 10(2): Deputy Governors removed by the Premier, no grounds stated.",
+      "quote": "The Deputy Governors of the People’s Bank of China shall be appointed or removed by the Premier of the State Council.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "PBC Law art. 14 bars only posts in banking institutions, enterprises, foundations.",
+      "quote": "they may not assume concurrent positions in any other banking institutions, enterprises or foundations.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. No qualification requirement for Deputy Governors.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. No staggering of terms.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2; no terms set at all."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "PBC Law arts. 10-11: leadership = Governor and Deputy Governors; no government representatives on it. Art. 12 delegates the monetary policy committee's composition to the State Council.",
+      "quote": "The People’s Bank of China shall practice a system wherein the Governor shall assume overall responsibility.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "MPC composition (State Council regulation 1997) includes government officials, but it is decree-level and advisory (H-3: not coded). If the author counts the MPC, 0.00."
+    },
+    "cbie_policy_q1": {
+      "score": 0.67,
+      "option": "Central bank participates but has little influence",
+      "basis": "PBC Law arts. 2 and 5: PBC formulates monetary policy under the State Council's leadership; decisions on money supply, interest and exchange rates need State Council approval before implementation.",
+      "quote": "The People’s Bank of China shall report its decisions to the State Council for approval concerning the annual money supply, interest rate, foreign exchange rates and other important matters specified by the State Council before they are implemented.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "PBC drafts and decides, but key decisions need government approval; alternative reading 0.33 (only advises)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "PBC Law art. 23(1)(2): PBC fixes the central bank base interest rates (subject to art. 5 approval).",
+      "quote": "(2) to fix the base interest rates for the central bank;",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 5 State Council approval on interest-rate decisions could lead the author to 0.00."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "PBC Law arts. 33-35, 52: prudential supervision lies with the banking regulatory authority under the State Council; PBC keeps inspection powers (art. 32) and may inspect banks in distress with State Council approval (art. 34).",
+      "quote": "the People’s Bank of China shall, with a view to maintaining financial stability, have the power to inspect and supervise the financial institutions of the banking industry with the approval of the State Council.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Shared: CBRC/NFRA plus residual PBC powers."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "PBC Law art. 25: PBC only issues and redeems State bonds as agent of the Ministry of Finance; no role in budget or debt formulation.",
+      "quote": "The People’s Bank of China may, on behalf of the financial department under the State Council, issue to financial institutions, and honour State bonds and other government bonds.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 0.0,
+      "option": "The executive branch has unconditional priority",
+      "basis": "PBC Law arts. 2, 5, 7: PBC acts under the leadership of the State Council, which approves key decisions; no conflict-resolution procedure.",
+      "quote": "The People’s Bank of China shall, under the leadership of the State Council, implement monetary policies, perform its functions and carry out its business operations independently according to law",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No due-process or protest mechanism in the law."
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "PBC Law art. 3: aim of monetary policy is currency stability and thereby growth; art. 2: PBC also guards against financial risks and maintains financial stability, with no ranking.",
+      "quote": "The aim of monetary policies shall be to maintain the stability of the value of the currency and thereby promote economic growth.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 2: 'formulate and implement monetary policies, guard against and eliminate financial risks, and maintain financial stability'. If the author reads art. 3 alone ('thereby' = primacy), 1.00."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "PBC Law art. 29: no overdraft for the government.",
+      "quote": "The People’s Bank of China may not make an overdraft for the government, and may not directly subscribe or underwrite State bonds or other government bonds.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "PBC Law art. 29 bars direct subscription/underwriting; art. 23(1)(5) allows dealing in State bonds on the open market, with no limit.",
+      "quote": "(5) to deal in State bonds, other government bonds, and financial bonds and foreign exchange on the open market;",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "PBC Law art. 29 prohibits advances; no financing terms set by government.",
+      "quote": "The People’s Bank of China may not make an overdraft for the government, and may not directly subscribe or underwrite State bonds or other government bonds.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention: prohibition of advances => top score on dependent items (consistent with other TRAIN files)."
+    },
+    "cbie_lending_q4": {
+      "score": 0.33,
+      "option": "All of the above plus public enterprises",
+      "basis": "PBC Law art. 30: no loans to local governments, government departments or non-bank institutions, except specific non-bank institutions decided by the State Council.",
+      "quote": "with the exception of the specific non-banking institutions as decided by the State Council.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Exception covers State-designated (mostly state-owned) non-bank institutions, e.g. asset management companies; if the author reads arts. 29-30 as a full ban, 1.00."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "PBC Law art. 29 prohibits advances to government.",
+      "quote": "The People’s Bank of China may not make an overdraft for the government, and may not directly subscribe or underwrite State bonds or other government bonds.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention: prohibition => top score."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "PBC Law art. 29 prohibits advances to government.",
+      "quote": "The People’s Bank of China may not make an overdraft for the government, and may not directly subscribe or underwrite State bonds or other government bonds.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention: prohibition => top score."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "PBC Law art. 29 prohibits advances to government.",
+      "quote": "The People’s Bank of China may not make an overdraft for the government, and may not directly subscribe or underwrite State bonds or other government bonds.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention: prohibition => top score."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "PBC Law art. 29: may not directly subscribe or underwrite government bonds.",
+      "quote": "The People’s Bank of China may not make an overdraft for the government, and may not directly subscribe or underwrite State bonds or other government bonds.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "PBC Law art. 8: capital wholly invested and owned by the State; no provision on payment.",
+      "quote": "All capital of the People’s Bank of China is invested by the State and owned by the State.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "PBC Law art. 8 states ownership but no amount of capital.",
+      "quote": "All capital of the People’s Bank of China is invested by the State and owned by the State.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "PBC Law art. 39(2): losses made up by appropriations from the State treasury.",
+      "quote": "Losses sustained by the People’s Bank of China shall be made up by appropriations from the State treasury.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-5: special loans decided by the State Council (art. 32) not read as mandated quasi-fiscal operations; if they are, 0.00."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "PBC Law art. 39(2): losses automatically made up by State treasury appropriations.",
+      "quote": "Losses sustained by the People’s Bank of China shall be made up by appropriations from the State treasury.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Automatic loss coverage read as automatic recapitalization; not expressly 'upon request'."
+    },
+    "cbie_finindep_q5": {
+      "score": 1.0,
+      "option": "The decision is based on technical criteria",
+      "basis": "PBC Law art. 39(2): transfer equals the losses sustained; mandatory ('shall').",
+      "quote": "Losses sustained by the People’s Bank of China shall be made up by appropriations from the State treasury.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Appropriation may in practice pass through the central budget (0.00 reading)."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "PBC Law art. 38(2): budget examined and verified by the Ministry of Finance and incorporated in the central budget.",
+      "quote": "The budget of the People’s Bank of China shall be incorporated in the central budget after it has been examined and verified by the financial department under the State Council",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "PBC Law art. 41: PBC compiles its balance sheet and annual reports; no government approval of the accounts required.",
+      "quote": "The People’s Bank of China shall, within three months after the end of every accounting year, compile balance sheets of its assets, statements of profit and loss and relevant financial and accounting reports",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2; accounts follow unified State accounting systems (art. 40)."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "PBC Law art. 40: accounts audited by the State audit institution and the Ministry of Finance.",
+      "quote": "be subject to the auditing and supervision conducted, in accordance with law, separately by the audit institution and the financial department under the State Council.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "PBC Law art. 39(1): entire net profit after general reserve goes to the State treasury.",
+      "quote": "after withdrawing funds for its general reserve at a proportion determined by the financial department under the State Council, turn over to the State treasury the entire net profit",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 0.0,
+      "option": "Left to the discretion of the government",
+      "basis": "PBC Law art. 39(1): reserve proportion set by the Ministry of Finance.",
+      "quote": "after withdrawing funds for its general reserve at a proportion determined by the financial department under the State Council, turn over to the State treasury the entire net profit",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. Art. 39 transfers net profit of the accounting year; no interim payments.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence = No), consistent with other TRAIN files."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Law on the PBC (1995, am. 2003) read in full (arts. 1-53); no provision on this point. Art. 39 defines net profit as income minus expenditure; unrealized gains not excluded.",
+      "quote": "",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence = not excluded)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "PBC Law art. 5: reports decisions to the State Council; art. 6: work reports to the NPC Standing Committee; art. 41: annual report.",
+      "quote": "The People’s Bank of China shall submit to the Standing Committee of the National People’s Congress work reports concerning matters of monetary policies and the operations of the banking industry.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 6 sets no periodicity; if the author requires explicit annual reporting to the legislature, 0.75 or 0.25."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "PBC Law art. 41: annual balance sheet and P&L published within three months; art. 40: audited by the State audit institution.",
+      "quote": "compile balance sheets of its assets, statements of profit and loss and relevant financial and accounting reports, prepare its annual report and publish them in accordance with relevant regulations of the State.",
+      "url": "http://www.npc.gov.cn/zgrdw/englishnpc/Law/2007-12/12/content_1383712.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Auditor is a public authority (National Audit Office), not an independent auditor."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

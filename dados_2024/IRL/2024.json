@@ -1,0 +1,551 @@
+{
+  "country": "Ireland",
+  "iso_a3": "IRL",
+  "imf_country_code": 178,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Central Bank Act 1942 (No. 22 of 1942), Revised Act (Law Reform Commission), updated to 1 August 2026",
+      "identifier": "Number 22 of 1942",
+      "consolidated_url": "https://revisedacts.lawreform.ie/eli/1942/act/22/revised/en/html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Central Bank Reform Act 2010 (No. 23 of 2010), Revised Act (Law Reform Commission), updated to 10 February 2026",
+      "identifier": "Number 23 of 2010",
+      "consolidated_url": "https://revisedacts.lawreform.ie/eli/2010/act/23/revised/en/html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "LRC Revised Act – Central Bank Act 1942, full annotated text (F/E/C annotations and list of affecting instruments)",
+        "url": "https://revisedacts.lawreform.ie/eli/1942/act/22/revised/en/html",
+        "accessed": "2026-10-29",
+        "result": "no change to CBIE-relevant provisions: no Act of 2024 amends the 1942 Act. 2024 instruments are only S.I. 607/2024 (MiCA Regulations: s.2 definitions, s.33AK disclosure, Part IIIC s.33AN/33BC sanctions, Sch. 2 list), S.I. 682/2024 (CRR definition in s.2, in force 1.1.2025) and s.32D levy regulations S.I. 334/2024 and 493/2024 (exercise of levy power). None touches board, policy, objective, lending, finances or reporting. Later amendments (Finance (Provision of Access to Cash Infrastructure) Act 2025, 4/2025; 2026 instruments) are outside 2024."
+      },
+      {
+        "source": "LRC Revised Act – Central Bank Reform Act 2010 (Commission, governance, fitness and probity)",
+        "url": "https://revisedacts.lawreform.ie/eli/2010/act/23/revised/en/html",
+        "accessed": "2026-10-29",
+        "result": "no change: amending instruments are of 2023 (Act 5/2023, S.I. 176/349/454/663/664 of 2023) and 2025; only 2024 item is S.I. 2/2024 exercising the s.21(6) fitness-and-probity regulation power (not an amendment)."
+      },
+      {
+        "source": "ECB opinions on draft national legislation (CON/2024) – ECB Annual Report 2024 legal section and web search for Ireland/Central Bank of Ireland",
+        "url": "https://www.ecb.europa.eu/press/annual-reports-financial-statements/annual/html/ecb.ar2024~8402d8191f.en.html",
+        "accessed": "2026-10-29",
+        "result": "no change: no 2024 ECB opinion on an amendment of the Central Bank of Ireland's statute found; the Irish access-to-cash bill (Bill 65 of 2024) was enacted in 2025 (Act 4/2025), outside 2024. ECB opinions index redirects to EUR-Lex; not browsed item by item."
+      },
+      {
+        "source": "IMF Article IV consultation with Ireland (2025 cycle, covering 2024; press release 25/189; no separate 2024 cycle found)",
+        "url": "https://www.imf.org/en/News/Articles/2025/06/10/pr25189-ireland-imf-executive-board-concludes-2025-article-iv-consultation-with-ireland",
+        "accessed": "2026-10-29",
+        "result": "no change: no mention of Central Bank Act or central bank governance changes. Staff report PDF (CR 25/128) returned 403."
+      },
+      {
+        "source": "Central Bank of Ireland Annual Report 2024 / legal developments – web search",
+        "url": "https://www.centralbank.ie/publication/corporate-reports/annual-reports",
+        "accessed": "2026-10-29",
+        "result": "no change found: searches surfaced only bills not enacted in 2024 (Central Bank (Amendment) Bill on AMLD6, Credit Review Bill 2024). Annual report itself not retrieved."
+      },
+      {
+        "source": "Web search: 'Central Bank Act 1942 amended 2024 Ireland', 'ECB opinion CON/2024 Ireland Central Bank'",
+        "url": "https://www.oireachtas.ie/en/bills/bill/2024/65",
+        "accessed": "2026-10-29",
+        "result": "no change in 2024: no 2024 Act amending the Central Bank Acts identified; the only related bill (Finance (Provision of Access to Cash Infrastructure) Bill 2024) passed in 2025."
+      },
+      {
+        "source": "cbidata.org legislations list",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: 21 Ireland entries, latest is 2022-12 reprint of the Central Bank Act 1942; no 2023–2025 entry."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (IRL 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.94,
+    "cbie_policy": 0.6,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.8333,
+    "cbie_report": 1.0,
+    "cbie_index": 0.8956,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

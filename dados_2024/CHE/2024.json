@@ -1,0 +1,551 @@
+{
+  "country": "Switzerland",
+  "iso_a3": "CHE",
+  "imf_country_code": 146,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Federal Act on the Swiss National Bank (National Bank Act, NBA) of 3 October 2003",
+      "identifier": "SR 951.11",
+      "consolidated_url": "https://www.fedlex.admin.ch/eli/cc/2004/221/en",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Fedlex consolidated NBA SR 951.11 — version history (SPARQL fedlex.data.admin.ch)",
+        "url": "https://fedlex.data.admin.ch/eli/cc/2004/221",
+        "accessed": "2026-10-29",
+        "result": "no change: consolidated versions 2004-05-01 … 2021-08-01, 2023-09-01 (Data Protection Act of 25 Sept 2020); no version dated 2024. A placeholder version dated 2033-01-01 was created in Fedlex on 2022-10-14, so its source act predates 2024; not a 2024 enactment."
+      },
+      {
+        "source": "Fedlex consolidated NBA text, status 1 Sept 2023 (EN HTML) — amendment footnotes",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20230901/en/html/fedlex-data-admin-ch-eli-cc-2004-221-20230901-en-html-13.html",
+        "accessed": "2026-10-29",
+        "result": "no change: latest amending acts are FMIA 2015, FinIA 2018, DLT Act 25 Sept 2020, Data Protection Act 25 Sept 2020; none from 2024"
+      },
+      {
+        "source": "Fedlex consultation proj/2024/43 (FINMASA and other acts: cooperation with foreign authorities) foreseeing impact on NBA",
+        "url": "https://fedlex.data.admin.ch/eli/dl/proj/2024/43/cons_1",
+        "accessed": "2026-10-29",
+        "result": "draft only (consultation); would touch NBA international-cooperation provisions, not CBIE items; not enacted in 2024"
+      },
+      {
+        "source": "ECB opinions / Convergence Report",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "not applicable (Switzerland not an EU member)"
+      },
+      {
+        "source": "IMF 2024 Article IV consultation, Country Report 24/179",
+        "url": "https://www.imf.org/en/Publications/CR/Issues/2024/06/21/Switzerland-2024-Article-IV-Consultation-Press-Release-Staff-Report-Informational-Annex-and-550651",
+        "accessed": "2026-10-29",
+        "result": "no change: no mention of NBA amendment (signal only)"
+      },
+      {
+        "source": "SNB Annual Report 2024, Business report §1.1 Corporate governance — legal background",
+        "url": "https://www.snb.ch/dam/jcr:6798e2d5-4fcc-40f4-b6a4-14cf54e91b50/annrep_2024_jahresbericht.en.pdf",
+        "accessed": "2026-10-29",
+        "result": "no change: describes NBA of 3 Oct 2003 unchanged; only the National Bank Ordinance (minimum reserves, in force 1 July 2024) amended — an SNB ordinance, not the statute"
+      },
+      {
+        "source": "Web search EN/DE ('Swiss National Bank Act amendment 2024'; 'Nationalbankgesetz Änderung 2024 NBG Revision')",
+        "url": "https://www.swissinfo.ch/eng/-/76219681",
+        "accessed": "2026-10-29",
+        "result": "no change: only the April 2024 NBO minimum-reserve amendment and an AGM shareholder proposal (not adopted law)"
+      },
+      {
+        "source": "cbidata.org legislations list",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: latest Switzerland entry is 2023-10 reprint of NBA 2003; no 2024 entry"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (CHE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No NBA amendment enacted in 2024; carried forward from 2023."
+    }
+  },
+  "computed": {
+    "cbie_board": 0.6186,
+    "cbie_policy": 0.8,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.5833,
+    "cbie_report": 1.0,
+    "cbie_index": 0.8337,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

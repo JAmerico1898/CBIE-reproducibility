@@ -1,0 +1,521 @@
+{
+  "country": "Mexico",
+  "iso_a3": "MEX",
+  "imf_country_code": 273,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Ley del Banco de México (DOF 23-12-1993, última reforma DOF 10-01-2014), texto vigente, Orden Jurídico Nacional",
+      "identifier": "LBM 1993",
+      "consolidated_url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitución Política de los Estados Unidos Mexicanos, art. 28 párrs. 6-7 (texto vigente, ONJ; Banxico paragraphs unchanged since 1993/2013)",
+      "identifier": "CPEUM art. 28",
+      "consolidated_url": "https://www.ordenjuridico.gob.mx/Constitucion/cn16.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Orden Jurídico Nacional, LBM texto vigente (header: última reforma DOF 10-01-2014)",
+        "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+        "accessed": "2026-10-29",
+        "result": "no change since 2014; text in force in 2023"
+      },
+      {
+        "source": "Cámara de Diputados ref/lbm.htm",
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lbm.htm",
+        "accessed": "2026-10-29",
+        "result": "unreachable (connection timeout)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "CPEUM art. 28 para. 7; LBM art. 38: President designates Junta members with Senate approval and names the Governor from among them.",
+      "quote": "La conducción del banco estará a cargo de personas cuya designación será hecha por el Presidente de la República con la aprobación de la Cámara de Senadores o de la Comisión Permanente",
+      "url": "https://www.ordenjuridico.gob.mx/Constitucion/cn16.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "President nominates, Senate approves (two branches). No exact option for executive+legislature; 0.50 chosen as the legislature's approval is binding; 0.00 (executive) is the alternative reading. LBM art. 38: 'el Ejecutivo Federal nombrará al Gobernador del Banco'."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "LBM art. 40: Governor's term is six years.",
+      "quote": "El cargo de Gobernador durará seis años y el de Subgobernador será de ocho años.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: The Governor's term lasts six years and the Deputy Governor's eight."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LBM art. 40 last sentence: holders may be designated Junta members more than once; no limit.",
+      "quote": "Las personas que ocupen esos cargos podrán ser designadas miembros de la Junta de Gobierno más de una vez.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: holders may be appointed to the Board more than once (unlimited)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "CPEUM art. 28 ('sólo podrán ser removidas por causa grave'); LBM art. 43 closed list of causes (incapacity, other employment, loss of requirements, breaching Junta resolutions, misuse of information, false information, absence); art. 44 Junta opinion, Senate final decision.",
+      "quote": "Son causas de remoción de un miembro de la Junta de Gobierno: I. La incapacidad mental, así como la incapacidad física que impida el correcto ejercicio de sus funciones durante más de seis meses",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 43 in fine adds that the Governor may also be removed for not complying with resolutions of the Exchange Commission (SHCP-dominated), a quasi-policy ground; still treated as breach of legal duty, hence 0.83. Alternative: 0.50 (Senate decides)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CPEUM art. 28 para. 7: board members may hold no other employment except representing the bank or unpaid academic/charitable posts; LBM art. 43 II makes it a removal cause.",
+      "quote": "no podrán tener ningún otro empleo, cargo o comisión, con excepción de aquéllos que actúen en representación del banco y de los no remunerados en asociaciones docentes, científicas, culturales o de beneficiencia",
+      "url": "https://www.ordenjuridico.gob.mx/Constitucion/cn16.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: may not hold any other employment, office or commission, except representing the bank or unpaid posts in academic, scientific, cultural or charitable associations."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 39 I-III: nationality, age, recognised monetary competence and 5 years in high-level financial posts; art. 39 II: the two exempt members cannot be named Governor before 3 years in office.",
+      "quote": "Gozar de reconocida competencia en materia monetaria, así como haber ocupado, por lo menos durante cinco años, cargos de alto nivel en el sistema financiero mexicano",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: recognised competence in monetary matters and at least five years in high-level posts in the Mexican financial system."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "CPEUM art. 28 para. 7 and LBM art. 38: all five Junta members designated by the President with Senate approval.",
+      "quote": "La conducción del banco estará a cargo de personas cuya designación será hecha por el Presidente de la República con la aprobación de la Cámara de Senadores o de la Comisión Permanente",
+      "url": "https://www.ordenjuridico.gob.mx/Constitucion/cn16.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same appointment procedure as the Governor; see cbie_board_q1 note (alternative 0.00)."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "LBM art. 40: Deputy Governors' term is eight years.",
+      "quote": "El cargo de Gobernador durará seis años y el de Subgobernador será de ocho años.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "8 years falls in '6 to 8 years' (not 'more than 8')."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LBM art. 40: reappointment allowed without limit.",
+      "quote": "Las personas que ocupen esos cargos podrán ser designadas miembros de la Junta de Gobierno más de una vez.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "CPEUM art. 28 'causa grave'; LBM arts. 43-44 closed list of non-policy causes, Junta opinion, Senate decides.",
+      "quote": "sólo podrán ser removidas por causa grave",
+      "url": "https://www.ordenjuridico.gob.mx/Constitucion/cn16.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: may only be removed for serious cause. The Exchange-Commission ground in art. 43 applies only to the Governor."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CPEUM art. 28 para. 7 applies to all persons conducting the bank; LBM art. 43 II.",
+      "quote": "no podrán tener ningún otro empleo, cargo o comisión, con excepción de aquéllos que actúen en representación del banco y de los no remunerados en asociaciones docentes, científicas, culturales o de beneficiencia",
+      "url": "https://www.ordenjuridico.gob.mx/Constitucion/cn16.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 39: requirements for all Junta members; two of five exempt from the experience test but must be distinguished professionals in economics, finance or law.",
+      "quote": "Para la designación de dos de los cinco miembros no será necesario satisfacer los requisitos previstos en el párrafo anterior; pero en todo caso, deberá tratarse de profesionales distinguidos en materia económica, financiera o jurídica.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 40: Deputy Governors' terms are staggered every two years; Governor's term starts in the 4th year of the presidential term. CPEUM art. 28 requires staggering.",
+      "quote": "Los periodos de los Subgobernadores serán escalonados, sucediéndose cada dos años e iniciándose el primero de enero del primer, tercer y quinto año del periodo del Ejecutivo Federal.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "LBM art. 45: the Secretary and Undersecretary of Finance may attend Junta sessions with voice but no vote, may convene it and propose items.",
+      "quote": "El Secretario y el Subsecretario de Hacienda y Crédito Público, podrán asistir con voz, pero sin voto, a las sesiones de la Junta de Gobierno",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Attendance is optional ('podrán'), so 1.00 is arguable; government officials have a standing non-voting seat, hence 0.50."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "CPEUM art. 28 autonomy; LBM art. 46 V Junta sets policies for the Bank's operations; art. 51 I the Bank sends its own monetary-policy statement to Executive and Congress.",
+      "quote": "una exposición sobre la política monetaria a seguir por la Institución en el ejercicio respectivo",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Exchange-rate policy is set by the Comisión de Cambios (LBM arts. 21-22) where SHCP has the majority and veto; monetary policy itself is the Bank's."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 46 V: the Junta fixes policies and criteria for the Bank's operations and their characteristics; no government role in setting rates.",
+      "quote": "Fijar las políticas y criterios conforme a los cuales el Banco realice sus operaciones, pudiendo determinar las características de éstas",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit 'policy rate' clause; inferred from the Junta's power over operations and constitutional autonomy."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "Prudential supervision lies with the 'comisiones supervisoras' (CNBV); LBM art. 35 Bis (2014) gives Banxico inspection/surveillance powers over compliance with its own rules; art. 30 Banxico sits on the commissions' boards; art. 36 joint visits.",
+      "quote": "El Banco de México, para proveer a la observancia de la regulación que lleve a cabo, podrá realizar la supervisión de los intermediarios y entidades financieras sujetos a la regulación que este expida.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Supervision shared with CNBV. Alternative 1.00 if only prudential supervision counts."
+    },
+    "cbie_policy_q4": {
+      "score": 0.5,
+      "option": "Legally required to provide opinion on technical aspects",
+      "basis": "LBM art. 3 IV: the Bank acts as adviser to the Federal Government in economic and financial matters; art. 10 exclusive agent for domestic debt issuance. No approval role.",
+      "quote": "Fungir como asesor del Gobierno Federal en materia económica y, particularmente, financiera",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: act as adviser to the Federal Government on economic and especially financial matters."
+    },
+    "cbie_policy_q5": {
+      "score": 0.8,
+      "option": "Government, on policy issues not clearly defined as the central bank's goals",
+      "basis": "No general conflict clause. Price stability is the Bank's constitutional objective and no authority may order it to lend (CPEUM art. 28); but on exchange-rate policy the Bank must follow the Comisión de Cambios, where SHCP chairs, has the casting vote and a required vote (LBM art. 21).",
+      "quote": "El Banco de México deberá actuar en materia cambiaria de acuerdo con las directrices que determine una Comisión de Cambios",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government has the final word on FX policy (not defined as a Bank objective); Bank prevails on its objective. Alternative 1.00."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "CPEUM art. 28 and LBM art. 2: priority objective is stability of the purchasing power of the currency; financial-system development and payment systems are secondary 'finalidades'.",
+      "quote": "En la consecución de esta finalidad tendrá como objetivo prioritario procurar la estabilidad del poder adquisitivo de dicha moneda.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: its priority objective shall be to seek the stability of the purchasing power of the currency."
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "LBM arts. 11-12: credit to Government only via the Treasury current account; debit balance capped at 1.5% of budgeted expenditure (excl. debt amortisation), with an escape clause for extraordinary circumstances; excess must be covered by issuing securities.",
+      "quote": "El saldo que, en su caso, obre a cargo del Gobierno Federal no deberá exceder de un límite equivalente al 1.5 por ciento de las erogaciones del propio Gobierno previstas en el Presupuesto de Egresos de la Federación",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-5 (caps defined on expenditure = loose). On magnitude alone (1.5% of expenditure, far below 15% of revenue) 0.67 'strict' would apply; CPEUM art. 28 adds 'Ninguna autoridad podrá ordenar al banco conceder financiamiento'."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "LBM art. 9: Bank may not lend securities to or buy them from Government, except purchases matched by non-withdrawable deposits, or bids in primary auctions capped at the amount of its maturing holdings.",
+      "quote": "Las adquisiciones correspondan a posturas presentadas por el Banco en las subastas primarias de dichos valores. Estas adquisiciones en ningún caso deberán ser por monto mayor al de los títulos a cargo del propio Gobierno propiedad del Banco que venzan",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Primary-market purchases allowed but limited to rollover of maturing holdings."
+    },
+    "cbie_lending_q3": {
+      "score": 0.67,
+      "option": "Specified by the bank charter",
+      "basis": "LBM art. 12: current account terms 'as the parties agree' but in all cases subject to statutory limit and settlement deadlines; art. 8 operations at market conditions; art. 46 IV Junta resolves on credit to Government.",
+      "quote": "El Banco llevará una cuenta corriente a la Tesorería de la Federación que se ajustará a lo que convengan las partes, pero en todo caso a lo siguiente",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Amount cap, settlement period and market pricing set by law; residual terms agreed (alternative 0.33)."
+    },
+    "cbie_lending_q4": {
+      "score": 0.33,
+      "option": "All of the above plus public enterprises",
+      "basis": "LBM art. 7 II: credit to the Federal Government, credit institutions and the decentralised public body IPAB; no local governments.",
+      "quote": "Otorgar crédito al Gobierno Federal, a las instituciones de crédito, así como al organismo descentralizado denominado Instituto para la Protección al Ahorro Bancario",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "IPAB (public deposit-insurance agency) treated as a public enterprise; lending to banks is standard monetary operations (art. 14), not counted as private-sector lending to government."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "LBM art. 12 IV: limit = 1.5% of budgeted federal expenditure.",
+      "quote": "un límite equivalente al 1.5 por ciento de las erogaciones del propio Gobierno previstas en el Presupuesto de Egresos de la Federación",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "LBM art. 12 IV: any excess over the limit must be cleared via securities placement within 15 business days, extendable by the Junta to at most three months in total.",
+      "quote": "El Banco deberá efectuar la colocación de los valores mencionados en un plazo no mayor de quince días hábiles",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Settlement deadline applies to the excess; the within-limit overdraft has no stated maturity (alternative 0.00)."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "LBM art. 8: operations under art. 7 (incl. credit to Government, art. 7 II) must be contracted on terms consistent with market conditions.",
+      "quote": "Las operaciones a que se refiere el artículo 7o. deberán contratarse en términos que guarden congruencia con las condiciones de mercado al tiempo de su celebración",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Market-rate requirement applies by cross-reference to art. 7 II."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "LBM art. 9 II permits Bank bids in primary auctions of Government securities (within limits).",
+      "quote": "Las adquisiciones correspondan a posturas presentadas por el Banco en las subastas primarias de dichos valores.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in LBM on payment of initial capital; checked arts. 1-68 and transitories (Transitorio Quinto only transfers the former body's assets).",
+      "quote": "El Banco de México, organismo descentralizado del Gobierno Federal, se transforma en la nueva persona de derecho público a que se refiere esta Ley y conserva la titularidad de todos los bienes",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence = No)."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in LBM quantifying authorised capital; art. 53 refers only to preserving real value of capital plus reserves.",
+      "quote": "El Banco de México deberá, siempre que sea posible, preservar el valor real de la suma de su capital más sus reservas",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "No provision in LBM for government capitalisation; art. 53 puts the duty to preserve capital+reserves on the Bank itself.",
+      "quote": "El Banco de México deberá, siempre que sea posible, preservar el valor real de la suma de su capital más sus reservas e incrementar dicho valor conforme aumente el producto interno bruto en términos reales.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2/H-5; no mandated quasi-fiscal operations (fiduciary roles, art. 7 XI, are permissive)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in LBM for automatic recapitalisation; checked arts. 13, 53, 55 and transitories.",
+      "quote": "El Banco de México deberá, siempre que sea posible, preservar el valor real de la suma de su capital más sus reservas",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "Only treasury-to-bank transfer in LBM is art. 13: Government provides resources when laws establish Bank contributions to international financial bodies; otherwise no provision.",
+      "quote": "Cuando las leyes establezcan que el Banco de México deba efectuar aportaciones a organismos financieros internacionales, el Gobierno Federal, salvo por lo que enseguida se señala, proveerá oportunamente al propio Banco de los recursos respectivos.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "low",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Transfers triggered by statute; weak basis, needs review."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 46 XI: the Junta issues budget rules and approves the Bank's current and investment budget, with a congruence criterion vs the federal budget; art. 51 I only informs Executive/Congress.",
+      "quote": "Expedir las normas y criterios generales a los que deberá sujetarse la elaboración y ejercicio del presupuesto de gasto corriente e inversión física del Banco, así como aprobar dicho presupuesto",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 46 X: the Junta approves the annual financial statements.",
+      "quote": "Aprobar los estados financieros correspondientes a cada ejercicio, así como los estados de cuenta consolidados mensuales",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "LBM art. 50: external auditor (private firm) designated by the Finance Secretary from a shortlist by an accountants' association, with approval of the Chamber's ASF oversight commission.",
+      "quote": "El Secretario de Hacienda y Crédito Público solicitará a un colegio o instituto de contadores ampliamente representativo de la profesión, le proponga una terna de firmas de reconocido prestigio, entre las cuales designará al auditor externo del Banco",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "CPEUM art. 79 gives the ASF general audit powers over 'entes públicos federales', which could support 0.00; statute itself provides external audit appointed by government."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "LBM art. 55: entire operating surplus to Federal Government after statutory reserves, by April of the following year.",
+      "quote": "deberá entregar al Gobierno Federal el importe íntegro de su remanente de operación una vez constituidas las reservas previstas en esta Ley",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "LBM art. 53: reserves to preserve real value of capital+reserves and grow it with real GDP; additional reserves only from revaluation or by agreement with SHCP.",
+      "quote": "El Banco de México sólo podrá constituir reservas en adición a lo que dispone este artículo, cuando resulten de la revaluación de activos o así lo acuerde con la Secretaría de Hacienda y Crédito Público.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Core rule objective (real GDP); extra reserves need SHCP agreement (alternative 0.33)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "LBM art. 55: surplus delivered once reserves are constituted, by April of the following year; no interim payments provided.",
+      "quote": "Dicha entrega se efectuará a más tardar en el mes de abril del ejercicio inmediato siguiente al que corresponda el remanente.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit prohibition; payment tied to closed year's surplus."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LBM art. 55: distributable 'remanente de operación' not restricted to realised profits; only protects existing revaluation reserves from reduction.",
+      "quote": "siempre que ello no implique la reducción de reservas provenientes de la revaluación de activos",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No exclusion of unrealised (e.g. FX revaluation) gains from the remanente."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "LBM art. 51: January monetary-policy statement and quarterly inflation reports to Executive and Congress; art. 47 XIII Governor appears annually before Senate; art. 52 chambers may summon Governor.",
+      "quote": "El Banco enviará al Ejecutivo Federal y al Congreso de la Unión y, en los recesos de este último, a su Comisión Permanente, lo siguiente",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "LBM art. 54: publish year-end balance sheet and monthly consolidated statements; art. 50: external audit firm opines on the financial statements.",
+      "quote": "la Institución estará obligada a publicar el balance general de fin de ejercicio, así como un estado de cuentas consolidado al día último de cada mes.",
+      "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Auditor: private firm of recognised prestige (art. 50), copies to Executive and Congress."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

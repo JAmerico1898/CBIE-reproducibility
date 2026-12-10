@@ -1,0 +1,521 @@
+{
+  "country": "Indonesia",
+  "iso_a3": "IDN",
+  "imf_country_code": 536,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "UU 23/1999 on Bank Indonesia as amended by UU 3/2004, UU 6/2009, UU 4/2023 (BI Legal Dept. consolidated English text, March 2023)",
+      "identifier": "UU 23/1999 jo. UU 3/2004, UU 6/2009, UU 4/2023 (P2SK)",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "UU 4/2023 P2SK (official BPK JDIH page; 403 to scripts, not read)",
+      "identifier": "UU 4/2023",
+      "consolidated_url": "https://peraturan.bpk.go.id/Details/240203/uu-no-4-tahun-2023",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": true,
+    "enacted_on": "2023-01-12",
+    "in_force_on": "2023-01-12",
+    "sources_checked": [
+      {
+        "source": "cbidata.org 2023-01 reprint (BI consolidated text)",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+        "accessed": "2026-10-29",
+        "result": "UU 4/2023 P2SK amended UU 23/1999 (promulgated 12 Jan 2023)"
+      },
+      {
+        "source": "BPK JDIH UU 23/1999",
+        "url": "https://peraturan.bpk.go.id/Details/45405/uu-no-23-tahun-1999",
+        "accessed": "2026-10-29",
+        "result": "HTTP 403 to scripts; fallback used"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "UU 23/1999 Art. 41(1) as amended by UU 4/2023",
+      "quote": "Governor, Senior Deputy Governor, and Deputy Governor are proposed and appointed by the President with the approval of DPR.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G1-2: the President appoints; DPR approval is legislative confirmation and is ignored. Author example IDN art. 41 = 0.00."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Art. 41(9)",
+      "quote": "A member of Board of Governors is appointed for a 5 (five)-year term of office and may be re-appointed for the same position for the next 1 (one) term of office.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Art. 41(9)",
+      "quote": "A member of Board of Governors is appointed for a 5 (five)-year term of office and may be re-appointed for the same position for the next 1 (one) term of office.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Re-appointment allowed for one further term only = explicit cap (I.3 coding note)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 48(1) and (3)",
+      "quote": "A member of the Board of Governors may not be dismissed during his or her term of office, unless the person: a. resigns; b. is convicted of a criminal act; c. is unable to attend ... d. is declared bankrupt ... e. is permanently incapacitated",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Closed list of non-policy causes (I.4 coding note; R-G1-7 contrast). Dismissal enacted by Presidential Decree (48(3))."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 47(1)(b)",
+      "quote": "Any members of Board of Governors, both individually and collectively, are prohibited from: ... b. holding a consecutive position in any other institution, except their position obliges them to hold such position",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "General bar on holding positions in any other institution (R-G2-2)."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 40(c)",
+      "quote": "shall have expertise and experience in economy, finance, banking, or law",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Applies to every member of the Board of Governors incl. the Governor."
+    },
+    "cbie_board_q7": {
+      "score": 0.75,
+      "option": "A council of the central bank board, executive branch, and legislative branch",
+      "basis": "Art. 41(1)-(2)",
+      "quote": "A Deputy Governor candidate is proposed by the President based on the Governor's recommendation.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G2-7 names IDN deputies (Governor proposes, DPR approves, President appoints) as 0.75. Art. 41(1): appointed by the President with DPR approval."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Art. 41(9)",
+      "quote": "A member of Board of Governors is appointed for a 5 (five)-year term of office and may be re-appointed for the same position for the next 1 (one) term of office.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Art. 41(9)",
+      "quote": "A member of Board of Governors is appointed for a 5 (five)-year term of office and may be re-appointed for the same position for the next 1 (one) term of office.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 48(1)",
+      "quote": "A member of the Board of Governors may not be dismissed during his or her term of office, unless the person: a. resigns; b. is convicted of a criminal act; c. is unable to attend ... d. is declared bankrupt ... e. is permanently incapacitated",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same clause covers all Board members; I.10 = I.4 (R-G3-2)."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 47(1)(b)",
+      "quote": "Any members of Board of Governors, both individually and collectively, are prohibited from: ... b. holding a consecutive position in any other institution, except their position obliges them to hold such position",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same clause for all Board members (R-G2-2, R-G3-9)."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 40(c)",
+      "quote": "shall have expertise and experience in economy, finance, banking, or law",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Requirement covers all Board members."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 41(10)",
+      "quote": "Replacement of a member of Board of Governors whose term of office has ended is conducted annually for 2 (two) members at the maximum.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Standing rotation rule; I.13 coding note lists IDN among standing-rotation countries (R-G3-11 contrast)."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 43(1)(a)",
+      "quote": "which may be attended by one minister or more representing the Government with a right to speak without any voting right",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Optional attendance, not membership (R-G3-12, IDN art. 43 named)."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Arts. 8(a), 10(1), 9",
+      "quote": "Bank Indonesia determines and implements the monetary policy as referred to in Article 8 point a by referring to the inflation target determined by the Government in coordination with Bank Indonesia.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government sets the target only; BI alone conducts policy (II.1 coding note names IDN art. 10). Art. 9 bans intervention; ministers' optional attendance is no lever (R-G4-2)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 10(4)(a)",
+      "quote": "determines policy rates, interest rates on fund placement with Bank Indonesia and fund provision by Bank Indonesia, and other transaction rates with Bank Indonesia",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "Arts. 24-35 (deleted by UU 4/2023); Art. 35B(1)",
+      "quote": "macroprudential supervision, including inspection and sanction imposition",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Micro-prudential bank supervision moved to OJK; BI keeps only macroprudential supervision, which does not count (II.3 coding note names IDN art. 35B)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "Arts. 54(2), 55(1)",
+      "quote": "Bank Indonesia shall be required to provide the Government with opinions and recommendations on the State Budget",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Opinion/consultation only → 0.00, never 0.50 (R-G4-5, IDN named)."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Arts. 4(2), 9",
+      "quote": "Other parties are prohibited from making any interventions in any forms in the performance of Bank Indonesia's duties as referred to in Article 8",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No conflict/override clause; BI has exclusive competence over its objective (R-G4-7; H-2 table II.5)."
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "Art. 7 (as amended by UU 4/2023)",
+      "quote": "The objective of Bank Indonesia is to achieve rupiah stability, maintain Payment System stability, and participate in maintaining Financial System Stability to support sustainable economic growth.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Financial-system goals listed as objectives without priority (R-G4-9, 'also IDN 2023')."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Art. 56(1)-(2)",
+      "quote": "Bank Indonesia shall not provide any credit to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Outright ban; credit agreement null and void (56(2)). Note: UU 9/2016 (PPKSK) art. 36A as inserted by UU 4/2023 lets BI buy long-term government securities in the primary market in a President-declared crisis on KSSK decision; this sits outside the CB statute and is not coded (H-3, R-G5-1)."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Art. 55(4)",
+      "quote": "Bank Indonesia is prohibited from buying government securities as referred to in paragraph (1) in the primary market for its own account",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Express primary-market ban; Art. 11(2) secondary-market purchases do not lower it (IV.2 coding note; R-G5-4 names IDN art. 55(4)). Note: UU 9/2016 (PPKSK) art. 36A as inserted by UU 4/2023 lets BI buy long-term government securities in the primary market in a President-declared crisis on KSSK decision; this sits outside the CB statute and is not coded (H-3, R-G5-1)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Art. 56(1)",
+      "quote": "Bank Indonesia shall not provide any credit to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade (R-G5-4): Art. 56(1) bans any credit to the Government outright; dependent IV items set to 1.00."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Art. 56(1)",
+      "quote": "Bank Indonesia shall not provide any credit to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade (R-G5-4): Art. 56(1) bans any credit to the Government outright; dependent IV items set to 1.00."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Art. 56(1)",
+      "quote": "Bank Indonesia shall not provide any credit to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade (R-G5-4): Art. 56(1) bans any credit to the Government outright; dependent IV items set to 1.00."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Art. 56(1)",
+      "quote": "Bank Indonesia shall not provide any credit to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade (R-G5-4): Art. 56(1) bans any credit to the Government outright; dependent IV items set to 1.00."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Art. 56(1)",
+      "quote": "Bank Indonesia shall not provide any credit to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition cascade (R-G5-4): Art. 56(1) bans any credit to the Government outright; dependent IV items set to 1.00. (R-G5-15)"
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 55(4)",
+      "quote": "except in the case of short-term government securities needed by Bank Indonesia for monetary control operations",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Primary-market ban with a monetary-control exception keeps 'Yes' (R-G5-8, IDN named). Note: UU 9/2016 (PPKSK) art. 36A as inserted by UU 4/2023 lets BI buy long-term government securities in the primary market in a President-declared crisis on KSSK decision; this sits outside the CB statute and is not coded (H-3, R-G5-1)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 6(1) and elucidation",
+      "quote": "The capital of Bank Indonesia is stipulated at no less than Rp 2,000,000,000,000 (two trillion rupiahs).",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital clause present; elucidation: capital originates from assets separated from state assets (R-G6-1)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 6(1)-(2)",
+      "quote": "The capital of Bank Indonesia is stipulated at no less than Rp 2,000,000,000,000 (two trillion rupiahs).",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Amount quantified as a statutory minimum of Rp 2 tn, to be raised toward 10% of monetary liabilities from reserves (6(2)). Read as quantified (R-G6-3)."
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "Art. 62(3)",
+      "quote": "the capital of Bank Indonesia is still less than Rp 2,000,000,000,000 (two trillion rupiah), the Government shall be required to cover the deficit after approval from the House of Representatives.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "V.3 coding note names IDN art. 62(3) → 1.00."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 62(2)-(3)",
+      "quote": "the Government shall be required to cover the deficit after approval from the House of Representatives.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Threshold-triggered capital restoration, even with DPR approval (R-G6-6, IDN named)."
+    },
+    "cbie_finindep_q5": {
+      "score": 1.0,
+      "option": "The decision is based on technical criteria",
+      "basis": "Art. 62(3)",
+      "quote": "In the event that after the measures referred to in paragraph (1) the capital of Bank Indonesia is still less than Rp 2,000,000,000,000 (two trillion rupiah), the Government shall be required to cover the deficit",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory trigger (capital < Rp 2 tn); DPR approval does not change it (R-G6-7)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 60(2), (4)-(6) and elucidation",
+      "quote": "Not later than 30 (thirty) days prior to the budgeting year commencement, the Board of Governors determines the annual budget of Bank Indonesia.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Bank organ adopts the budget (R-G6-8). But the operational budget goes to DPR (Commission XI) for approval (60(4)); elucidation: without approval the previous year's budget applies. Legislature, not government, so kept 1.00; no precedent for prior parliamentary approval on V.6."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 58(8)-(11)",
+      "quote": "Bank Indonesia prepares and submits an annual financial report to the President and DPR.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government approval of the accounts; transmission to President/DPR and BPK audit only (V.7 coding note)."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 58(9)(b)-(10)",
+      "quote": "submits the financial report to the Audit Board of the Republic of Indonesia for auditing not later than 7 (seven) days upon completion of the annual financial report.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "State audit agency (BPK) is the auditor of the accounts (V.8 coding note names IDN). Elucidation: BPK may use an international public accountant."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Art. 62(1), (4)",
+      "quote": "The surplus from the proceeds of Bank Indonesia operations will be divided as follows: a. 30% (thirty percent) for Special Reserves; b. the remainder to be reinvested as General Reserves",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory waterfall; residual to Government (62(4)) (R-G7-6)."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Art. 62(1)(b)-(2)",
+      "quote": "the remainder to be reinvested as General Reserves so that the sum of capital and General Reserves becomes 10% (ten percent) of total monetary liabilities",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Mandatory allocation with an objective threshold (R-G7-9)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for partial/interim payments to Government; Art. 62(4) checked",
+      "quote": "Any remaining surplus after subtraction by the allocated funds as referred to in paragraph (1) shall be transferred to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No estimate-based partial payments (R-G7-11; H-2 table V.11)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision including unrealised gains in distributable surplus; Arts. 6, 62 checked",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence → 1.00 (R-G7-12). Art. 6(2) uses asset revaluation proceeds only to raise capital."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Art. 58(2)-(3)",
+      "quote": "Bank Indonesia is required to submit to the President and DPR an institutional performance report in writing on implementation of this Law.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Quarterly and annual reports to President and DPR (R-G4-12)."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "Art. 58(8)-(11)",
+      "quote": "Bank Indonesia is required to announce publicly its annual financial report through mass media.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ID_CBLR_2023-01_Bank%20Indonesia%20Act%201999.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual statements published after audit by the state Audit Board (BPK), not an independent auditor → 0.75 (R-G4-14: state audit office alone outside euro area). Weekly balance sheet published (Art. 63)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

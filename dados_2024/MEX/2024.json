@@ -1,0 +1,563 @@
+{
+  "country": "Mexico",
+  "iso_a3": "MEX",
+  "imf_country_code": 273,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Ley del Banco de México (texto vigente, última reforma DOF 10-01-2014)",
+      "identifier": "DOF 23-12-1993; última reforma DOF 10-01-2014",
+      "consolidated_url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitución Política de los Estados Unidos Mexicanos, art. 28 (párrafos sexto y séptimo, banco central)",
+      "identifier": "CPEUM art. 28",
+      "consolidated_url": "https://dof.gob.mx/nota_detalle.php?codigo=5745905&fecha=20/12/2024",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Cámara de Diputados – Ley del Banco de México reform history (ref/lbm.htm)",
+        "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lbm.htm",
+        "accessed": "2026-10-29",
+        "result": "unreachable from this machine (connection refused/timeout); search snippet of the page states 'Última reforma publicada DOF 10 de enero de 2014'"
+      },
+      {
+        "source": "Orden Jurídico Nacional (SEGOB) – consolidated Ley del Banco de México, read in full",
+        "url": "https://www.ordenjuridico.gob.mx/Documentos/Federal/html/wo20.html",
+        "accessed": "2026-10-29",
+        "result": "no change: 'TEXTO VIGENTE Última reforma publicada DOF 10 de enero de 2014'; latest reform marker in text is DOF 10-01-2014"
+      },
+      {
+        "source": "Banco de México – legal framework pages (marco normativo)",
+        "url": "https://www.banxico.org.mx/marco-normativo/marco-juridico.html",
+        "accessed": "2026-10-29",
+        "result": "unreachable (resource removed/renamed); no information"
+      },
+      {
+        "source": "DOF 20-12-2024 – Decreto de reforma constitucional en materia de simplificación orgánica (amends CPEUM art. 28)",
+        "url": "https://dof.gob.mx/nota_detalle.php?codigo=5745905&fecha=20/12/2024",
+        "accessed": "2026-10-29",
+        "result": "no change to central-bank provisions: decree reforms art. 28 'párrafos noveno, y del décimo quinto al vigésimo' (energy regulators, competition/telecom authority), adds 21st-22nd and repeals former 21st-32nd; banco central paragraphs (sixth and seventh, regulated by LBM art. 1) not amended or reprinted; no mention of 'banco central'"
+      },
+      {
+        "source": "ECB opinions / Convergence Report",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "not applicable (Mexico is not an EU member)"
+      },
+      {
+        "source": "IMF – Mexico 2024 Article IV Consultation and FCL review (Country Report 24/317)",
+        "url": "https://www.imf.org/en/Publications/CR/Issues/2024/11/01/Mexico-2024-Article-IV-Consultation-and-Review-Under-the-Flexible-Credit-Line-Arrangement-556997",
+        "accessed": "2026-10-29",
+        "result": "no mention of central bank law changes found (signal only)"
+      },
+      {
+        "source": "Auditoría Superior de la Federación – audit 2023-0023 (Banco de México legal basis)",
+        "url": "https://www.asf.gob.mx/Trans/Informes/IR2023c/Documentos/Auditorias/2023_0023_a.pdf",
+        "accessed": "2026-10-29",
+        "result": "no statutory change; only the Reglamento Interior del Banco de México was modified (DOF 15-04-2024) – internal regulation, not the statute (substitute for annual-report legal section, which was not reached)"
+      },
+      {
+        "source": "Web search (ES/EN): 'reforma Ley del Banco de México 2024 Diario Oficial decreto', 'Ley del Banco de México última reforma DOF', 'Banxico law amendment 2024 constitutional reform article 28'",
+        "url": "https://www.google.com/search?q=reforma+Ley+del+Banco+de+M%C3%A9xico+2024",
+        "accessed": "2026-10-29",
+        "result": "no 2024 enacted amendment found; only past initiatives (2008, 2012, 2020 foreign-currency deposit bill not enacted); a secondary compendium states no reforms after 10-01-2014"
+      },
+      {
+        "source": "cbidata.org legislations list",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: 16 Mexico entries, latest 2014-01; no 2024 entry"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 0.67,
+      "option": "Advances permitted but with strict limits (e.g., up to 15 percent of government revenue)",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 0.25,
+      "option": "(data-observed value, not printed in codebook — see codebook.md data note)",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (MEX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.6543,
+    "cbie_policy": 0.8,
+    "cbie_obj": 0.5,
+    "cbie_lending": 0.3962,
+    "cbie_finindep": 0.5417,
+    "cbie_report": 1.0,
+    "cbie_index": 0.6487,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

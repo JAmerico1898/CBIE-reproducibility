@@ -1,0 +1,527 @@
+{
+  "country": "Slovakia",
+  "iso_a3": "SVK",
+  "imf_country_code": 936,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Zákon NR SR č. 566/1992 Zb. o Národnej banke Slovenska — consolidated version in force from 01.09.2019 (last amendment 221/2019 Z. z.; no later version, i.e. in force throughout 2023)",
+      "identifier": "566/1992 Zb., časová verzia 20190901",
+      "consolidated_url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Ústava Slovenskej republiky č. 460/1992 Zb. — version in force 01.07.2023-31.12.2024 (arts. 56, 58, 60)",
+      "identifier": "460/1992 Zb., časová verzia 20230701",
+      "consolidated_url": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20230701.html",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Zákon SNR č. 39/1993 Z. z. o Najvyššom kontrolnom úrade SR — version in force from 01.01.2020 (§§2, 4, 24b)",
+      "identifier": "39/1993 Z. z., časová verzia 20200101",
+      "consolidated_url": "https://static.slov-lex.sk/static/SK/ZZ/1993/39/20200101.html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Slov-Lex static portal — version history of 566/1992 Zb.",
+        "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text. Last version effective 01.09.2019 (221/2019 Z. z.), open-ended; no amendment in 2020-2023 (nor later as listed on the portal)."
+      },
+      {
+        "source": "cbidata.org English reprint 2019-09 (SK_CBLR_2019-09_NBSA 1992) — cross-check of footnotes only",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SK_CBLR_2019-09_NBSA%201992.pdf",
+        "accessed": "2026-10-29",
+        "result": "consistent; fn 2ba = ESCB Statute art. 14.2; no capital provision"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "NBS Act §7(2); Constitution art. 56(2)",
+      "quote": "Guvernéra a viceguvernérov vymenúva a odvoláva prezident Slovenskej republiky na návrh vlády schválený Národnou radou Slovenskej republiky",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governor and Vice-Governors are appointed and dismissed by the President of the Republic on a government proposal approved by the National Council. Head of state appoints with parliamentary approval of the government's nominee; read as legislative branch/head of state (0.50). Alternative 0.25 (executive collectively proposes) or 0.75 (three-body council) — but the bank board has no role. Judgement call."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "NBS Act §7(4)",
+      "quote": "Funkčné obdobie členov bankovej rady je šesťročné",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the term of office of Bank Board members (incl. the Governor) is six years."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "NBS Act §7(4)",
+      "quote": "Tá istá osoba môže byť vymenovaná za člena bankovej rady opätovne, pričom však tá istá osoba môže byť vymenovaná za guvernéra najviac na dve funkčné obdobia a za viceguvernéra najviac na dve funkčné obdobia.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a person may be appointed Governor for at most two terms (not necessarily consecutive — a lifetime cap of two terms). Closest option is 0.50."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "NBS Act §7(9), §7(10); fn 2ba (ESCB Statute art. 14.2)",
+      "quote": "Člena bankovej rady možno z jeho funkcie odvolať len vtedy, ak člen bankovej rady prestal spĺňať ustanovené predpoklady na výkon tejto funkcie alebo ak sa člen bankovej rady vo svojej funkcii dopustil závažného pochybenia podľa osobitného predpisu.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a Board member may be dismissed only if he no longer fulfils the conditions for office or has been guilty of serious misconduct under the special regulation (ESCB Statute art. 14.2); disputes over the Governor's dismissal go to the CJEU."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "NBS Act §7(6)",
+      "quote": "Funkcia člena bankovej rady je nezlučiteľná s funkciou prezidenta Slovenskej republiky, poslanca Národnej rady Slovenskej republiky, člena vlády, sudcu, prokurátora a s inou funkciou, povolaním alebo so zamestnaním v štátnom orgáne",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Board membership is incompatible with being President, MP, member of government, judge, prosecutor, or any office/employment in a state body, local self-government or other public authority."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBS Act §7(4)",
+      "quote": "Členom bankovej rady môže byť fyzická osoba s náležitými odbornými vedomosťami a skúsenosťami v menovej oblasti alebo v oblasti finančníctva ... Za náležité odborné vedomosti a skúsenosti sa považuje úplné vysokoškolské vzdelanie ... a najmenej päť rokov praxe",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Board members (Governor included) must have appropriate expertise and experience in monetary/financial field = full university education and at least five years in a managerial, scientific or teaching post in that field; plus integrity."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "NBS Act §7(2), §7(3)",
+      "quote": "Troch ďalších členov bankovej rady vymenúva a odvoláva vláda na návrh guvernéra Národnej banky Slovenska.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the three other Board members are appointed and dismissed by the Government on the Governor's proposal; the two Vice-Governors as the Governor (President on government proposal approved by parliament). Majority of the rest of the board (3 of 5) appointed by the Government collectively -> 0.25. Alternatives: 0.75 (governor proposes + government + parliament for VGs) or 0.50 for VGs. Judgement call."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "NBS Act §7(4)",
+      "quote": "Funkčné obdobie členov bankovej rady je šesťročné",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year term applies to all Bank Board members."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "NBS Act §7(4)",
+      "quote": "Tá istá osoba môže byť vymenovaná za člena bankovej rady opätovne, pričom však tá istá osoba môže byť vymenovaná za guvernéra najviac na dve funkčné obdobia a za viceguvernéra najviac na dve funkčné obdobia.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the same person may be reappointed as a Board member; the two-term cap applies only to the Governor and the Vice-Governors. For the three other members reappointment is unrestricted -> 0.00; if the author weighs the Vice-Governors' two-term cap, 0.50."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "NBS Act §7(9)",
+      "quote": "Člena bankovej rady možno z jeho funkcie odvolať len vtedy, ak člen bankovej rady prestal spĺňať ustanovené predpoklady na výkon tejto funkcie alebo ak sa člen bankovej rady vo svojej funkcii dopustil závažného pochybenia podľa osobitného predpisu.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: same dismissal grounds apply to every Bank Board member (loss of conditions for office or serious misconduct)."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "NBS Act §7(6)",
+      "quote": "Funkcia člena bankovej rady je nezlučiteľná s funkciou prezidenta Slovenskej republiky, poslanca Národnej rady Slovenskej republiky, člena vlády, sudcu, prokurátora a s inou funkciou, povolaním alebo so zamestnaním v štátnom orgáne",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: incompatibility rule covers every Board member."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBS Act §7(4)",
+      "quote": "Členom bankovej rady môže byť fyzická osoba s náležitými odbornými vedomosťami a skúsenosťami v menovej oblasti alebo v oblasti finančníctva ... Za náležité odborné vedomosti a skúsenosti sa považuje úplné vysokoškolské vzdelanie ... a najmenej päť rokov praxe",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: qualification requirements apply to every Board member."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBS Act §7(4), §7(8) (no staggering rule; checked §§6-9)",
+      "quote": "Funkčné obdobie členov bankovej rady je šesťročné",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year terms run from each member's own appointment date; the Act contains no requirement to stagger terms. Silence -> 'No' per H-2."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBS Act §7(1), §8(4)",
+      "quote": "Na rokovaní bankovej rady sa okrem jej členov môže zúčastniť člen vlády poverený vládou, osoby uvedené v rokovacom poriadku bankovej rady a ďalšie osoby",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board consists of the Governor, two Vice-Governors and three other members (none ex officio from government). A member of government designated by the government MAY attend Board meetings (not a member, no vote). Participation is optional, not mandatory -> 1.00. Alternative 0.50 if the author reads the attendance right as non-voting government participation."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "NBS Act §6(1)(a), §2(1)(a), §12(1); H-4",
+      "quote": "Banková rada určuje a) zásady postupu Národnej banky Slovenska a jej organizačných zložiek pri uskutočňovaní spoločnej európskej menovej politiky",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank Board sets the principles of NBS's conduct of the single European monetary policy, which the ECB determines; NBS performs its tasks independently of instructions (§12(1)). Government has no role -> 1.00 (Eurosystem treated as central bank)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBS Act §2(1)(a), §6(1)(a), §18; H-4",
+      "quote": "Hlavným cieľom Národnej banky Slovenska je udržiavanie cenovej stability. Za tým účelom Národná banka Slovenska a) podieľa sa na spoločnej menovej politike, ktorú určuje Európska centrálna banka",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: NBS participates in the common monetary policy set by the ECB; policy rates are set within the Eurosystem with no government role -> Yes."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "NBS Act §2(3)(a), §36, §10",
+      "quote": "Národná banka Slovenska vykonáva dohľad nad finančným trhom podľa tohto zákona a osobitných predpisov.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: NBS supervises the financial market (integrated supervisor since 2006). Sharing is only with the ECB under the SSM, itself a central bank -> 'alone'. Alternative 0.50 if the author treats SSM as sharing."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "NBS Act §13(1)-(2) (checked; no budget/debt provision)",
+      "quote": "Národná banka Slovenska zaujíma stanovisko k návrhom predkladaným na rokovanie vlády, ktoré sa dotýkajú pôsobnosti Národnej banky Slovenska",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: NBS gives opinions on government proposals touching its own competences and advises the government in its fields. No specific role in the state budget or public debt (debt management is the Debt and Liquidity Management Agency; §26 only service/cooperation). Alternative 0.50 if the general opinion duty is read as covering budget/debt."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "NBS Act §12(1), §7(7); Constitution art. 56(1)",
+      "quote": "Plnenie svojich úloh zabezpečuje Národná banka Slovenska nezávisle od pokynov štátnych orgánov, orgánov územnej samosprávy, iných orgánov verejnej moci",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: NBS carries out its tasks independently of instructions from state bodies; no conflict-resolution procedure giving government an override. Read as the bank having the final word on its objectives."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "NBS Act §2(1), §41a(1)",
+      "quote": "Hlavným cieľom Národnej banky Slovenska je udržiavanie cenovej stability.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the main (primary) objective of NBS is to maintain price stability; support to EU general economic policies is without prejudice to it (§41a(1))."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "NBS Act §19(1), fn 4a (Art. 101 TEC / 123 TFEU); H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. -> advances prohibited. Medium per H-4 (cross-reference)."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "NBS Act §19(1), fn 4a; H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. Lending to government not allowed in any form; secondary-market purchases are not addressed as lending (cf. §25(2): payments from Treasury accounts only up to the credit balance)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "NBS Act §19(1), §18; H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. No lending to government exists, so no financing conditions are set by the executive; NBS sets terms of its own operations (§18). Scored 1.00 as with a full prohibition."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "NBS Act §19(1), fn 4a; §24; H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. The Treaty prohibition covers all public bodies (central, regional, local, public undertakings); credit to banks (§§23-24) is monetary-policy/ELA lending. Scored at the top, as for a full prohibition."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "NBS Act §19(1); H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. No lending permitted, so no limit formula; scored at the top as for a full prohibition."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "NBS Act §19(1); H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. No advances permitted; scored at the top as for a full prohibition."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "NBS Act §19(1); H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. No advances permitted; scored at the top as for a full prohibition (not using 0.75/0.25 per H-Q7)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBS Act §19(1), fn 4a (Art. 123 TFEU); H-4",
+      "quote": "Národná banka Slovenska je povinná pri všetkých svojich obchodoch dodržiavať zákaz menového financovania podľa osobitného predpisu.4a)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in all its operations NBS must observe the prohibition of monetary financing under the special regulation (fn 4a: Art. 101 TEC, now Art. 123 TFEU). National law delegates explicitly to the Treaty prohibition (H-4), so overdrafts/credit facilities to government and direct purchase of public debt are prohibited. Art. 123 TFEU bans direct purchase of public debt instruments by NCBs -> primary-market purchase prohibited."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBS Act (no capital provision; checked §§1-50 of the 01.09.2019 consolidated version)",
+      "quote": "Národnej banke Slovenska patrí podiel na kapitáli Európskej centrálnej banky v rozsahu a za podmienok určených podľa osobitných predpisov",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the only capital provision concerns NBS's share in the ECB's capital (§39(1)). The Act contains no provision on NBS's own initial/authorised capital or its payment. Silence -> No (H-2)."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBS Act (no capital provision; checked §§1-50)",
+      "quote": "Národnej banke Slovenska patrí podiel na kapitáli Európskej centrálnej banky v rozsahu a za podmienok určených podľa osobitných predpisov",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: authorised capital of NBS is not quantified anywhere in the Act (only its share in ECB capital, §39(1))."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "NBS Act §39(4) (no capital/recapitalisation provision; checked §§38-39)",
+      "quote": "Národná banka Slovenska používa vytvorený zisk na prídely do rezervného fondu a ďalších fondov vytváraných zo zisku, prípadne na úhradu straty z minulých rokov.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: losses are covered by NBS from its reserve fund or other funds, or carried forward by Board decision; the Act gives no role to the State in capitalising NBS. Silence -> 0.33 per H-2 (as for peers). No quasi-fiscal mandate."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBS Act §39(4) (no recapitalisation arrangement)",
+      "quote": "Národná banka Slovenska používa vytvorený zisk na prídely do rezervného fondu a ďalších fondov vytváraných zo zisku, prípadne na úhradu straty z minulých rokov.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: no automatic capital contribution; losses are covered only from NBS's own funds or carried forward."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "NBS Act (silent); Constitution art. 58(1)",
+      "quote": "Finančné hospodárenie Slovenskej republiky sa spravuje jej štátnym rozpočtom. Štátny rozpočet sa prijíma zákonom.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/460/20230701.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the NBS Act provides no procedure for treasury transfers to the bank; any State transfer would need State budget appropriation, adopted by law (Constitution art. 58(1)). Inference, not explicit text; H-2."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBS Act §6(2)(b)",
+      "quote": "schvaľuje rozpočet Národnej banky Slovenska, schvaľuje účtovné závierky Národnej banky Slovenska, ročné správy o výsledku hospodárenia ... rozhoduje o použití zisku alebo úhrade straty Národnej banky Slovenska a určuje druhy fondov Národnej banky Slovenska, ich výšku a použitie",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank Board approves the NBS budget; no government approval."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBS Act §6(2)(b)",
+      "quote": "schvaľuje rozpočet Národnej banky Slovenska, schvaľuje účtovné závierky Národnej banky Slovenska, ročné správy o výsledku hospodárenia ... rozhoduje o použití zisku alebo úhrade straty Národnej banky Slovenska a určuje druhy fondov Národnej banky Slovenska, ich výšku a použitie",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank Board approves the financial statements and annual reports; the annual report on results is only submitted to the National Council for discussion (§39(5)), not approval."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "NBS Act §38(2), fn 8 (ESCB Statute art. 27.1); NKÚ Act 39/1993 §24b, §4",
+      "quote": "Účtovnú závierku Národnej banky Slovenska overuje nezávislý externý audítor odporúčaný a schválený podľa osobitných predpisov platných pre Eurosystém.8)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: NBS accounts are audited by an independent external auditor recommended and approved under Eurosystem rules (ECB recommends, EU Council approves). NKÚ Act §24b: since the euro the power to appoint NBS's auditor passed from the Supreme Audit Office to the EU Council; NBS not listed in NKÚ control scope (§4). Alternative 0.50 if EU Council approval is treated as government appointment."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.67,
+      "option": "Left to the discretion of the central bank",
+      "basis": "NBS Act §39(4), §6(2)(b)",
+      "quote": "Národná banka Slovenska používa vytvorený zisk na prídely do rezervného fondu a ďalších fondov vytváraných zo zisku, prípadne na úhradu straty z minulých rokov.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: profit is used for allocations to the reserve fund and other funds, or to cover past losses; the Bank Board decides on the use of profit and the types, size and use of funds. No transfer to the State. Statute fixes the possible uses but not the split -> CB discretion (0.67). Alternative 1.00 (prescribed by statute)."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.67,
+      "option": "The decision is left to the discretion of the central bank",
+      "basis": "NBS Act §6(2)(b), §39(4)",
+      "quote": "schvaľuje rozpočet Národnej banky Slovenska, schvaľuje účtovné závierky Národnej banky Slovenska, ročné správy o výsledku hospodárenia ... rozhoduje o použití zisku alebo úhrade straty Národnej banky Slovenska a určuje druhy fondov Národnej banky Slovenska, ich výšku a použitie",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank Board determines the types of NBS funds, their amount and use; no statutory percentage for the reserve fund."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "NBS Act §39(4) (checked §§38-39)",
+      "quote": "Národná banka Slovenska používa vytvorený zisk na prídely do rezervného fondu a ďalších fondov vytváraných zo zisku, prípadne na úhradu straty z minulých rokov.",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: profit is retained in NBS funds; there is no distribution to the State at all and hence no interim payment. Silence read as 'No' (H-2)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "NBS Act §38(1), fn 7d; §39(3)",
+      "quote": "Národná banka Slovenska vedie účtovníctvo a zostavuje účtovnú závierku podľa osobitných predpisov platných pre Eurosystém.7d)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: NBS keeps accounts under Eurosystem rules (ECB accounting guideline keeps unrealised gains in revaluation accounts, not in profit). Not expressly stated in the Act; read as 'No' via the Eurosystem accounting rules and H-2, as for peers."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "NBS Act §12(2), §39(5), §3(2)",
+      "quote": "Národná banka Slovenska predkladá ročnú správu o výsledku svojho hospodárenia na prerokovanie Národnej rade Slovenskej republiky do troch mesiacov po skončení kalendárneho roka",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: NBS submits its annual report on financial results to the National Council within three months of year-end; the Governor informs the government of Board conclusions/decisions (§12(2)); NBS publishes reports on the financial market (§3(2)) and annual reports (§38(3))."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "NBS Act §38(1)-(4), §39(5)",
+      "quote": "Účtovnú závierku Národnej banky Slovenska overuje nezávislý externý audítor odporúčaný a schválený podľa osobitných predpisov platných pre Eurosystém.8)",
+      "url": "https://static.slov-lex.sk/static/SK/ZZ/1992/566/20190901.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: financial statements prepared under Eurosystem rules, verified by an independent external auditor; annual reports published (§38(3)); balance sheet published (§38(4)); the auditor's opinion is included in the report to Parliament (§39(5))."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

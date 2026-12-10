@@ -1,0 +1,1186 @@
+{
+ "dimensions": [
+  {
+   "column": "cbie_board",
+   "name": "Governor and central bank board",
+   "roman": "I",
+   "questions": [
+    "cbie_board_q1",
+    "cbie_board_q2",
+    "cbie_board_q3",
+    "cbie_board_q4",
+    "cbie_board_q5",
+    "cbie_board_q6",
+    "cbie_board_q7",
+    "cbie_board_q8",
+    "cbie_board_q9",
+    "cbie_board_q10",
+    "cbie_board_q11",
+    "cbie_board_q12",
+    "cbie_board_q13",
+    "cbie_board_q14"
+   ]
+  },
+  {
+   "column": "cbie_policy",
+   "name": "Monetary policy and conflicts resolution",
+   "roman": "II",
+   "questions": [
+    "cbie_policy_q1",
+    "cbie_policy_q2",
+    "cbie_policy_q3",
+    "cbie_policy_q4",
+    "cbie_policy_q5"
+   ]
+  },
+  {
+   "column": "cbie_obj",
+   "name": "Objectives",
+   "roman": "III",
+   "questions": [
+    "cbie_obj"
+   ]
+  },
+  {
+   "column": "cbie_lending",
+   "name": "Limitations on lending to the government",
+   "roman": "IV",
+   "questions": [
+    "cbie_lending_q1",
+    "cbie_lending_q2",
+    "cbie_lending_q3",
+    "cbie_lending_q4",
+    "cbie_lending_q5",
+    "cbie_lending_q6",
+    "cbie_lending_q7",
+    "cbie_lending_q8"
+   ]
+  },
+  {
+   "column": "cbie_finindep",
+   "name": "Financial independence",
+   "roman": "V",
+   "questions": [
+    "cbie_finindep_q1",
+    "cbie_finindep_q2",
+    "cbie_finindep_q3",
+    "cbie_finindep_q4",
+    "cbie_finindep_q5",
+    "cbie_finindep_q6",
+    "cbie_finindep_q7",
+    "cbie_finindep_q8",
+    "cbie_finindep_q9",
+    "cbie_finindep_q10",
+    "cbie_finindep_q11",
+    "cbie_finindep_q12"
+   ]
+  },
+  {
+   "column": "cbie_report",
+   "name": "Reporting and disclosure",
+   "roman": "VI",
+   "questions": [
+    "cbie_report_q1",
+    "cbie_report_q2"
+   ]
+  }
+ ],
+ "questions": {
+  "cbie_board_q1": {
+   "item": "I.1",
+   "text": "Who appoints the governor?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Central bank board/shareholders (if different from the government)",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "A council of the central bank board, executive branch, and legislative branch",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "By legislative branch (congress, King)",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "By executive branch collectively (e.g. council of ministers)",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "By one or more members of the executive branch",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q2": {
+   "item": "I.2",
+   "text": "Term of office of the governor",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "More than 8 years",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "6 to 8 years",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "Equal to 5 years",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Equal to 4 years",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q3": {
+   "item": "I.3",
+   "text": "Is there any reappointment option for the governor?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "No",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Restricted to two consecutive terms",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Yes",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q4": {
+   "item": "I.4",
+   "text": "Provisions for dismissal of the governor",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "No provision for dismissal",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+     "score": 0.83,
+     "printed": "0.83"
+    },
+    {
+     "label": "At the discretion of the central bank board",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "For policy reasons at the legislative branch's discretion",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "At the legislative branch's discretion",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "For policy reasons at the executive branch's discretion",
+     "score": 0.17,
+     "printed": "0.17"
+    },
+    {
+     "label": "At the executive branch's discretion",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q5": {
+   "item": "I.5",
+   "text": "May the governor hold other offices in government?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Prohibited by law",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Not allowed unless authorized by executive branch",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "No prohibition for holding another office",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q6": {
+   "item": "I.6",
+   "text": "Is there any qualification requirement for the governor?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q7": {
+   "item": "I.7",
+   "text": "Who appoints the rest of the board?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Central bank board/shareholders (if different from the government)",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "A council of the central bank board, executive branch, and legislative branch",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "By legislative branch (congress, King)",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "By executive branch collectively (e.g. council of ministers)",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "By one or more members of the executive branch",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q8": {
+   "item": "I.8",
+   "text": "Term of office of the rest of the board",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "More than 8 years",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "6 to 8 years",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "Equal to 5 years",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Equal to 4 years",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q9": {
+   "item": "I.9",
+   "text": "Is there any reappointment option for the rest of the board?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "No",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Restricted to two consecutive terms",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Yes",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q10": {
+   "item": "I.10",
+   "text": "Provisions for dismissal of the rest of the board",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "No provision for dismissal",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+     "score": 0.83,
+     "printed": "0.83"
+    },
+    {
+     "label": "At the discretion of the central bank board",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "For policy reasons at the legislative branch's discretion",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "At the legislative branch's discretion",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "For policy reasons at the executive branch's discretion",
+     "score": 0.17,
+     "printed": "0.17"
+    },
+    {
+     "label": "At the executive branch's discretion",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q11": {
+   "item": "I.11",
+   "text": "May the rest of the board hold other offices in government?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Prohibited by law",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Not allowed unless authorized by executive branch",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "No prohibition for holding another office",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q12": {
+   "item": "I.12",
+   "text": "Is there any qualification requirement for the rest of the board?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q13": {
+   "item": "I.13",
+   "text": "Does the legislation require a staggering term of office for the appointment of board members?",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_board_q14": {
+   "item": "I.14",
+   "text": "No mandatory participation of government representatives in the board",
+   "dimension": "cbie_board",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No, but without voting rights",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_policy_q1": {
+   "item": "II.1",
+   "text": "Who formulates monetary policy?",
+   "dimension": "cbie_policy",
+   "options": [
+    {
+     "label": "Central bank alone",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Central bank participates but has little influence",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "Central bank only advises government",
+     "score": 0.3,
+     "printed": "0.30"
+    },
+    {
+     "label": "Central bank has no say",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": [
+    0.33
+   ]
+  },
+  "cbie_policy_q2": {
+   "item": "II.2",
+   "text": "Is the central bank responsible for setting the policy rates?",
+   "dimension": "cbie_policy",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_policy_q3": {
+   "item": "II.3",
+   "text": "Is there no responsibility of the central bank for overseeing the banking sector?",
+   "dimension": "cbie_policy",
+   "options": [
+    {
+     "label": "Banking supervision not entrusted to the central bank",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Banking supervision not entrusted to the central bank alone",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Banking supervision entrusted to the central bank alone",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_policy_q4": {
+   "item": "II.4",
+   "text": "Central bank given an active role in the formulation of government's budget and/or debt",
+   "dimension": "cbie_policy",
+   "options": [
+    {
+     "label": "Approves government budget and/or debt",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Legally required to provide opinion on technical aspects",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "No involvement at all",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_policy_q5": {
+   "item": "II.5",
+   "text": "Who has the final word in the resolution of conflicts?",
+   "dimension": "cbie_policy",
+   "options": [
+    {
+     "label": "The central bank, on issues clearly defined in the law as its objectives",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Government, on policy issues not clearly defined as the central bank's goals",
+     "score": 0.8,
+     "printed": "0.80"
+    },
+    {
+     "label": "A council of the central bank, executive branch, and legislative branch",
+     "score": 0.6,
+     "printed": "0.60"
+    },
+    {
+     "label": "The legislature, on policy issues",
+     "score": 0.4,
+     "printed": "0.40"
+    },
+    {
+     "label": "The executive branch on policy issues, subject to due process and possible protest by the bank",
+     "score": 0.2,
+     "printed": "0.20"
+    },
+    {
+     "label": "The executive branch has unconditional priority",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_obj": {
+   "item": "III.1",
+   "text": "Price stability objective",
+   "dimension": "cbie_obj",
+   "options": [
+    {
+     "label": "Price stability is the single or primary objective",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Price stability together with non-conflicting objectives but without priority",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Price stability together with economic growth/development with no priority",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "Objectives do not include price stability",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_lending_q1": {
+   "item": "IV.1",
+   "text": "Limitations on advances",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "Advances to government prohibited",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Advances permitted but with strict limits (e.g., up to 15 percent of government revenue)",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "No legal limits on lending",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_lending_q2": {
+   "item": "IV.2",
+   "text": "Lending to government",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "Not allowed",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "In the secondary market with restricted limits",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "In the secondary market with lax or without limits",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "In the primary market with limits or approved by the central bank board with a qualified majority",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "In the primary market without limits",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_lending_q3": {
+   "item": "IV.3",
+   "text": "Who decides financing conditions to the government (maturity, interest, amount)?",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "Central bank defines terms and conditions",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Specified by the bank charter",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "Agreed between the central bank and executive",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "Decided by the executive branch alone",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_lending_q4": {
+   "item": "IV.4",
+   "text": "Potential borrowers from the central bank",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "Only the government",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Government plus local governments",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "All of the above plus public enterprises",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "All of the above and to the private sector, also if it is not mentioned otherwise",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_lending_q5": {
+   "item": "IV.5",
+   "text": "Limits on central bank lending defined",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "As an absolute cash amount",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "As a percentage of central bank capital or other liabilities",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "As a percentage of government revenues",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "As a percentage of government expenditure",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_lending_q6": {
+   "item": "IV.6",
+   "text": "Maturity of advances",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "Within 6 months",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Within 1 year",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "More than 1 year",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "No mention of maturity in the law",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_lending_q7": {
+   "item": "IV.7",
+   "text": "Interest rates on advances",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "At market rates",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Interest rates not specified in law",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "At below market rates",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": [
+    0.75,
+    0.25
+   ]
+  },
+  "cbie_lending_q8": {
+   "item": "IV.8",
+   "text": "Central bank prohibited from buying or selling government securities in the primary market",
+   "dimension": "cbie_lending",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q1": {
+   "item": "V.1",
+   "text": "Does the statute describe precisely the provisions relating to the payment of the initial capital?",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q2": {
+   "item": "V.2",
+   "text": "The Statute quantify precisely the authorized capital of the central bank",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q3": {
+   "item": "V.3",
+   "text": "Financial autonomy",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "Government should maintain central capital integrity",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Government legally allowed to capitalize the central bank",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "The law does not allow the government to capitalize the central bank",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "The central bank conducts quasi-fiscal operations",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q4": {
+   "item": "V.4",
+   "text": "Are there legal arrangements allowing for an automatic capital contribution upon the request by the central bank (automatic recapitalization)?",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q5": {
+   "item": "V.5",
+   "text": "How are managed, from a legislative point of view, transfers of money from the treasury to the central bank?",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "The decision is based on technical criteria",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "The transfer requires approval by the Treasury",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "The transfer requires an act of the legislature",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q6": {
+   "item": "V.6",
+   "text": "The central bank has the exclusive right to determine and approve its annual budget",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Ex-post approval by the government",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q7": {
+   "item": "V.7",
+   "text": "The adoption of the annual balance sheet of the central bank belongs exclusively to its decision-making bodies",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "Yes",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q8": {
+   "item": "V.8",
+   "text": "The accounts of the central bank are subject to the control of a state agency of auditing",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "No",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "No, but the external audit agency is appointed by the government",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Yes",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q9": {
+   "item": "V.9",
+   "text": "Allocation of the net profits of the central bank",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "Prescribed by the statute / central bank charter",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Left to the discretion of the central bank",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "A kind of negotiation between the government and the central bank",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "Left to the discretion of the government",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q10": {
+   "item": "V.10",
+   "text": "How is the allocation of profits to the general reserve fund handled by the central bank?",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "The decision is just on objective criteria established precisely by the statute",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "The decision is left to the discretion of the central bank",
+     "score": 0.67,
+     "printed": "0.67"
+    },
+    {
+     "label": "The decision is made by the central bank in consultation with the government",
+     "score": 0.33,
+     "printed": "0.33"
+    },
+    {
+     "label": "Left to the discretion of the government",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q11": {
+   "item": "V.11",
+   "text": "Can the state or the shareholders receive partial payments before the end of the fiscal year, based on an estimate for that year?",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "No",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Yes",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_finindep_q12": {
+   "item": "V.12",
+   "text": "Are unrealized profits included in the calculation of distributable profits?",
+   "dimension": "cbie_finindep",
+   "options": [
+    {
+     "label": "No",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Yes",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_report_q1": {
+   "item": "VI.1",
+   "text": "Central Bank reporting",
+   "dimension": "cbie_report",
+   "options": [
+    {
+     "label": "Reports to the executive branch and informs at least annually to Congress.",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Reports to the executive once a year and submits an annual report to Congress",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "Annual report to the executive. Informs the executive branch whenever fundamental disequilibria emerge, or reports through the media without specific periodicity",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Issues annual report at specific time",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "Distributes an annual report without establishing a particular period of time",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  },
+  "cbie_report_q2": {
+   "item": "VI.2",
+   "text": "Central bank financial statements",
+   "dimension": "cbie_report",
+   "options": [
+    {
+     "label": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+     "score": 1.0,
+     "printed": "1.00"
+    },
+    {
+     "label": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+     "score": 0.75,
+     "printed": "0.75"
+    },
+    {
+     "label": "Discloses financial statements at least once a year, certified by an internal",
+     "score": 0.5,
+     "printed": "0.50"
+    },
+    {
+     "label": "Publishes partial financial statements",
+     "score": 0.25,
+     "printed": "0.25"
+    },
+    {
+     "label": "Does not publish financial statements or the law authorizes the central bank to deviate from international accounting standards",
+     "score": 0.0,
+     "printed": "0.00"
+    }
+   ],
+   "observed_variants": []
+  }
+ }
+}

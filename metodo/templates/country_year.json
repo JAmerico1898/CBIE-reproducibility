@@ -1,0 +1,509 @@
+{
+  "country": "Brazil",
+  "iso_a3": "BRA",
+  "imf_country_code": 223,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "",
+      "identifier": "",
+      "consolidated_url": "",
+      "accessed": "YYYY-MM-DD"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "",
+        "url": "",
+        "accessed": "",
+        "result": "no change"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": null,
+      "option": "",
+      "basis": "",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

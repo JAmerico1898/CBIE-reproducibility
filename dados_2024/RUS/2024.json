@@ -1,0 +1,551 @@
+{
+  "country": "Russia",
+  "iso_a3": "RUS",
+  "imf_country_code": 922,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Federal Law No. 86-FZ of 10.07.2002 'On the Central Bank of the Russian Federation (Bank of Russia)' (ConsultantPlus consolidated, ed. 04.08.2026, with amendment history)",
+      "identifier": "86-FZ",
+      "consolidated_url": "https://www.consultant.ru/document/cons_doc_LAW_37570/",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "ConsultantPlus consolidated 86-FZ — list of amending acts (Список изменяющих документов)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/",
+        "accessed": "2026-10-29",
+        "result": "8 amending laws enacted in 2024: 97-FZ (23.04.2024), 223-FZ and 275-FZ (08.08.2024), 414-FZ (23.11.2024), 453-FZ (13.12.2024), 521-FZ, 522-FZ, 532-FZ (28.12.2024). None touches an article relevant to the 42 questions (see next entry)."
+      },
+      {
+        "source": "ConsultantPlus per-article pages of 86-FZ (all ~120 articles fetched and scanned for '(в ред./введен ... 2024 N ...-ФЗ)' notes)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/",
+        "accessed": "2026-10-29",
+        "result": "2024 amendments found only in arts 4, 7, 8, 9.1, 9.2, 13, 18, 34, 35, 38, 40, 43-47, 52-62.3, 72-76.10, 82.1, 89. Content: foreign-bank branches added to supervision/refinancing/reserve/operations lists (275-FZ), experimental digital-innovation regimes (223-FZ), digital-ruble AML (522-FZ), wording of NFC/Board staff-expense items (97-FZ, arts 13 items 2,3,13 and 18 items 4,5: 'pension provision, personal insurance' expenses — NFC still approves on Board proposal, so V.6 unchanged), commemorative coins (art 46 new part). Art 46 item 1.1 one-year term cap unchanged (IV.6). NO 2024 amendment in arts 3, 10, 11, 12, 14, 15, 16, 21, 22, 23, 24, 25, 26 (objective, capital, board appointment/terms/dismissal, government relations, lending ban, reporting, profit allocation). => no index-relevant change; all 42 carried forward."
+      },
+      {
+        "source": "Official portal pravo.gov.ru (consolidated 86-FZ)",
+        "url": "http://pravo.gov.ru/proxy/ips/?docbody=&nd=102077052",
+        "accessed": "2026-10-29",
+        "result": "unreachable (connection timeout); ConsultantPlus used instead"
+      },
+      {
+        "source": "Bank of Russia website legal-framework / annual-report pages",
+        "url": "https://www.cbr.ru/about_br/bank_laws/",
+        "accessed": "2026-10-29",
+        "result": "404 from this machine; not usable — covered by the article-level amendment scan above"
+      },
+      {
+        "source": "IMF Article IV / safeguards (Russian Federation)",
+        "url": "https://www.imf.org/en/Countries/RUS",
+        "accessed": "2026-10-29",
+        "result": "no Article IV consultation for Russia since 2021 (engagement paused after 2022); no signal of central bank law change"
+      },
+      {
+        "source": "Web search (RU: 'изменения в закон о Центральном банке 86-ФЗ 2024 Совет директоров Национальный финансовый совет'; EN: 'Bank of Russia law amendment 2024 governor board independence 86-FZ')",
+        "url": "https://rulaws.ru/laws/Federalnyy-zakon-ot-23.04.2024-N-97-FZ/",
+        "accessed": "2026-10-29",
+        "result": "only 97-FZ of 23.04.2024 surfaced (staff-expense / operational amendments, checked above); no governance/independence reform reported"
+      },
+      {
+        "source": "cbidata.org legislations list (legislations_list.json)",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no 2024 entry for Russia (latest: 2021-07 reprint)"
+      },
+      {
+        "source": "ECB opinions / Convergence Report",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "not applicable (Russia is not an EU member)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_board_q14": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_policy_q1": {
+      "score": 0.67,
+      "option": "Central bank participates but has little influence",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q2": {
+      "score": 0.0,
+      "option": "In the primary market without limits",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q3": {
+      "score": 0.33,
+      "option": "Agreed between the central bank and executive",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q4": {
+      "score": 0.0,
+      "option": "All of the above and to the private sector, also if it is not mentioned otherwise",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q6": {
+      "score": 0.67,
+      "option": "Within 1 year",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q7": {
+      "score": 0.25,
+      "option": "(data-observed value, not printed in codebook — see codebook.md data note)",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.33,
+      "option": "The decision is made by the central bank in consultation with the government",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (RUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "COLLECT 2024: no 2024 amendment to the article(s) governing this item (ConsultantPlus article-level scan, 2026-10-29)."
+    }
+  },
+  "computed": {
+    "cbie_board": 0.44,
+    "cbie_policy": 0.534,
+    "cbie_obj": 0.5,
+    "cbie_lending": 0.2812,
+    "cbie_finindep": 0.6383,
+    "cbie_report": 1.0,
+    "cbie_index": 0.5656,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

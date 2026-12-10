@@ -1,0 +1,515 @@
+{
+  "country": "Mexico",
+  "iso_a3": "MEX",
+  "imf_country_code": 273,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Ley del Banco de México (DOF 23-12-1993), texto vigente, última reforma DOF 10-01-2014 (Cámara de Diputados PDF, via Wayback Machine 2024-01-27)",
+      "identifier": "LBM",
+      "consolidated_url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitución Política de los Estados Unidos Mexicanos, art. 28 (texto vigente, última reforma DOF 18-11-2022; Wayback 2023-04-13)",
+      "identifier": "CPEUM art. 28",
+      "consolidated_url": "http://web.archive.org/web/20230413212600/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Cámara de Diputados LBM reform history page ref/lbm.htm (Wayback 2023-11-30)",
+        "url": "http://web.archive.org/web/20231130143834/https://www.diputados.gob.mx/LeyesBiblio/ref/lbm.htm",
+        "accessed": "2026-10-29",
+        "result": "last reform DOF 10-01-2014; no LBM reform 2014-2023"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "CPEUM art. 28 para. 7 (prevails over LBM art. 38)",
+      "quote": "La conducción del banco estará a cargo de personas cuya designación será hecha por el Presidente de la República con la aprobación de la Cámara de Senadores",
+      "url": "http://web.archive.org/web/20230413212600/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G1-2, H-3: President appoints, Senate approval ignored; constitution names the President (an individual) -> 0.00. LBM art. 38: 'el Ejecutivo Federal nombrará al Gobernador' from among the five Junta members."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "LBM art. 40",
+      "quote": "El cargo de Gobernador durará seis años y el de Subgobernador será de ocho años.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor term 6 years -> 6-8 band."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LBM art. 40",
+      "quote": "Las personas que ocupen esos cargos podrán ser designadas miembros de la Junta de Gobierno más de una vez.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment allowed with no numerical cap ('more than once')."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "LBM arts. 43-44; CPEUM art. 28 ('sólo podrán ser removidas por causa grave')",
+      "quote": "Son causas de remoción de un miembro de la Junta de Gobierno: I. La incapacidad mental, así como la incapacidad física que impida el correcto ejercicio de sus funciones durante más de seis meses;",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G1-7 and I.4 coding note: closed list of causes (MEX LBM art. 43) -> 0.83. Junta rules on the cause; Senate resolves definitively (art. 44). Governor also removable for not complying with Comisión de Cambios agreements (art. 43 last para.)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CPEUM art. 28 para. 7; LBM art. 43 II",
+      "quote": "no podrán tener ningún otro empleo, cargo o comisión, con excepción de aquéllos que actúen en representación del banco y de los no remunerados en asociaciones docentes, científicas, culturales o de beneficiencia",
+      "url": "http://web.archive.org/web/20230413212600/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G2-2: general incompatibility clause -> 1.00. Gloss: may not hold any other employment, office or commission."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 39 II",
+      "quote": "Gozar de reconocida competencia en materia monetaria, así como haber ocupado, por lo menos durante cinco años, cargos de alto nivel en el sistema financiero mexicano",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Requirement for Junta members; the two members exempted from it cannot become Governor before 3 years in office, so the Governor must meet a professional requirement (R-G2-3)."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "CPEUM art. 28 para. 7; LBM art. 38",
+      "quote": "La Junta de Gobierno estará integrada por cinco miembros, designados conforme a lo previsto en el párrafo séptimo del artículo 28 constitucional.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Subgobernadores appointed by the President with Senate approval (CPEUM art. 28) -> 0.00 per I.7 coding note (MEX) and R-G2-5 (same procedure as governor)."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "LBM art. 40",
+      "quote": "El cargo de Gobernador durará seis años y el de Subgobernador será de ocho años.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy governors 8 years -> 6-8 band."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "LBM art. 40",
+      "quote": "Las personas que ocupen esos cargos podrán ser designadas miembros de la Junta de Gobierno más de una vez.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Unlimited reappointment."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "LBM arts. 43-44",
+      "quote": "Son causas de remoción de un miembro de la Junta de Gobierno:",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G3-2: same clause covers all Junta members -> I.10 = I.4 (0.83)."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CPEUM art. 28 para. 7; LBM art. 43 II",
+      "quote": "no podrán tener ningún otro empleo, cargo o comisión, con excepción de aquéllos que actúen en representación del banco",
+      "url": "http://web.archive.org/web/20230413212600/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Applies to all persons conducting the bank (Junta members). Exceptions fixed by the Constitution itself, not executive authorisation (I.11 coding note)."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 39 II",
+      "quote": "Para la designación de dos de los cinco miembros no será necesario satisfacer los requisitos previstos en el párrafo anterior; pero en todo caso, deberá tratarse de profesionales distinguidos en materia económica, financiera o jurídica.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Professional requirement covers all five members (I.12 coding note: MEX all 5; R-G3-10)."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 40",
+      "quote": "Los periodos de los Subgobernadores serán escalonados, sucediéndose cada dos años e iniciándose el primero de enero del primer, tercer y quinto año del periodo del Ejecutivo Federal.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Standing rotation rule (I.13 coding note lists MEX)."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 45",
+      "quote": "El Secretario y el Subsecretario de Hacienda y Crédito Público, podrán asistir con voz, pero sin voto, a las sesiones de la Junta de Gobierno",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G3-12: optional attendance by non-members (may attend, convene, propose items) is not mandatory participation -> 1.00."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "CPEUM art. 28 para. 6; LBM arts. 1, 51 I",
+      "quote": "El Estado tendrá un banco central que será autónomo en el ejercicio de sus funciones y en su administración.",
+      "url": "http://web.archive.org/web/20230413212600/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-2: SHCP attendance with voice but no lever does not lower the score (MEX stays 1). LBM art. 51 I: bank sends each January 'una exposición sobre la política monetaria a seguir por la Institución'. II.5 = 1."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM arts. 46 V, 14, 51 I",
+      "quote": "V. Fijar las políticas y criterios conforme a los cuales el Banco realice sus operaciones, pudiendo determinar las características de éstas",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No article names the policy rate explicitly; the Junta sets the terms of all the bank's operations (incl. monetary-regulation operations with banks, art. 14) and the bank sets its own monetary policy (art. 51 I). Medium: inference; H-2 table II.2."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "LBM art. 35 Bis",
+      "quote": "podrá realizar la supervisión de los intermediarios y entidades financieras sujetos a la regulación que este expida. Dicha facultad comprenderá las de inspección y vigilancia para comprobar el cumplimiento",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "II.3 coding note / R-G4-4: art. 35 Bis inspection limited to compliance with Banxico's own rules does not count; prudential supervision is with CNBV. Art. 30: Banxico seats on supervisory commissions' boards do not count."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "LBM arts. 3 IV, 10",
+      "quote": "IV. Fungir como asesor del Gobierno Federal en materia económica y, particularmente, financiera;",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-5: adviser and debt-agent roles -> 0.00 (MEX listed). Never 0.50."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "CPEUM art. 28; LBM arts. 2, 21",
+      "quote": "Ninguna autoridad podrá ordenar al banco conceder financiamiento.",
+      "url": "http://web.archive.org/web/20230413212600/https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-7: no conflict clause; bank has exclusive competence over its objective; government prevails only on FX via Comisión de Cambios (LBM art. 21, SHCP casting vote) - a non-objective matter -> 1.00."
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "LBM art. 2; CPEUM art. 28",
+      "quote": "tendrá como objetivo prioritario procurar la estabilidad del poder adquisitivo de dicha moneda. Serán también finalidades del Banco promover el sano desarrollo del sistema financiero y propiciar el buen funcionamiento de los sistemas de pagos.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-9: financial-system goals listed as purposes of the bank -> 0.50 even though price stability is 'prioritario' (MEX LBM art. 2 is the rule's example)."
+    },
+    "cbie_lending_q1": {
+      "score": 0.67,
+      "option": "Advances permitted but with strict limits (e.g., up to 15 percent of government revenue)",
+      "basis": "LBM arts. 11, 12 IV",
+      "quote": "El saldo que, en su caso, obre a cargo del Gobierno Federal no deberá exceder de un límite equivalente al 1.5 por ciento de las erogaciones del propio Gobierno previstas en el Presupuesto de Egresos de la Federación",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-3: cap of 1.5% of budgeted expenditure is small in magnitude -> strict (0.67). Credit only via Treasury current account (art. 11)."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "LBM art. 9",
+      "quote": "Las adquisiciones correspondan a posturas presentadas por el Banco en las subastas primarias de dichos valores. Estas adquisiciones en ningún caso deberán ser por monto mayor al de los títulos a cargo del propio Gobierno propiedad del Banco que venzan",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-6: MEX rollover cap in primary auctions -> 0.25. Art. 9 I also allows purchases matched by non-withdrawable government deposits."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "LBM art. 46 IV; CPEUM art. 28",
+      "quote": "IV. Resolver sobre el otorgamiento de crédito del Banco al Gobierno Federal;",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-9: Junta decides on credit to government; CPEUM 'Ninguna autoridad podrá ordenar al banco conceder financiamiento' -> 1.00."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "LBM art. 7 II",
+      "quote": "Otorgar crédito al Gobierno Federal, a las instituciones de crédito, así como al organismo descentralizado denominado Instituto para la Protección al Ahorro Bancario;",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-10: IPAB (deposit insurer) is a financial public body, treated like banks -> only the Federal Government among public borrowers."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "LBM art. 12 IV",
+      "quote": "un límite equivalente al 1.5 por ciento de las erogaciones del propio Gobierno previstas en el Presupuesto de Egresos de la Federación",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Limit defined on budgeted government expenditure -> literal option 0.00."
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "LBM art. 12",
+      "quote": "El Banco deberá efectuar la colocación de los valores mencionados en un plazo no mayor de quince días hábiles, contado a partir de la fecha en que se exceda el límite señalado",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "IV.6 coding note: 15-business-day deadline applies only to the excess over the limit; within-limit balance has no maturity -> 0.00. No general maturity cap on credit operations in LBM (R-G5-14 checked)."
+    },
+    "cbie_lending_q7": {
+      "score": 0.25,
+      "option": "Interest rates not specified in law",
+      "basis": "LBM art. 8",
+      "quote": "Las operaciones a que se refiere el artículo 7o. deberán contratarse en términos que guarden congruencia con las condiciones de mercado al tiempo de su celebración",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-15 / IV.7 coding note: art. 8 market clause is general for all operations, not in the government-lending article -> treated as silence = 0.25."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "LBM art. 9",
+      "quote": "El Banco de México no deberá prestar valores al Gobierno Federal ni adquirirlos de éste, excepto cuando se trate de adquisiciones de valores a cargo del propio Gobierno y se cumpla una de las dos condiciones siguientes:",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Primary purchases allowed under art. 9 I (matched deposits) and II (primary-auction bids up to maturing holdings). Exceptions are rollover/fiscal-operational, not monetary-policy purpose, so R-G5-8 does not apply. H-2 table: IV.8 not tested -> medium."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on initial capital in LBM (checked arts. 1-68)",
+      "quote": "",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-1 / H-2 table list MEX as having no capital clause -> 0.00. Art. 53 mentions 'su capital más sus reservas' only as a value-preservation target, not a capital clause."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision quantifying authorized capital in LBM (checked arts. 1-68)",
+      "quote": "",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-1/R-G6-2: MEX no capital clause -> 0.00."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "No provision on government capitalisation or loss coverage in LBM (checked arts. 1-68)",
+      "quote": "",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-5: non-euro silence -> 0.00 (MEX listed)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalisation in LBM (checked arts. 1-68)",
+      "quote": "",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 table: V.4 silence -> 0.00 outside the euro area."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "LBM art. 13",
+      "quote": "Cuando las leyes establezcan que el Banco de México deba efectuar aportaciones a organismos financieros internacionales, el Gobierno Federal, salvo por lo que enseguida se señala, proveerá oportunamente al propio Banco de los recursos respectivos.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 13 funds specific contributions to international bodies, not a treasury-to-bank capital/loss transfer mechanism (V.5 coding note, by analogy with GBR s.7B) -> 0.00; H-2 table V.5 silence 0.00."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 46 XI",
+      "quote": "Expedir las normas y criterios generales a los que deberá sujetarse la elaboración y ejercicio del presupuesto de gasto corriente e inversión física del Banco, así como aprobar dicho presupuesto",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-8: bank organ (Junta) adopts the budget; congruence criterion with federal budget and reporting (art. 51 I) are not approval."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "LBM art. 46 X",
+      "quote": "X. Aprobar los estados financieros correspondientes a cada ejercicio, así como los estados de cuenta consolidados mensuales;",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Junta approves annual accounts; no external approval."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "LBM art. 50",
+      "quote": "El Secretario de Hacienda y Crédito Público solicitará a un colegio o instituto de contadores ampliamente representativo de la profesión, le proponga una terna de firmas de reconocido prestigio, entre las cuales designará al auditor externo del Banco",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-5: regular external auditor designated by the Finance Secretary -> 0.50 (MEX listed)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "LBM art. 55",
+      "quote": "deberá entregar al Gobierno Federal el importe íntegro de su remanente de operación una vez constituidas las reservas previstas en esta Ley",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "V.9 coding note: statute prescribes the order (reserves under art. 53, then whole remainder to government by April) -> 1.00. Medium: additional reserves beyond art. 53 need SHCP agreement."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "LBM arts. 53, 46 XV",
+      "quote": "El Banco de México deberá, siempre que sea posible, preservar el valor real de la suma de su capital más sus reservas e incrementar dicho valor conforme aumente el producto interno bruto en términos reales.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "R-G7-9: mandatory reserve allocation with an objective criterion (real value, real GDP growth) -> 1.00. Caveat: reserves beyond this only from revaluation or 'así lo acuerde con la Secretaría de Hacienda' (consultation element; 0.33 arguable)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "LBM art. 55",
+      "quote": "Dicha entrega se efectuará a más tardar en el mes de abril del ejercicio inmediato siguiente al que corresponda el remanente.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-11: no estimate-based partial payments; delivery after year end."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "LBM art. 55",
+      "quote": "siempre que ello no implique la reducción de reservas provenientes de la revaluación de activos.",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-12: no express inclusion of unrealised gains; revaluation reserves protected (MEX art. 55 listed)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "LBM arts. 51, 47 XIII",
+      "quote": "El Banco enviará al Ejecutivo Federal y al Congreso de la Unión y, en los recesos de este último, a su Comisión Permanente, lo siguiente:",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-12: January monetary-policy statement and quarterly reports to Executive and Congress; Governor appears before Senate committees yearly (art. 47 XIII)."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "LBM arts. 50, 54",
+      "quote": "El auditor tendrá las más amplias facultades para examinar y dictaminar los estados financieros del Banco",
+      "url": "http://web.archive.org/web/20240127122010/http://www.diputados.gob.mx/LeyesBiblio/pdf/74.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "External audit firm (art. 50) certifies; art. 54 requires publication of year-end balance sheet and monthly consolidated statements."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

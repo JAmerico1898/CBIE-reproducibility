@@ -1,0 +1,539 @@
+{
+  "country": "Switzerland",
+  "iso_a3": "CHE",
+  "imf_country_code": 146,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Bundesgesetz über die Schweizerische Nationalbank (Nationalbankgesetz, NBG) vom 3. Oktober 2003, Stand am 1. September 2023 (in force through 31.12.2023; next consolidation 2033-01-01)",
+      "identifier": "SR 951.11",
+      "consolidated_url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Bundesverfassung (BV) Art. 99, Stand am 13. Februar 2022 (in force through 31.12.2023)",
+      "identifier": "SR 101",
+      "consolidated_url": "https://www.fedlex.admin.ch/eli/cc/1999/404/20220213/de#art_99",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Organisationsreglement der Schweizerischen Nationalbank vom 14. Mai 2004, Stand am 4. Mai 2022",
+      "identifier": "SR 951.153",
+      "consolidated_url": "https://www.fedlex.admin.ch/eli/cc/2004/438/20220504/de",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Finanzkontrollgesetz (FKG) Art. 19, Stand am 1. September 2023",
+      "identifier": "SR 614.0",
+      "consolidated_url": "https://www.fedlex.admin.ch/eli/cc/1967/1505_1553_1547/20230901/de#art_19",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Finanzmarktaufsichtsgesetz (FINMAG) Art. 6, Stand am 1. September 2023",
+      "identifier": "SR 956.1",
+      "consolidated_url": "https://www.fedlex.admin.ch/eli/cc/2008/736/20230901/de#art_6",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Fedlex SPARQL consolidation list for eli/cc/2004/221 (NBG): versions 2020-01-01, 2020-12-19, 2021-08-01, 2023-09-01, next 2033-01-01",
+        "url": "https://fedlex.data.admin.ch/sparqlendpoint",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of text in force 2023; 2023-09-01 change (Data Protection Act annex, Arts. 14, 16, 49a-50 headings) does not touch coded features"
+      },
+      {
+        "source": "cbidata.org reprint CH_CBLR_2023-10 (English, status 1 Sep 2023) — cross-check only",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/CH_CBLR_2023-10_Federal%20Act%20of%20the%20Swiss%20National%20Bank%202003.pdf",
+        "accessed": "2026-10-29",
+        "result": "identical to Fedlex English translation (same file)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "NBG Art. 43(2)-(3): Federal Council (Bundesrat, collegial executive) elects Direktorium members on proposal of the Bank Council and designates the chair",
+      "quote": "Der Bundesrat bezeichnet die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten des Direktoriums.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_43",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. Gloss: the Federal Council designates the chair and vice-chair of the Governing Board; members elected by the Federal Council on the Bank Council's proposal (Art. 43(2)). The Federal Council is the collegial executive; the Bank Council proposal is not binding by text. Alternative 0.75 (council of CB board + executive) considered; rejected since Parliament has no role."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "NBG Art. 43(2): term of office six years",
+      "quote": "Die Mitglieder des Direktoriums und ihre Stellvertreterinnen oder Stellvertreter werden auf Vorschlag des Bankrats vom Bundesrat gewählt. Ihre Amtsdauer beträgt sechs Jahre. Die Wiederwahl ist möglich.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_43",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governing Board members (incl. chair) elected by Federal Council on Bank Council proposal; term six years; re-election possible."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "NBG Art. 43(2): re-election possible, no limit",
+      "quote": "Die Mitglieder des Direktoriums und ihre Stellvertreterinnen oder Stellvertreter werden auf Vorschlag des Bankrats vom Bundesrat gewählt. Ihre Amtsdauer beträgt sechs Jahre. Die Wiederwahl ist möglich.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_43",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Die Wiederwahl ist möglich' = re-election is possible; no cap on number of terms for the Direktorium (the 12-year cap in Art. 39(4) applies only to the Bank Council)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "NBG Art. 45(1): removal by Federal Council on Bank Council's proposal only if requirements no longer met or grave misconduct",
+      "quote": "Ein Mitglied des Direktoriums oder eine Stellvertreterin oder ein Stellvertreter kann während der Amtsdauer vom Bundesrat auf Antrag des Bankrats des Amtes enthoben werden, wenn die betreffende Person die Voraussetzungen für dessen Ausübung nicht mehr erfüllt oder eine schwere Verfehlung begangen hat.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_45",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a member/deputy can be removed during the term by the Federal Council on the Bank Council's motion if he/she no longer meets the requirements or has committed a serious offence."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "NBG Art. 44(2)-(3): Direktorium members may not hold a federal or cantonal office nor other business activity; exceptions only by the Bank Council (not the executive)",
+      "quote": "Sie dürfen weder eine andere wirtschaftliche Tätigkeit ausüben noch ein eidgenössisches oder kantonales Amt bekleiden. Der Bankrat kann Ausnahmen bewilligen, wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der Nationalbank liegt.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_44",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. Gloss: they may neither exercise another economic activity nor hold a federal or cantonal office; the Bank Council may authorise exceptions where the mandate serves the SNB's tasks. The waiver lies with a CB body, not the executive, so the 0.50 option does not fit; residual exception keeps confidence medium."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG Art. 44(1): reputation, recognised expertise in monetary, banking and financial matters, Swiss citizenship and residence",
+      "quote": "Ins Direktorium gewählt werden können Persönlichkeiten mit einwandfreiem Ruf und mit ausgewiesenen Kenntnissen in Währungs-, Bank- und Finanzfragen. Sie müssen zudem das Schweizer Bürgerrecht haben und in der Schweiz wohnhaft sein.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_44",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: persons of impeccable reputation with recognised knowledge of monetary, banking and financial issues; Swiss citizens resident in Switzerland."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "NBG Art. 43(2): other Direktorium members elected by the Federal Council on the Bank Council's proposal",
+      "quote": "Die Mitglieder des Direktoriums und ihre Stellvertreterinnen oder Stellvertreter werden auf Vorschlag des Bankrats vom Bundesrat gewählt. Ihre Amtsdauer beträgt sechs Jahre. Die Wiederwahl ist möglich.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_43",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. If the Bankrat were treated as the board: 6 of 11 members elected by the Federal Council, 5 by the General Meeting of Shareholders (Art. 39(1)) — would point to a mixed reading. Kept 0.25 for the Direktorium."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "NBG Art. 43(2): six-year term for all Direktorium members and deputies",
+      "quote": "Die Mitglieder des Direktoriums und ihre Stellvertreterinnen oder Stellvertreter werden auf Vorschlag des Bankrats vom Bundesrat gewählt. Ihre Amtsdauer beträgt sechs Jahre. Die Wiederwahl ist möglich.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_43",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. Bankrat term would be 4 years (Art. 39(3))."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "NBG Art. 43(2): re-election possible",
+      "quote": "Die Mitglieder des Direktoriums und ihre Stellvertreterinnen oder Stellvertreter werden auf Vorschlag des Bankrats vom Bundesrat gewählt. Ihre Amtsdauer beträgt sechs Jahre. Die Wiederwahl ist möglich.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_43",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. Gloss: re-election possible without limit for the Direktorium."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "NBG Art. 45(1): same removal grounds for all Direktorium members and deputies",
+      "quote": "Ein Mitglied des Direktoriums oder eine Stellvertreterin oder ein Stellvertreter kann während der Amtsdauer vom Bundesrat auf Antrag des Bankrats des Amtes enthoben werden, wenn die betreffende Person die Voraussetzungen für dessen Ausübung nicht mehr erfüllt oder eine schwere Verfehlung begangen hat.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_45",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. Bankrat members elected by the Federal Council: same grounds (Art. 41(3))."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "NBG Art. 44(2)-(3): incompatibility applies to all Direktorium members and deputies",
+      "quote": "Sie dürfen weder eine andere wirtschaftliche Tätigkeit ausüben noch ein eidgenössisches oder kantonales Amt bekleiden. Der Bankrat kann Ausnahmen bewilligen, wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der Nationalbank liegt.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_44",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. Exception only by the Bank Council (CB body)."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG Art. 44(1),(3): qualification requirements for all Direktorium members and deputies",
+      "quote": "Ins Direktorium gewählt werden können Persönlichkeiten mit einwandfreiem Ruf und mit ausgewiesenen Kenntnissen in Währungs-, Bank- und Finanzfragen. Sie müssen zudem das Schweizer Bürgerrecht haben und in der Schweiz wohnhaft sein.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_44",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. Bankrat members also have requirements (Art. 40(1))."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms; checked NBG Arts. 39, 41, 43, 45 (Art. 45(2) only: substitute elected for remainder of the term)",
+      "quote": "Die Ersatzwahl erfolgt für den Rest der Amtsdauer.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_45",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence -> 'no'). Gloss of quote: a substitute is elected for the remainder of the term. Six-year terms run individually by election date, but the law does not require staggering."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG Arts. 39, 43, 44(2): no seat reserved for government representatives on the Direktorium; members may not hold a federal or cantonal office",
+      "quote": "Sie dürfen weder eine andere wirtschaftliche Tätigkeit ausüben noch ein eidgenössisches oder kantonales Amt bekleiden. Der Bankrat kann Ausnahmen bewilligen, wenn die Übernahme des Mandats im Interesse der Aufgabenerfüllung der Nationalbank liegt.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_44",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor = Präsident(in) des Direktoriums (Governing Board chair); 'rest of the board' read as the other Direktorium members (the monetary-policy decision body, Art. 46(2)(a) NBG), not the supervisory Bankrat. No ex officio government member. Bankrat members are elected partly by the Federal Council but are not government representatives; federal officials are not designated members by law."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "NBG Art. 6 (no instructions from Federal Council/Assembly) and Art. 46(2)(a) (Direktorium takes monetary policy decisions); Const. Art. 99(2) (independent central bank)",
+      "quote": "Bei der Wahrnehmung der geld- und währungspolitischen Aufgaben nach Artikel 5 Absätze 1 und 2 dürfen die Nationalbank und die Mitglieder ihrer Organe weder vom Bundesrat noch von der Bundesversammlung oder von anderen Stellen Weisungen einholen oder entgegennehmen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_6",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in performing its monetary tasks the SNB and its bodies may neither seek nor accept instructions from the Federal Council, the Federal Assembly or other bodies. Art. 46(2)(a): Governing Board 'trifft die konzeptionellen und operativen geldpolitischen Entscheide'."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG Art. 46(2)(a),(d) with Art. 9: Direktorium takes operational monetary policy decisions and exercises the monetary policy powers",
+      "quote": "Es trifft die konzeptionellen und operativen geldpolitischen Entscheide.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_46",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governing Board takes the conceptual and operational monetary policy decisions; Art. 9(2): SNB lays down the general terms and conditions of its transactions. No government role in setting rates."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "FINMASA (FINMAG, SR 956.1) Art. 6(1): FINMA exercises supervision under the financial market acts; NBG gives the SNB only a contribution to financial stability (Art. 5(2)(e)) and FMI oversight (Art. 19)",
+      "quote": "Die FINMA übt die Aufsicht nach den Finanzmarktgesetzen und nach diesem Gesetz aus.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2008/736/20230901/de#art_6",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: FINMA exercises supervision under the financial market laws. SNB has no bank-supervision mandate; it oversees systemically important FMIs and contributes to financial-system stability (macroprudential), which could argue for 0.50 — rejected because prudential bank supervision is FINMA's alone."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision giving the SNB a role in the federal budget or debt; checked NBG Arts. 5(4), 7(1), 11. Art. 11(1): banking services provided on behalf of federal offices",
+      "quote": "Sie erbringt dem Bund Bankdienstleistungen. Dabei handelt sie im Auftrag der zuständigen Bundesstellen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_5",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2. Gloss: it provides banking services to the Confederation, acting on behalf of the competent federal offices (agent role, no opinion/approval on budget or debt). Art. 7(1) mutual information on major decisions is not a legal opinion on budget/debt."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "No conflict-resolution procedure; NBG Art. 6 bars instructions on monetary tasks defined in Art. 5(1)-(2); Const. Art. 99(2)",
+      "quote": "Die Schweizerische Nationalbank führt als unabhängige Zentralbank eine Geld- und Währungspolitik, die dem Gesamtinteresse des Landes dient",
+      "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/20220213/de#art_99",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the SNB, as an independent central bank, conducts a monetary policy serving the country's overall interest (Const. Art. 99(2)). No override mechanism for the government exists; with Art. 6 NBG the bank has the final word on its statutory objectives."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "NBG Art. 5(1): SNB shall ensure price stability, taking due account of economic developments; Art. 5(2) tasks (incl. contribution to financial stability) operate 'within this framework'",
+      "quote": "Die Nationalbank führt die Geld- und Währungspolitik im Gesamtinteresse des Landes. Sie gewährleistet die Preisstabilität. Dabei trägt sie der konjunkturellen Entwicklung Rechnung.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_5",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB conducts monetary policy in the overall interest of the country; it ensures price stability; in doing so it takes account of economic developments. Price stability is the only stated objective; business cycle is a consideration, and Art. 5(2)(e) financial stability is subordinate ('In diesem Rahmen'). Alternative 0.75 considered."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "NBG Art. 11(2): no loans or overdraft facilities to the Confederation",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. Intraday collateralised overdraft is not an advance in the codebook sense."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "NBG Art. 11(2) prohibits buying government debt from new issues (primary market); Art. 9(1)(c) allows buying and selling securities in the financial markets without a stated limit",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. Art. 9(1)(c): SNB may buy and sell Swiss franc or FX receivables and securities in the financial markets — no cap on secondary purchases of government paper. Alternative 1.00 ('Not allowed') if the author reads Art. 11(2) as a full lending prohibition."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "NBG Art. 11(2): direct lending prohibited; the only exposure (intraday overdraft) is at the SNB's discretion against collateral; Art. 9(2) SNB sets general terms",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. Coded at top score because lending to government is prohibited and the residual intraday facility is set by the SNB ('kann ... zulassen'). Hypothesis-level reading (no convention yet for prohibited-lending cases)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "NBG Art. 11(2) (prohibition for the Confederation); no provision authorising lending to cantons, communes or public enterprises as such (Art. 9(1)(e) lending only to banks and financial market participants against collateral)",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. Prohibited-lending case coded at top score (hypothesis). Note: cantonal banks (public enterprises) can access SNB credit as banks under Art. 9(1)(e); alternative 0.00 if the author counts that. needs check in adjudication."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "NBG Art. 11(2): lending prohibited outright, so no percentage-based limit exists",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. Prohibition coded as the tightest limit (hypothesis; no convention yet)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "NBG Art. 11(2): only intraday overdrafts ('im Verlaufe des Tages') permitted",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. Only intraday exposure possible; maturity < 1 day."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "NBG Art. 11(2): lending prohibited; interest on residual intraday overdraft not specified",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. Prohibition coded at top score (hypothesis). If the author codes the unspecified interest instead: 0.50 (printed, H-2) or 0.25 (H-Q7)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG Art. 11(2): SNB may not acquire government debt securities from new issues",
+      "quote": "Die Nationalbank darf dem Bund weder Kredite noch Überziehungsfazilitäten gewähren; sie darf auch nicht staatliche Schuldtitel aus Emissionen erwerben. Sie kann Kontoüberziehungen im Verlaufe des Tages gegen ausreichende Sicherheiten zulassen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_11",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB may grant the Confederation neither loans nor overdraft facilities, nor buy government debt from new issues; only intraday overdrafts against sufficient collateral. "
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG Art. 25(1): capital, number and nominal value of shares, shares fully paid up",
+      "quote": "Das Aktienkapital der Nationalbank beträgt 25 Millionen Franken. Es ist eingeteilt in 100 000 Namenaktien mit einem Nennwert von je 250 Franken. Die Aktien sind vollständig liberiert.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_25",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: share capital CHF 25 million, 100,000 registered shares of CHF 250, fully paid up. The statute states the capital is fully paid, which is read as describing the payment; medium because no payment schedule/subscriber is specified."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "NBG Art. 25(1): share capital CHF 25 million",
+      "quote": "Das Aktienkapital der Nationalbank beträgt 25 Millionen Franken. Es ist eingeteilt in 100 000 Namenaktien mit einem Nennwert von je 250 Franken. Die Aktien sind vollständig liberiert.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_25",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: share capital CHF 25 million."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "No provision on capital maintenance or government capitalisation; checked NBG Arts. 25, 30-32; Const. Art. 99(3): SNB builds reserves from its own earnings",
+      "quote": "Die Schweizerische Nationalbank bildet aus ihren Erträgen ausreichende Währungsreserven",
+      "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/20220213/de#art_99",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2. Gloss: the SNB builds sufficient currency reserves from its own earnings. No government duty or permission to capitalise; no mandated quasi-fiscal operations."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalisation; checked NBG Arts. 25, 30-32",
+      "quote": "",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_25",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence -> 'no')."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision on treasury transfers to the SNB; checked NBG Arts. 25, 30-32. Capital changes would require amending the Act (Art. 25 fixes the capital; Art. 32 liquidation by federal act)",
+      "quote": "",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_25",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence -> lowest/'absent' option). Capital fixed by statute, so any injection would require a federal act. Low-information cell."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "SNB Organisation Regulations (SR 951.153, issued by Bank Council under NBG Art. 42(2)(a)) Art. 10(2)(c): Bank Council adopts the annual budget; no government approval in NBG",
+      "quote": "Er verabschiedet das Jahresbudget und eine Planungsreserve für unvorhergesehene Ausgaben",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/438/20220504/de#art_10",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-3 (bank statute delegated by the Act counts). Gloss: the Bank Council adopts the annual budget and a planning reserve. The Regulations themselves need Federal Council approval (NBG Art. 42(2)(a)), but the budget does not."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "NBG Art. 7(1): annual report and accounts submitted to the Federal Council for approval before the General Meeting adopts them",
+      "quote": "Jahresbericht und Jahresrechnung der Nationalbank sind vor ihrer Abnahme durch die Generalversammlung dem Bundesrat zur Genehmigung zu unterbreiten.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_7",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the annual report and accounts must be submitted to the Federal Council for approval before their adoption by the General Meeting."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "FKG (SR 614.0) Art. 19(1)(a): SNB not subject to Swiss Federal Audit Office oversight; NBG Art. 47: Audit Board elected by General Meeting, independent",
+      "quote": "Der Finanzaufsicht durch die Eidgenössische Finanzkontrolle unterstehen nicht: a. die Schweizerische Nationalbank;",
+      "url": "https://www.fedlex.admin.ch/eli/cc/1967/1505_1553_1547/20230901/de#art_19",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the SNB is not subject to financial oversight by the Swiss Federal Audit Office. External auditor elected by shareholders (NBG Art. 47(1)), independent of Bank Council, Governing Board and controlling shareholders (Art. 47(2))."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "NBG Art. 31(1)-(2): dividend <=6% of capital, remainder 1/3 Confederation, 2/3 cantons; amount of annual distribution agreed between the Federal Department of Finance and the SNB",
+      "quote": "Das Departement und die Nationalbank vereinbaren für einen bestimmten Zeitraum die Höhe der jährlichen Gewinnausschüttungen an Bund und Kantone mit dem Ziel, diese mittelfristig zu verstetigen.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_31",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Department and the SNB agree, for a set period, on the amount of annual profit distributions to Confederation and cantons, to smooth them over the medium term. Split keys are prescribed by statute (would argue 1.00) but the amount is negotiated. Alternative 1.00 considered."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.67,
+      "option": "The decision is left to the discretion of the central bank",
+      "basis": "NBG Art. 30(1) and Art. 42(2)(d): SNB sets provisions for currency reserves guided by economic development; Bank Council approves their level",
+      "quote": "Die Nationalbank bildet Rückstellungen, die es erlauben, die Währungsreserven auf der geld- und währungspolitisch erforderlichen Höhe zu halten. Sie orientiert sich dabei an der Entwicklung der schweizerischen Volkswirtschaft.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_30",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: SNB sets up provisions to keep currency reserves at the level required by monetary policy, guided by the development of the Swiss economy. Criterion is qualitative, not a precise statutory formula, so 'discretion of the CB' rather than 1.00."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim/advance profit payments; NBG Art. 31(1)-(2) and Art. 36(d): distribution out of the annual balance-sheet profit decided by the General Meeting",
+      "quote": "Sie beschliesst über die Verwendung des Bilanzgewinnes.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_36",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence read as 'No'). Gloss: the General Meeting decides on the use of the balance-sheet profit — i.e. distribution follows the annual accounts."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "NBG Art. 30(2) and Art. 29: distributable profit = remaining earnings after provisions; accounts per Code of Obligations; no provision excluding unrealised gains",
+      "quote": "Der verbleibende Ertrag ist ausschüttbarer Gewinn.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_30",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence read as 'not prohibited'). Gloss: the remaining earnings are distributable profit. No exclusion of unrealised valuation gains; buffering is via provisions (Art. 30(1)). Alternative 1.00 if silence is read as 'No'."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "NBG Art. 7(1)-(2): regular discussions with and submission of annual report to the Federal Council; annual accountability report to the Federal Assembly and regular reports to its committees",
+      "quote": "Die Nationalbank legt der Bundesversammlung jährlich in einem Bericht Rechenschaft über die Erfüllung ihrer Aufgaben gemäss Artikel 5 ab.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_7",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the SNB renders account annually to the Federal Assembly in a report on fulfilment of its tasks; it also regularly explains the economic situation and monetary policy to the competent committees, and discusses regularly with the Federal Council (Art. 7(1))."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "NBG Art. 7(4) (publishes annual report), Art. 29 (income statement, balance sheet, notes), Arts. 47-48 (independent Audit Board with CO Art. 727b qualifications)",
+      "quote": "Die Revisorinnen und Revisoren müssen besondere fachliche Voraussetzungen im Sinne von Artikel 727b OR erfüllen und vom Bankrat, vom Direktorium und den massgeblichen Aktionärinnen und Aktionären unabhängig sein.",
+      "url": "https://www.fedlex.admin.ch/eli/cc/2004/221/20230901/de#art_47",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: auditors must meet special professional requirements (CO Art. 727b) and be independent of the Bank Council, Governing Board and controlling shareholders. Art. 29 allows derogations from Swiss CO accounting rules where the SNB's nature requires (not international standards) — alternative 0.00 if the author reads this as authorised deviation."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

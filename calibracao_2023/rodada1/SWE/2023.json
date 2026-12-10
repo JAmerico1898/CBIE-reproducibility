@@ -1,0 +1,533 @@
+{
+  "country": "Sweden",
+  "iso_a3": "SWE",
+  "imf_country_code": 144,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Lag (2022:1568) om Sveriges riksbank (consolidated, Riksdagen; 2024-2026 amendments set aside, original text checked)",
+      "identifier": "SFS 2022:1568",
+      "consolidated_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20221568-om-sveriges-riksbank_sfs-2022-1568/",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Lag (2022:1568) om Sveriges riksbank - original SFS print",
+      "identifier": "SFS 2022:1568",
+      "consolidated_url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2022-11/SFS2022-1568.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Regeringsformen (1974:152), 9 kap. 13-16 §§ as amended by SFS 2022:1566",
+      "identifier": "SFS 1974:152",
+      "consolidated_url": "https://data.riksdagen.se/dokument/sfs-1974-152.text",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": "2022-11-24",
+    "in_force_on": "2023-01-01",
+    "sources_checked": [
+      {
+        "source": "Riksdagen SFS 2022:1568 consolidated text (ändrad t.o.m. SFS 2026:1078)",
+        "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+        "accessed": "2026-10-29",
+        "result": "New Act issued 2022-11-24, in force 2023-01-01 (dated 2022 per H-1). Only 2023 amendment: SFS 2023:214 (VAT cross-reference, 8 kap.), immaterial. 2024:1372 (8:15-17, 2:6, 12:3-5) and later amendments not in force in 2023; original wording used."
+      },
+      {
+        "source": "Original SFS 2022:1568 PDF",
+        "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2022-11/SFS2022-1568.pdf",
+        "accessed": "2026-10-29",
+        "result": "Used for 2023 wording of 8 kap. 15 § (capital restoration) and 12 kap. 4 § (dismissal appeal)."
+      },
+      {
+        "source": "Regeringsformen 9 kap.",
+        "url": "https://data.riksdagen.se/dokument/sfs-1974-152.text",
+        "accessed": "2026-10-29",
+        "result": "9:13-16 as amended by SFS 2022:1566 (in force 2023-01-01)."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "Regeringsformen 9 kap. 16 § (General Council elected by Riksdag appoints Executive Board); Riksbank Act 2022:1568, 7 kap. 7 § (fullmäktige appoints the governor among the Executive Board).",
+      "quote": "Av dessa ska fullmäktige utse en ordförande (riksbankschef).",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Of these the General Council shall appoint a chair (governor).' Fullmäktige (General Council) is an organ of the Riksbank (7 kap. 1 §), elected by the Riksdag (RF 9:16); the government has no role. Coded as appointment by a central bank body distinct from government; alternative reading 0.50 (legislative branch, since fullmäktige are Riksdag-elected)."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 7 § första stycket: term of five or six years.",
+      "quote": "Direktionen ska bestå av fem ledamöter som utses för en tid av fem eller sex år. Av dessa ska fullmäktige utse en ordförande (riksbankschef).",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Executive Board shall consist of five members appointed for five or six years. Of these the General Council shall appoint a chair (governor).' Law leaves 5 or 6 years to the appointer; coded at the guaranteed minimum (5 years). Alternative 0.75 if the author reads the upper bound."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 7 § andra stycket.",
+      "quote": "Riksbankschefen och en vice riksbankschef får utses på nytt en gång.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The governor and a deputy governor may be reappointed once.' Transitional point 5: members appointed before 2023 may be reappointed twice."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Regeringsformen 9 kap. 16 § andra stycket; Riksbank Act 7 kap. 3 § (8 of 11 fullmäktige must agree) and 12 kap. 4 § (2023 numbering; appeal to CJEU for governor).",
+      "quote": "Fullmäktige får skilja en ledamot av direktionen från anställningen endast om ledamoten inte längre uppfyller de krav som ställs för att han eller hon ska kunna utföra sina uppgifter eller om han eller hon gjort sig skyldig till allvarlig försummelse.",
+      "url": "https://data.riksdagen.se/dokument/sfs-1974-152.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The General Council may dismiss a member of the Executive Board only if the member no longer fulfils the conditions required to perform his or her duties or has been guilty of serious misconduct.' Mirrors ESCB Statute art. 14.2."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 6 § första stycket.",
+      "quote": "En ledamot i direktionen får inte 1. vara ledamot av riksdagen, 2. vara statsråd, 3. vara anställd i Regeringskansliet, 4. vara anställd på central nivå i ett politiskt parti",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'A member of the Executive Board may not be 1. a member of the Riksdag, 2. a government minister, 3. employed in the Government Offices, 4. employed at central level in a political party'. Applies to all Executive Board members incl. governor."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 6 § (incompatibilities and personal eligibility: not minor, bankrupt, under trading ban) and 7 kap. 11 § (application procedure); no provision on professional/expertise qualifications in the Act or RF 9 kap.; checked 7 kap. 6-13 §§.",
+      "quote": "Ledamöterna i direktionen ska utses efter ett ansökningsförfarande.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Members of the Executive Board shall be appointed after an application procedure.' Only negative eligibility conditions (7:6 second para.) exist; no requirement of expertise/experience. Read as 'No' per hypothesis H-2 (silence -> no option). Alternative 1.00 if the author counts the 7:6 fitness conditions as qualification requirements."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "Regeringsformen 9 kap. 16 § första stycket: Executive Board appointed by the General Council (fullmäktige).",
+      "quote": "Riksbanken har elva fullmäktige, som väljs av riksdagen. Riksbanken leds av en direktion, som utses av fullmäktige.",
+      "url": "https://data.riksdagen.se/dokument/sfs-1974-152.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksbank has eleven General Council members elected by the Riksdag. The Riksbank is managed by an Executive Board appointed by the General Council.' Same reasoning as board_q1; alternative 0.50."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 7 § första stycket.",
+      "quote": "Direktionen ska bestå av fem ledamöter som utses för en tid av fem eller sex år. Av dessa ska fullmäktige utse en ordförande (riksbankschef).",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same 5-or-6-year clause as board_q2; coded at the minimum. Alternative 0.75."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 7 § andra stycket.",
+      "quote": "Riksbankschefen och en vice riksbankschef får utses på nytt en gång.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The governor and a deputy governor may be reappointed once.'"
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Regeringsformen 9 kap. 16 § andra stycket; Riksbank Act 12 kap. 4 § (2023 numbering; deputy governors may challenge dismissal in Supreme Court).",
+      "quote": "Fullmäktige får skilja en ledamot av direktionen från anställningen endast om ledamoten inte längre uppfyller de krav som ställs för att han eller hon ska kunna utföra sina uppgifter eller om han eller hon gjort sig skyldig till allvarlig försummelse.",
+      "url": "https://data.riksdagen.se/dokument/sfs-1974-152.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same dismissal clause applies to every Executive Board member."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 6 § första stycket.",
+      "quote": "En ledamot i direktionen får inte 1. vara ledamot av riksdagen, 2. vara statsråd, 3. vara anställd i Regeringskansliet, 4. vara anställd på central nivå i ett politiskt parti",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same incompatibility rule for all Executive Board members."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 6 § and 11 §; no provision on professional qualifications; checked 7 kap. 6-13 §§.",
+      "quote": "Ledamöterna i direktionen ska utses efter ett ansökningsförfarande.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same as board_q6; per hypothesis H-2. Alternative 1.00."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 7 §: no provision requiring staggered terms; checked 7 kap. and RF 9 kap. 16 §.",
+      "quote": "Direktionen ska bestå av fem ledamöter som utses för en tid av fem eller sex år. Av dessa ska fullmäktige utse en ordförande (riksbankschef).",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The 5-or-6-year option allows staggering in practice but the law does not require it. Per hypothesis H-2 (silence -> 0)."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Riksbank Act 2022:1568, 7 kap. 7 § (five members, governor + four deputies) and 7 kap. 10 § (only fullmäktige chair/vice-chair may attend, without vote); no government representative.",
+      "quote": "Ordföranden och vice ordföranden i fullmäktige har rätt att närvara vid direktionens sammanträden med yttranderätt men utan förslagsrätt eller rösträtt.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The chair and vice-chair of the General Council may attend Executive Board meetings with the right to speak but without the right to propose or vote.' They are Riksdag-elected, not government representatives; the government has no seat."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Regeringsformen 9 kap. 13 § (Riksbank responsible for formulating and implementing monetary policy) and 15 §.",
+      "quote": "Riksbanken är rikets centralbank och en myndighet under riksdagen. Riksbanken ansvarar för att 1. utforma och genomföra penningpolitiken,",
+      "url": "https://data.riksdagen.se/dokument/sfs-1974-152.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksbank is the central bank of the Realm and an authority under the Riksdag. The Riksbank is responsible for 1. formulating and implementing monetary policy'. Government decides only the exchange-rate system (Act 2 kap. 2 §)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Riksbank Act 2022:1568, 2 kap. 4 § andra stycket.",
+      "quote": "Riksbanken ska bestämma styrränta för transaktioner som anges i första stycket 1-3.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksbank shall set the policy rate for the transactions in the first paragraph 1-3.'"
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 2 § (financial firms are those supervised by Finansinspektionen); Riksbank only oversees financial infrastructure (3 kap. 8 §).",
+      "quote": "Med finansiella företag avses 1. juridiska personer som står under tillsyn av Finansinspektionen,",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Financial undertakings means 1. legal persons under the supervision of Finansinspektionen [the FSA]'. No banking-supervision task for the Riksbank in the Act."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision giving the Riksbank a role in the government budget or debt; checked Riksbank Act 2022:1568 (1-13 kap.) and RF 9 kap. 1-3, 13-16 §§.",
+      "quote": "",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence; per hypothesis H-2. Fullmäktige may give consultation opinions (7 kap. 5 §) but there is no legal requirement on budget/debt."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Regeringsformen 9 kap. 15 §.",
+      "quote": "Ingen myndighet får bestämma hur Riksbanken ska besluta i frågor som den ansvarar för enligt 13 §. Inom dessa ansvarsområden får Riksbanken inte heller begära eller ta emot instruktioner från någon.",
+      "url": "https://data.riksdagen.se/dokument/sfs-1974-152.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'No authority may determine how the Riksbank shall decide in matters for which it is responsible under § 13. Within these areas the Riksbank may not seek or take instructions from anyone.'"
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Riksbank Act 2022:1568, 2 kap. 1 §.",
+      "quote": "Det överordnade målet för Riksbanken är att upprätthålla varaktigt låg och stabil inflation (prisstabilitetsmålet). Utan att åsidosätta prisstabilitetsmålet ska Riksbanken dessutom bidra till en balanserad utveckling av produktion och sysselsättning",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The overriding objective is to maintain persistently low and stable inflation. Without prejudice to that objective, the Riksbank shall also contribute to balanced development of output and employment.' Financial stability (3 kap. 1 §) also subordinate to price stability."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 6 §; sole exception intraday (max 24h) settlement credit to the Debt Office, 3 kap. 3 §.",
+      "quote": "Riksbanken får inte lämna krediter till eller förvärva skuldförbindelser direkt från 1. staten, kommuner, regioner eller kommunalförbund eller juridiska personer som staten, regioner, kommuner eller kommunalförbund, var för sig eller tillsammans, har ett direkt eller indirekt rättsligt bestämmande inflytande över",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksbank may not grant credit to or acquire debt instruments directly from 1. the state, municipalities, regions ... or legal persons under their controlling influence'. The 24-hour settlement credit to Riksgäldskontoret is the Treaty-compatible intraday exception."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 6 § andra stycket 1 (secondary-market acquisitions allowed) and 2 kap. 4 § första stycket 5 (buy and sell Swedish government securities), no quantitative cap.",
+      "quote": "Riksbanken får dock 1. förvärva skuldförbindelser på andrahandsmarknaden enligt 2 kap. 4 § första stycket 3 och 4 och 3 kap. 6 § 2 och 3,",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksbank may however 1. acquire debt instruments on the secondary market under ...'. Primary-market purchase prohibited; secondary purchases allowed without a statutory limit. Alternative 1.00 ('Not allowed') if the author reads only direct credit."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 6 § (direct credit prohibited); the only permitted credit (3 kap. 3 §, intraday to Debt Office) is granted within the Riksbank's own settlement system; 13 kap. 1 § 4.",
+      "quote": "En kredit enligt första stycket 2 får lämnas till Riksgäldskontoret om den 1. inte löper längre än 24 timmar, och 2. är förenlig med de åtaganden som följer av Sveriges medlemskap i Europeiska unionen.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Credit under the first paragraph 2 may be granted to the Debt Office if it 1. does not run longer than 24 hours and 2. is compatible with EU obligations.' With advances prohibited, terms are not set by government; coded at maximum (assumption: prohibition => top score on terms questions; to confirm in TRAIN)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 6 §: prohibition covers state, municipalities, regions and public entities; only the central-government Debt Office may get intraday credit (3 kap. 3 §).",
+      "quote": "En kredit enligt första stycket 2 får lämnas till Riksgäldskontoret om den 1. inte löper längre än 24 timmar, och 2. är förenlig med de åtaganden som följer av Sveriges medlemskap i Europeiska unionen.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Local governments and public enterprises are expressly barred (except publicly owned credit institutions on equal terms with other banks, 1 kap. 6 § andra stycket 3)."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 6 § (prohibition); no provision on a quantitative limit because advances are prohibited; checked 1 kap. 6 §, 3 kap. 3 §.",
+      "quote": "Riksbanken får inte lämna krediter till eller förvärva skuldförbindelser direkt från 1. staten, kommuner, regioner eller kommunalförbund eller juridiska personer som staten, regioner, kommuner eller kommunalförbund, var för sig eller tillsammans, har ett direkt eller indirekt rättsligt bestämmande inflytande över",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Option list has no 'prohibited' entry; prohibition treated as the strictest limit (assumption to confirm in TRAIN)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Riksbank Act 2022:1568, 3 kap. 3 § andra stycket: the only permitted credit to government must not exceed 24 hours.",
+      "quote": "En kredit enligt första stycket 2 får lämnas till Riksgäldskontoret om den 1. inte löper längre än 24 timmar, och 2. är förenlig med de åtaganden som följer av Sveriges medlemskap i Europeiska unionen.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "24-hour maximum maturity; advances otherwise prohibited."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 6 § (prohibition); no provision on interest for the intraday credit (3 kap. 3 §).",
+      "quote": "Riksbanken får inte lämna krediter till eller förvärva skuldförbindelser direkt från 1. staten, kommuner, regioner eller kommunalförbund eller juridiska personer som staten, regioner, kommuner eller kommunalförbund, var för sig eller tillsammans, har ett direkt eller indirekt rättsligt bestämmande inflytande över",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances prohibited; coded at maximum consistent with lending_q3-q6. Alternative: 0.50 (printed 'not specified in law', H-2) or 0.25 (H-Q7) if the author scores the silent intraday-credit interest clause."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Riksbank Act 2022:1568, 1 kap. 6 § första stycket (no acquisition of debt instruments directly from the state).",
+      "quote": "Riksbanken får inte lämna krediter till eller förvärva skuldförbindelser direkt från 1. staten, kommuner, regioner eller kommunalförbund eller juridiska personer som staten, regioner, kommuner eller kommunalförbund, var för sig eller tillsammans, har ett direkt eller indirekt rättsligt bestämmande inflytande över",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Direct acquisition = primary market; prohibited."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on payment of initial capital; checked Riksbank Act 8 kap. 8-15 §§ and transitional point 8 (only sets the primary capital at SEK 40bn on 1 Jan 2023).",
+      "quote": "Den 1 januari 2023 ska grundfonden uppgå till 40 miljarder kronor, och reservfonden till noll kronor.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'On 1 January 2023 the primary capital fund shall amount to SEK 40 billion and the reserve fund to zero.' No subscription/payment mechanism (Riksbank has no shareholders). Per hypothesis H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 9 § (equity target level SEK 60bn; base level = two-thirds) and transitional point 8 (grundfond SEK 40bn).",
+      "quote": "Det egna kapitalet får uppgå till högst 60 miljarder kronor (målnivå), om inte riksdagen beslutar annat.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Equity may amount to at most SEK 60 billion (target level), unless the Riksdag decides otherwise.' Capital levels quantified in law (indexed to CPI, 8:10)."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "Riksbank Act 2022:1568 (original 2023 text), 8 kap. 15 §: Riksbank must ask the Riksdag for restoration of equity below one third of target; 1 kap. 3 § state guarantees obligations.",
+      "quote": "Om det egna kapitalet understiger en tredjedel av målnivån, ska Riksbanken göra en framställning till riksdagen om återställning av det egna kapitalet.",
+      "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2022-11/SFS2022-1568.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'If equity falls below one third of the target level, the Riksbank shall submit a request to the Riksdag for restoration of equity.' Recapitalization foreseen but decided by the Riksdag; no duty on the state to maintain capital. Quote from original SFS 2022:1568 (text later amended by 2024:1372, not in force in 2023). Alternative 1.00. Not quasi-fiscal (hypothesis H-5)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 15 § (2023 text): restoration requires a request to and decision by the Riksdag — not automatic.",
+      "quote": "Om det egna kapitalet understiger en tredjedel av målnivån, ska Riksbanken göra en framställning till riksdagen om återställning av det egna kapitalet.",
+      "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2022-11/SFS2022-1568.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Recapitalization is not automatic upon the bank's request; the Riksdag must decide."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 15 § (2023 text): capital restoration via request to the Riksdag.",
+      "quote": "Om det egna kapitalet understiger en tredjedel av målnivån, ska Riksbanken göra en framställning till riksdagen om återställning av det egna kapitalet.",
+      "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2022-11/SFS2022-1568.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Transfers to restore equity are decided by the Riksdag (legislature)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 1 §: Executive Board adopts the budget; General Council, Riksdag Finance Committee and NAO are only informed.",
+      "quote": "Direktionen ska varje år före utgången av december månad upprätta en budget för nästa kalenderår (räkenskapsår). Fullmäktige, riksdagens finansutskott och Riksrevisionen ska underrättas om budgeten.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Executive Board shall each year before end-December draw up a budget for the next calendar year. The General Council, Finance Committee and NAO shall be informed of the budget.' No approval by government."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 6 §: the Riksdag adopts the balance sheet and income statement.",
+      "quote": "Riksdagen ska fastställa balans- och resultaträkningen och godkänna fullmäktiges beslut om disposition av årets resultat.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksdag shall adopt the balance sheet and income statement and approve the General Council's decision on allocation of the result.'"
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 4 § and 7 § (annual report submitted to Riksrevisionen, the state audit agency; Riksbank reports on measures taken on its findings).",
+      "quote": "Riksbanken ska varje år redovisa för riksdagen vilka åtgärder banken har vidtagit med anledning av Riksrevisionens iakttagelser.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksbank shall each year report to the Riksdag the measures taken in response to the observations of the Swedish National Audit Office.' Accounts audited by Riksrevisionen (state agency under the Riksdag)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 12-14 §§ (profit to reserve fund up to change in base level, rest to retained earnings, excess over target level to the state).",
+      "quote": "Om eget kapital efter överföringar till reservfonden och balanserade vinstmedel överstiger målnivån, ska överskjutande vinstmedel delas ut till staten.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'If equity after transfers to the reserve fund and retained earnings exceeds the target level, the excess profit shall be distributed to the state.' Fullmäktige may additionally distribute retained earnings with Executive Board consent (8:13)."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 12 § första stycket.",
+      "quote": "Om resultaträkningen uppvisar vinst ska den överföras till reservfonden, om inte annat följer av 14 § tredje stycket. Överföringen får inte överstiga ett belopp som motsvarar förändringen av grundnivån för det egna kapitalet.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Profit shall be transferred to the reserve fund ... The transfer may not exceed the change in the base level of equity.' Formula fixed by statute."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 6 § andra stycket: distribution only after the Riksdag's decision on the annual accounts; no provision for interim payments.",
+      "quote": "Utdelning till staten ska ske senast en vecka efter riksdagens beslut.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Distribution to the state shall take place no later than one week after the Riksdag's decision.' No interim/advance distribution provided; read as 'No' (hypothesis H-2 test case)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 8 § andra stycket (revaluation accounts excluded from equity) and 8 kap. 2 § (ECB accounting guidelines), so unrealized gains are not distributable.",
+      "quote": "Medel på sådana värderegleringskonton som avses i Europeiska centralbankens riktlinjer ingår inte i det egna kapitalet.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'Funds on revaluation accounts under the ECB guidelines are not part of equity.' Unrealized gains are booked to revaluation accounts and so excluded from the profit distributed."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Riksbank Act 2022:1568, 2 kap. 7 § (informs the minister of important monetary-policy decisions), 11 kap. 1 § (regular reports to the Riksdag Finance Committee), 8 kap. 4 § (annual report to Riksdag by 21 Feb).",
+      "quote": "Riksbanken ska regelbundet eller på begäran lämna en redogörelse till riksdagens finansutskott för den penningpolitiska verksamheten,",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Riksbank shall regularly or on request give an account to the Riksdag Finance Committee of its monetary policy activities'. 2:7: 'shall promptly inform the minister designated by the government of important monetary policy decisions'."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "Riksbank Act 2022:1568, 8 kap. 2-4 §§ (annual report per good accounting practice incl. ECB guidelines, submitted to Riksdag, Riksrevisionen and fullmäktige) and 8 kap. 7 § (audit by Riksrevisionen).",
+      "quote": "Direktionen ska senast den 21 februari lämna årsredovisningen till riksdagen, Riksrevisionen och fullmäktige.",
+      "url": "https://data.riksdagen.se/dokument/sfs-2022-1568.text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'The Executive Board shall by 21 February submit the annual report to the Riksdag, the National Audit Office and the General Council.' Auditor is a public-sector authority (Riksrevisionen), not an independent private auditor; deviations from ECB guidelines must be justified (8:2). Alternative 1.00 if the author treats the NAO as an independent auditor."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

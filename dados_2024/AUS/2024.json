@@ -1,0 +1,557 @@
+{
+  "country": "Australia",
+  "iso_a3": "AUS",
+  "imf_country_code": 193,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Reserve Bank Act 1959 (Compilation No. 32, incorporating Act No. 87, 2024 and Act No. 96, 2024)",
+      "identifier": "C2025C00204",
+      "consolidated_url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Treasury Laws Amendment (Reserve Bank Reforms) Act 2024 (No. 96, 2024), as made",
+      "identifier": "C2024A00096",
+      "consolidated_url": "https://www.legislation.gov.au/C2024A00096/asmade/2024-11-29/text/original/pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Reserve Bank Act 1959 (Compilation No. 30, pre-reform text, for comparison)",
+      "identifier": "C2020C00322",
+      "consolidated_url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/2020-10-01/text/original/pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": true,
+    "enacted_on": "2024-11-29",
+    "in_force_on": "2025-03-01",
+    "sources_checked": [
+      {
+        "source": "Federal Register of Legislation - Reserve Bank Act 1959 compilation history",
+        "url": "https://www.legislation.gov.au/C1959A00004/latest/versions",
+        "accessed": "2026-10-29",
+        "result": "change: C31 (24 Sep 2024, Act No. 87, 2024 - FMI measures, amends ss 6, 10, 10B only; no CBIE item) and C32 (1 Mar 2025, Act No. 96, 2024 Treasury Laws Amendment (Reserve Bank Reforms) Act 2024, assented 29 Nov 2024)"
+      },
+      {
+        "source": "Treasury Laws Amendment (Reserve Bank Reforms) Act 2024, No. 96, 2024 (as made) - read in full",
+        "url": "https://www.legislation.gov.au/C2024A00096/asmade/2024-11-29/text/original/pdf",
+        "accessed": "2026-10-29",
+        "result": "change: assent 29 Nov 2024; commences 1 Mar 2025; replaces Reserve Bank Board (ss 9-10, 14-22B repealed) with Monetary Policy Board (new Part IIIAA, ss 9B, 25AA-25AU) and Governance Board; new overarching objective s 8AA; repeals s 11(1) only (Treasurer override s 11(2)-(7) retained); Governor ss 24-25 substantively unchanged"
+      },
+      {
+        "source": "ECB Opinions / Convergence Report",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "not applicable (non-EU)"
+      },
+      {
+        "source": "IMF 2024 Article IV consultation with Australia (PR 24/482, Country Report 24/360)",
+        "url": "https://imf.org/en/News/Articles/2024/12/18/pr-24482-australia-imf-executive-board-concludes-2024-aiv-consultation",
+        "accessed": "2026-10-29",
+        "result": "no specific statement on the Act found in search results; signal only"
+      },
+      {
+        "source": "RBA Annual Report 2025 (governance section) and RBA Boards page",
+        "url": "https://www.rba.gov.au/publications/annual-reports/rba/2025/pdf/rba-annual-report-2025.pdf",
+        "accessed": "2026-10-29",
+        "result": "change (signal): Reserve Bank Board replaced on 1 Mar 2025 by Monetary Policy Board (Governor, Deputy, Secretary to the Treasury, 6 non-executive members) and Governance Board, following amendments passed late 2024"
+      },
+      {
+        "source": "Web search: Treasury Laws Amendment (Reserve Bank Reforms) Act royal assent Monetary Policy Board",
+        "url": "https://www.brightlaw.com.au/reserve-bank-reforms-bill-passed/",
+        "accessed": "2026-10-29",
+        "result": "change (signal): bill passed; Act No. 96, 2024 assented 29 Nov 2024, commencing 1 Mar 2025"
+      },
+      {
+        "source": "cbidata.org legislations list (legislations_list.json)",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no new entry: latest Australia item is 2020-10 reprint of Reserve Bank Act 1959"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "Governor provisions ss 24-25 only re-worded by Act No. 96, 2024 (old s 25(2) moved to s 7F(b)); carried forward."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "Governor provisions ss 24-25 only re-worded by Act No. 96, 2024 (old s 25(2) moved to s 7F(b)); carried forward."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "Governor provisions ss 24-25 only re-worded by Act No. 96, 2024 (old s 25(2) moved to s 7F(b)); carried forward."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "Governor provisions ss 24-25 only re-worded by Act No. 96, 2024 (old s 25(2) moved to s 7F(b)); carried forward."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "Governor provisions ss 24-25 only re-worded by Act No. 96, 2024 (old s 25(2) moved to s 7F(b)); carried forward."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "Governor provisions ss 24-25 only re-worded by Act No. 96, 2024 (old s 25(2) moved to s 7F(b)); carried forward."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "Reserve Bank Act 1959 s 25AB(1)(a) (ins. by Act No. 96, 2024): external MPB members appointed by the Treasurer.",
+      "quote": "External Monetary Policy Board members are to be appointed: (a) by the Treasurer by written instrument; and (b) on a part-time basis.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Rest of the board = Monetary Policy Board, the new policy body (R-G3-6); replaces old s 14(1)(d) (also Treasurer). Score unchanged."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "s 25AD(1): term fixed in the instrument, not exceeding 5 years; bare ceiling -> statutory maximum (OC-1 interim).",
+      "quote": "An external Monetary Policy Board member holds office for the period specified in the instrument of appointment. The period must not exceed 5 years.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same structure as old s 14(4)(a) ('a period, not exceeding 5 years, specified in the instrument'), coded 0.50 by the author. OC-1."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "s 25AD(2) (new): reappointment allowed only while cumulative service does not exceed 7 years; an explicit statutory limit on reappointment (I.3/I.9 coding note: any explicit cap -> 0.50).",
+      "quote": "A person must not be appointed under subsection 25AB(1) for a period if the sum of the following exceeds 7 years: (a) that period; (b) any earlier periods that the person has been an external Monetary Policy Board member.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Changed 0.00 -> 0.50. Old Act had no cap (reappointment via Acts Interpretation Act s 33AA). Cap is on cumulative years (7), not number of terms; with a 5-year maximum term it effectively allows about two terms. Interpretation; author may instead freeze the old value (H-1 v2 refinement)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "s 25AM(1)-(2): Treasurer may terminate for misbehaviour or incapacity; must terminate on bankruptcy, absences, or incompatible employment; s 7F applies PGPA Act s 30 (breach of officials' duties). Closed list of non-policy causes.",
+      "quote": "The Treasurer may terminate the appointment of an external Monetary Policy Board member: (a) for misbehaviour; or (b) if the member is unable to perform the duties of the member's office because of physical or mental incapacity.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Replaces old s 18 (same type of grounds). Old at-pleasure tenure for an 'official' member (s 14(3)) no longer exists. Score unchanged."
+    },
+    "cbie_board_q11": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "s 25AB(2): external members may not be RBS staff, APS employees or ADI officers; but the Secretary to the Treasury is an ex officio member (s 25AA(c)) -> R-G3-8 (at most 0.50; other members barred from government office -> 0.50).",
+      "quote": "A person must not be appointed under subsection (1) if the person is: (a) a staff member of the Reserve Bank Service; or (b) a person appointed or engaged under the Public Service Act 1999; or (c) a director, officer or employee of an ADI.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G3-8; s 25AA(c) 'the Secretary'. Score unchanged."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s 25AB(2) eligibility bars (not RBS/APS/ADI) replace old s 14(2) and s 17, which the author scored 1.00; no positive expertise clause in either text. Author's value kept for continuity.",
+      "quote": "A person must not be appointed under subsection (1) if the person is: (a) a staff member of the Reserve Bank Service; or (b) a person appointed or engaged under the Public Service Act 1999; or (c) a director, officer or employee of an ADI.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Neither old nor new Act sets a positive qualification for the 6 appointed members; I.6 coding note says negative disqualifications do not count, so the author's 1.00 looks like a legacy value or possible author error. The reform did not change the substance, so 1.00 is kept; flag for orchestrator."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "ss 25AB-25AD contain no standing rotation rule; Sch 1 item 87 of Act No. 96, 2024 is transitional only (R-G3-11).",
+      "quote": "An external Monetary Policy Board member holds office for the period specified in the instrument of appointment. The period must not exceed 5 years.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G3-11. Score unchanged."
+    },
+    "cbie_board_q14": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "s 25AA(c): the Secretary (to the Treasury) is a member of the MPB and votes (s 25AR); voting government member -> 0.00 (I.14 coding note, R-G3-12).",
+      "quote": "The Monetary Policy Board consists of the following members: (a) the Governor; (b) the Deputy Governor; (c) the Secretary; (d) 6 other members (the external Monetary Policy Board members).",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s 25AK(2) says the Secretary sits 'in the Secretary's individual capacity', but remains a mandated voting government official. Score unchanged."
+    },
+    "cbie_policy_q1": {
+      "score": 0.33,
+      "option": "Central bank only advises government",
+      "basis": "s 9B(1)(a) vests monetary policy in the MPB (as old s 10(1) did for the RBB), but the Governor-General determination procedure in s 11(2)-(7) is retained -> R-G4-1 (AUS s 11) = 0.33.",
+      "quote": "In the event of a difference of opinion between the Government and one of the Boards (the relevant Board) about whether a policy determined by the relevant Board is directed to the greatest advantage of the people of Australia, the Treasurer and the relevant Board shall endeavour to reach agreement.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Quote: s 11(2), Compilation 32. New s 25AK(1) ('not subject to direction from anyone (including direction from the Government)') is 'subject to this Act', so the s 11(4) override still prevails. Arguable 0.67 (R-G4-2); kept 0.33 because the override survived. Score unchanged."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "s 9B(1)(a): the MPB determines the monetary policy of the Bank (policy rate setting).",
+      "quote": "The functions of the Monetary Policy Board are: (a) to determine the monetary policy of the Bank in a way that, in the Board's opinion, best contributes to: (i) price stability in Australia; and (ii) the maintenance of full employment in Australia",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Replaces old s 10(1). Score unchanged."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 0.2,
+      "option": "The executive branch on policy issues, subject to due process and possible protest by the bank",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "s 11(2)-(7) not amended by Act No. 96, 2024 (only s 11(1) repealed and replaced by s 11A); carried forward (R-G4-6 0.20)."
+    },
+    "cbie_obj": {
+      "score": 0.25,
+      "option": "Price stability together with economic growth/development with no priority",
+      "basis": "s 9B(1)(a): price stability and full employment, no primacy clause; s 8AA overarching objective = economic prosperity and welfare -> R-G4-10 (0.25). Financial stability is a function (s 45, s 9B(1)(b)), not an objective (R-G4-11).",
+      "quote": "The overarching objective of the Bank is to promote the economic prosperity and welfare of the people of Australia both now and into the future.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2025-03-01/2025-03-01/text/original/pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Quote: s 8AA(1). s 9B(1)(a) dual mandate replaces old s 10(2)(a)-(c) (stability of the currency, full employment, prosperity and welfare). Score unchanged."
+    },
+    "cbie_lending_q1": {
+      "score": 0.0,
+      "option": "No legal limits on lending",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 0.0,
+      "option": "In the primary market without limits",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 0.0,
+      "option": "Decided by the executive branch alone",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 0.0,
+      "option": "All of the above and to the private sector, also if it is not mentioned otherwise",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 0.0,
+      "option": "At below market rates",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 0.0,
+      "option": "Left to the discretion of the government",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "carried forward from benchmark-2023.csv (AUS 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.4221,
+    "cbie_policy": 0.506,
+    "cbie_obj": 0.25,
+    "cbie_lending": 0.0,
+    "cbie_finindep": 0.5275,
+    "cbie_report": 0.875,
+    "cbie_index": 0.4301,
+    "cbie_board_ref": 1,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 1
+  }
+}

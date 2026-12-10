@@ -1,0 +1,569 @@
+{
+  "country": "Argentina",
+  "iso_a3": "ARG",
+  "imf_country_code": 213,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Carta Orgánica del Banco Central de la República Argentina (Ley 20.539, texto sustituido por Ley 24.144 y modificatorias; last amendment Ley 26.739, B.O. 28/3/2012)",
+      "identifier": "Ley 24.144 / Ley 20.539 (InfoLEG id 542 / 66194)",
+      "consolidated_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "InfoLEG consolidated text of the Carta Orgánica (texto actualizado)",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+        "accessed": "2026-10-29",
+        "result": "no change — latest amendment annotation in the consolidated text is Ley 26.739 (B.O. 28/3/2012); no 2013–2026 substitution notes"
+      },
+      {
+        "source": "InfoLEG 'normas que modifican o complementan' Ley 24.144 (id 542)",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=2&id=542",
+        "accessed": "2026-10-29",
+        "result": "no change — 2024 entry is only Decreto 3/2024 (appointment of síndicos en comisión, not an amendment); Decreto 72/2023 (BCRA bonds for tax payments, 2023) and Decreto 384/2025 (BOPREAL, 2025) do not modify the charter"
+      },
+      {
+        "source": "InfoLEG 'normas que modifican o complementan' Ley 20.539 (id 66194)",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=2&id=66194",
+        "accessed": "2026-10-29",
+        "result": "no change — no 2024 entry"
+      },
+      {
+        "source": "InfoLEG norms modified by Ley 27.742 'Ley Bases' (B.O. 8/7/2024)",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=1&id=401266",
+        "accessed": "2026-10-29",
+        "result": "no change — Ley 27.742 does not modify Ley 24.144/20.539; its BCRA mentions concern RIGI FX rules issued under existing charter powers"
+      },
+      {
+        "source": "InfoLEG norms modified by DNU 70/2023",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/verVinculos.do?modo=1&id=395521",
+        "accessed": "2026-10-29",
+        "result": "no change — Ley 24.144/20.539 not in the list (and DNU is dated 2023)"
+      },
+      {
+        "source": "BCRA legal-framework page (Carta Orgánica)",
+        "url": "https://www.bcra.gob.ar/el-bcra/carta-organica/",
+        "accessed": "2026-10-29",
+        "result": "no change — states BCRA governed by Ley 24.144 y modificatorias; latest annotations Ley 26.739 (2012); mentions a charter reform bill presented in 2026 (not 2024)"
+      },
+      {
+        "source": "Biblioteca del Congreso, Dossier Legislativo N° 344 'Banco Central de la República Argentina' (Aug 2026)",
+        "url": "https://bcn.gob.ar/uploads/adjuntos/Dossier-N-344-legis-nacional-Banco-Central-de-la-Republica-ago-2026.pdf",
+        "accessed": "2026-10-29",
+        "result": "no change — Ley 26.739 (2012) is the latest enacted charter reform; 2024 items are bills only (e.g., Expte 0041-S-2024), none enacted"
+      },
+      {
+        "source": "IMF — Eighth Review under the EFF (PR 24/217, June 2024; CR 24/167)",
+        "url": "https://www.imf.org/en/news/articles/2024/06/13/pr24217-imf-completes-eighth-review-of-the-extended-arrangement-under-the-eff-for-argentina",
+        "accessed": "2026-10-29",
+        "result": "no change — no central bank law amendment reported for 2024 (signal only)"
+      },
+      {
+        "source": "BCRA annual report / institutional publications (web search 'BCRA Memoria Anual 2024 marco normativo carta orgánica')",
+        "url": "https://www.bcra.gob.ar/memoria-institucional-directorios-y-legislacion-del-sistema-financiero-1935-2025/",
+        "accessed": "2026-10-29",
+        "result": "no change found — 2024 Memoria not located; institutional history 1935–2025 cites Ley 24.144 and 26.739 only (signal only)"
+      },
+      {
+        "source": "Web search (ES/EN): 'reforma Carta Orgánica Banco Central Argentina 2024 ley modificación'; 'IMF Argentina 2024 review BCRA charter amendment'",
+        "url": "https://www.marval.com/publicacion/reforma-de-la-carta-organica-del-banco-central-12462",
+        "accessed": "2026-10-29",
+        "result": "no 2024 amendment — only reform found is the 2026 Executive bill (Expte 0007-PE-2026), still in Congress in Sep 2026; relevant to 2026, not 2024"
+      },
+      {
+        "source": "cbidata.org legislations list (legislations_list.json)",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change — 13 Argentina entries, latest 2012-03 reprint; no 2024 entry"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 0.33,
+      "option": "(data-observed value, not printed in codebook — see codebook.md data note)",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 0.0,
+      "option": "The executive branch has unconditional priority",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 0.25,
+      "option": "Price stability together with economic growth/development with no priority",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 0.75,
+      "option": "In the secondary market with restricted limits",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 0.33,
+      "option": "Agreed between the central bank and executive",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 0.33,
+      "option": "As a percentage of government revenues",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 0.67,
+      "option": "Within 1 year",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 0.25,
+      "option": "(data-observed value, not printed in codebook — see codebook.md data note)",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from ARG 2023 (benchmark-2023.csv); no 2024 amendment to Ley 24.144 found (see amendment_check)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.6186,
+    "cbie_policy": 0.266,
+    "cbie_obj": 0.25,
+    "cbie_lending": 0.5825,
+    "cbie_finindep": 0.625,
+    "cbie_report": 1.0,
+    "cbie_index": 0.557,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

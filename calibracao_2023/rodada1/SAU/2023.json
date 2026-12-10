@@ -1,0 +1,533 @@
+{
+ "country": "Saudi Arabia",
+ "iso_a3": "SAU",
+ "imf_country_code": 456,
+ "year": 2023,
+ "mode": "TRAIN",
+ "not_in_romelli": false,
+ "statutes": [
+  {
+   "title": "Saudi Central Bank Law, Royal Decree No. M/36 of 11/4/1442H (26 Nov 2020), as amended by Council of Ministers Resolution No. 412 of 28/7/1443H (arts. 8, 11, 14)",
+   "identifier": "Royal Decree M/36 (2020)",
+   "consolidated_url": "https://rulebook.sama.gov.sa/en/node/1293",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Saudi Central Bank Law (English translation, cbidata.org, original 2020 text)",
+   "identifier": "SA_CBL_2020-11",
+   "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SA_CBL_2020-11_Saudi%20Central%20Bank%20Law.pdf",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Basic Law of Governance (Royal Order A/90 of 1412H), arts. 73, 78",
+   "identifier": "Basic Law 1992 (rev. 2005)",
+   "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SA_Constitution_2005_Basic%20Law.pdf",
+   "accessed": "2026-10-29"
+  }
+ ],
+ "amendment_check": {
+  "amended": false,
+  "enacted_on": null,
+  "in_force_on": null,
+  "sources_checked": [
+   {
+    "source": "SAMA Rulebook, Saudi Central Bank Law arts. 1-27 (version history)",
+    "url": "https://rulebook.sama.gov.sa/en/node/1304",
+    "accessed": "2026-10-29",
+    "result": "TRAIN blind coding; CoM Res. 412 of 28/7/1443H (~1 Mar 2022) amended arts. 8, 11, 14 (two Vice Governors on board); no other changes"
+   },
+   {
+    "source": "Qanoniah - Saudi Central Bank Law (date of last amendment 1443-07-28)",
+    "url": "https://qanoniah.com/en/File/mJy4DGw9da7v66E78Qv65RrKX-Saudi-Central-Bank-Law",
+    "accessed": "2026-10-29",
+    "result": "no amendment after 1443-07-28 (2022)"
+   },
+   {
+    "source": "Bureau of Experts / sama.gov.sa laws page",
+    "url": "https://laws.boe.gov.sa/BoeLaws/Laws/LawDetails/84b5ee52-a8b0-4aa8-b0d4-ac6400ad1d56/1",
+    "accessed": "2026-10-29",
+    "result": "unreachable (connection timeout/reset)"
+   }
+  ]
+ },
+ "questions": {
+  "cbie_board_q1": {
+   "score": 0.5,
+   "option": "By legislative branch (congress, King)",
+   "basis": "SCB Law art. 13",
+   "quote": "The Bank shall have a full-time governor at the rank of Minister; his appointment and benefits shall be determined pursuant to a royal order.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1309",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Governor appointed by royal order (the King). Codebook lists 'King' under the legislative option; but the Saudi King is also Prime Minister (head of executive) -> alternative 0.00. No board/Shura involvement."
+  },
+  "cbie_board_q2": {
+   "score": 0.0,
+   "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+   "basis": "SCB Law art. 13 (no term stated); checked arts. 8, 12-14",
+   "quote": "The Bank shall have a full-time governor at the rank of Minister; his appointment and benefits shall be determined pursuant to a royal order.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1309",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Law sets no term for the Governor; codebook treats 'not mentioned' as 0.00."
+  },
+  "cbie_board_q3": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 13 (silent on term and reappointment)",
+   "quote": "The Bank shall have a full-time governor at the rank of Minister; his appointment and benefits shall be determined pursuant to a royal order.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1309",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No term and no limit on reappointment: Governor serves at the pleasure of the appointer; reappointment not excluded. Per hypothesis H-2."
+  },
+  "cbie_board_q4": {
+   "score": 1.0,
+   "option": "No provision for dismissal",
+   "basis": "SCB Law arts. 13-14 (no dismissal clause for Governor); art. 12 covers only art. 8(1)(c) members",
+   "quote": "The Bank shall have a full-time governor at the rank of Minister; his appointment and benefits shall be determined pursuant to a royal order.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1309",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No dismissal provision for the Governor, per hypothesis H-2 -> 1.00. Alternative reading: appointment by royal order without term = removable at the King's discretion (0.00)."
+  },
+  "cbie_board_q5": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "SCB Law art. 13 (full-time Governor)",
+   "quote": "The Bank shall have a full-time governor at the rank of Minister; his appointment and benefits shall be determined pursuant to a royal order.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1309",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Only a 'full-time' requirement; no explicit ban on other government office. Read full-time as incompatibility; alternative 0.00 (no prohibition)."
+  },
+  "cbie_board_q6": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "SCB Law art. 13; art. 9 qualifications apply only to art. 8(1)(c) members",
+   "quote": "The Bank shall have a full-time governor at the rank of Minister; his appointment and benefits shall be determined pursuant to a royal order.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1309",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No qualification requirement for the Governor (art. 9 limited to the five non-government members). Per H-2."
+  },
+  "cbie_board_q7": {
+   "score": 0.75,
+   "option": "A council of the central bank board, executive branch, and legislative branch",
+   "basis": "SCB Law art. 8(2) (as amended by CoM Res. 412 of 28/7/1443H); art. 14(2)",
+   "quote": "Nomination of Board members referred to in paragraph 1(c) of this Article shall be made jointly by the Governor and the Minister of Finance; their appointment shall be pursuant to a royal order",
+   "url": "https://rulebook.sama.gov.sa/en/node/1304",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Five non-government members nominated jointly by Governor (CB) and Minister of Finance (executive), appointed by royal order (King, coded as legislative per I.1). Two Vice Governors: royal order on Governor's recommendation (art. 14(2)). Alternatives: 0.50 (King) or 0.00."
+  },
+  "cbie_board_q8": {
+   "score": 0.75,
+   "option": "6 to 8 years",
+   "basis": "SCB Law art. 8(2)",
+   "quote": "their appointment shall be pursuant to a royal order, and their membership shall be for a renewable term of seven years.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1304",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Seven-year term for the five non-government members (majority of board). Vice Governors (board members) have no term."
+  },
+  "cbie_board_q9": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 8(2)",
+   "quote": "their appointment shall be pursuant to a royal order, and their membership shall be for a renewable term of seven years.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1304",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "'Renewable term' with no limit on renewals."
+  },
+  "cbie_board_q10": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "SCB Law art. 12",
+   "quote": "The Governor shall submit to the King a request to appoint a replacement Board member ... if a member: ... 2. no longer satisfies the membership requirements ... 5. becomes unable to perform his duties for any reason; or 6. grossly breaches any of his duties",
+   "url": "https://rulebook.sama.gov.sa/en/node/1308",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Replacement only on death, loss of qualifications, resignation, absence, incapacity, gross breach (determined by Board). Applies to art. 8(1)(c) members; Vice Governors not covered."
+  },
+  "cbie_board_q11": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "SCB Law art. 9(5)",
+   "quote": "5. Not hold any position or job with a public entity or a financial institution, nor serve as an auditor thereof.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1305",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Applies to the five non-government members."
+  },
+  "cbie_board_q12": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 9(2)",
+   "quote": "2. Be a qualified and an expert in matters related to the Bank's activities.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1305",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_board_q13": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "SCB Law art. 8(2) (no staggering provision)",
+   "quote": "their appointment shall be pursuant to a royal order, and their membership shall be for a renewable term of seven years.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1304",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No requirement for staggered terms. Per H-2."
+  },
+  "cbie_board_q14": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 8(1) as amended",
+   "quote": "The Bank shall have a board of directors composed of the following: a)The Governor, Chairman. b)Two Vice Governors, members. c)Five non-government employees, members.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1304",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No ex officio government representative (Minister of Finance only co-nominates). 2022 amendment (CoM Res. 412, 28/7/1443H) replaced one Vice-Governor with two Vice Governors."
+  },
+  "cbie_policy_q1": {
+   "score": 1.0,
+   "option": "Central bank alone",
+   "basis": "SCB Law art. 17",
+   "quote": "The Bank is solely responsible for formulating and implementing the monetary policy, and selecting its operational instruments and procedures.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1314",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_policy_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 17; art. 4(4)",
+   "quote": "The Bank is solely responsible for formulating and implementing the monetary policy, and selecting its operational instruments and procedures.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1314",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Policy rates not named explicitly; covered by sole responsibility for operational instruments."
+  },
+  "cbie_policy_q3": {
+   "score": 0.0,
+   "option": "Banking supervision entrusted to the central bank alone",
+   "basis": "SCB Law art. 4(2)",
+   "quote": "2. Overseeing and supervising financial institutions in accordance with relevant laws.",
+   "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SA_CBL_2020-11_Saudi%20Central%20Bank%20Law.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "SAMA is the bank supervisor (Banking Control Law not separately read)."
+  },
+  "cbie_policy_q4": {
+   "score": 0.0,
+   "option": "No involvement at all",
+   "basis": "SCB Law art. 4(6) and 4(17)",
+   "quote": "6. Acting as the government's bank and adviser on monetary, banking, and financial affairs.",
+   "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SA_CBL_2020-11_Saudi%20Central%20Bank%20Law.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "General adviser role only; no legal requirement to opine on the government budget or debt. Alternative 0.50."
+  },
+  "cbie_policy_q5": {
+   "score": 1.0,
+   "option": "The central bank, on issues clearly defined in the law as its objectives",
+   "basis": "SCB Law art. 24; art. 17",
+   "quote": "Interfering, in any way, in the Bank's activities and policies as well as its contracts and agreements, imposing oversight over the Bank, and auditing its accounts shall not be permitted.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1324",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No conflict-resolution procedure; non-interference clause plus sole MP responsibility read as CB final word. Bank 'reports to the King' (art. 2) -> alternative 0.00 (executive priority)."
+  },
+  "cbie_obj": {
+   "score": 0.25,
+   "option": "Price stability together with economic growth/development with no priority",
+   "basis": "SCB Law art. 3",
+   "quote": "The objectives of the Bank are as follows: 1. Maintaining monetary stability. 2. Supporting the stability of the financial sector and promoting trust therein. 3. Supporting economic growth.",
+   "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SA_CBL_2020-11_Saudi%20Central%20Bank%20Law.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "'Monetary stability' read as price stability; financial stability and growth listed without priority -> 0.25 (growth option). Alternatives 0.50 (financial stability) or 0.00 if monetary stability not read as price stability."
+  },
+  "cbie_lending_q1": {
+   "score": 1.0,
+   "option": "Advances to government prohibited",
+   "basis": "SCB Law art. 6(3)",
+   "quote": "The Bank may not: ... 3. finance and extend loans to the government",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_lending_q2": {
+   "score": 1.0,
+   "option": "Not allowed",
+   "basis": "SCB Law art. 6(3)",
+   "quote": "The Bank may not: ... 3. finance and extend loans to the government",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Ban on 'financing' the government read as covering securities purchases; law silent on secondary market. Alternative 0.50."
+  },
+  "cbie_lending_q3": {
+   "score": 1.0,
+   "option": "Central bank defines terms and conditions",
+   "basis": "SCB Law art. 6(3)",
+   "quote": "The Bank may not: ... 3. finance and extend loans to the government",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending prohibited -> top option (hypothesis to test in TRAIN)."
+  },
+  "cbie_lending_q4": {
+   "score": 1.0,
+   "option": "Only the government",
+   "basis": "SCB Law art. 6(3)-(4)",
+   "quote": "4. finance or extend loans to any natural or legal person; for the purpose of managing liquidity or dealing with crises, financial institutions shall be excluded",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending to government and to any person prohibited (only financial institutions excepted) -> top option (hypothesis)."
+  },
+  "cbie_lending_q5": {
+   "score": 1.0,
+   "option": "As an absolute cash amount",
+   "basis": "SCB Law art. 6(3)",
+   "quote": "The Bank may not: ... 3. finance and extend loans to the government",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending prohibited -> top option (hypothesis)."
+  },
+  "cbie_lending_q6": {
+   "score": 1.0,
+   "option": "Within 6 months",
+   "basis": "SCB Law art. 6(3)",
+   "quote": "The Bank may not: ... 3. finance and extend loans to the government",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending prohibited -> top option (hypothesis); literal silence rule would give 0.00."
+  },
+  "cbie_lending_q7": {
+   "score": 1.0,
+   "option": "At market rates",
+   "basis": "SCB Law art. 6(3)",
+   "quote": "The Bank may not: ... 3. finance and extend loans to the government",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending prohibited -> top option (hypothesis); see H-Q7."
+  },
+  "cbie_lending_q8": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 6(3)",
+   "quote": "The Bank may not: ... 3. finance and extend loans to the government",
+   "url": "https://rulebook.sama.gov.sa/en/node/1300",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No explicit primary-market clause; general ban on financing the government read as covering primary purchases. Alternative 0.00."
+  },
+  "cbie_finindep_q1": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "no provision in SCB Law 2020 on capital; checked arts. 1-27",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Law silent on capital. Per H-2."
+  },
+  "cbie_finindep_q2": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "no provision in SCB Law 2020 on capital; checked arts. 1-27",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No authorized capital quantified. Per H-2."
+  },
+  "cbie_finindep_q3": {
+   "score": 0.33,
+   "option": "The law does not allow the government to capitalize the central bank",
+   "basis": "no provision in SCB Law 2020 on capital; checked arts. 1-27; art. 2",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No capitalization provision; no mandated quasi-fiscal operations (H-5). Silence read as 0.33."
+  },
+  "cbie_finindep_q4": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "no provision in SCB Law 2020 on capital; checked arts. 1-27",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No recapitalization mechanism. Per H-2."
+  },
+  "cbie_finindep_q5": {
+   "score": 0.0,
+   "option": "The transfer requires an act of the legislature",
+   "basis": "SCB Law silent; Basic Law art. 73",
+   "quote": "No obligation shall be made to pay funds from the State Treasury except in accordance with the provisions of the budget. Should the provisions of the budget not suffice for paying such funds, a Royal Decree shall be issued",
+   "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SA_Constitution_2005_Basic%20Law.pdf",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No treasury-transfer provision in SCB Law; Basic Law requires budget (Royal Decree) for treasury payments. Alternative 0.50."
+  },
+  "cbie_finindep_q6": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 10(1)(e); art. 24",
+   "quote": "e)Endorsing the Bank's general budget and closing accounts.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1306",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Board endorses budget; no government approval in SCB Law. Basic Law art. 78 subjects budgets of 'corporate authorities' to State budget rules -> possible 0.00; SCB Law art. 24 bars oversight."
+  },
+  "cbie_finindep_q7": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "SCB Law art. 10(1)(e)",
+   "quote": "e)Endorsing the Bank's general budget and closing accounts.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1306",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Board endorses closing accounts; report to King (art. 25) is ex post information, not approval. Basic Law art. 78 caveat as in V.6."
+  },
+  "cbie_finindep_q8": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "SCB Law arts. 18, 24, 10(1)(f)",
+   "quote": "The Bank's accounts shall be audited by an external auditor, or more, who must be technically qualified and have expertise in Bank activities. Said auditor shall directly report to the Board",
+   "url": "https://rulebook.sama.gov.sa/en/node/1316",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Art. 24 bars auditing of SAMA's accounts by others; Board endorses auditor appointment."
+  },
+  "cbie_finindep_q9": {
+   "score": 0.67,
+   "option": "Left to the discretion of the central bank",
+   "basis": "no profit-allocation provision in SCB Law 2020; checked arts. 1-27; art. 2",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "low",
+   "carried_forward": false,
+   "needs_review": true,
+   "note": "Law silent on profit distribution; financially independent bank with Board approving accounts -> read as CB discretion. Untested silence case (H-2 gives no rule); alternative 0.00."
+  },
+  "cbie_finindep_q10": {
+   "score": 0.67,
+   "option": "The decision is left to the discretion of the central bank",
+   "basis": "no reserve-fund provision in SCB Law 2020; checked arts. 1-27",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "low",
+   "carried_forward": false,
+   "needs_review": true,
+   "note": "Law silent on general reserve; same reading as V.9. Untested silence case."
+  },
+  "cbie_finindep_q11": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "no provision in SCB Law 2020 on profit transfers; checked arts. 1-27",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No interim payments provided for; silence read as 'No' (H-2 test case). Alternative 0.00."
+  },
+  "cbie_finindep_q12": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "no provision in SCB Law 2020 on distributable profits; checked arts. 1-27",
+   "quote": "The Bank is a financially and administratively independent legal person which reports to the King.",
+   "url": "https://rulebook.sama.gov.sa/en/node/1296",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No distribution rule at all; silence read as 'No' (H-2 test case). Alternative 0.00."
+  },
+  "cbie_report_q1": {
+   "score": 0.75,
+   "option": "Reports to the executive once a year and submits an annual report to Congress",
+   "basis": "SCB Law art. 25",
+   "quote": "The Bank shall submit to the King a report comprising the latest financial and economic developments in the Kingdom and the external auditors' fiscal year-end report; a copy thereof shall be submitted to the Minister of Finance and shall be published",
+   "url": "https://rulebook.sama.gov.sa/en/node/1325",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Annual report to the King (coded 'legislative' as in I.1) with copy to Minister of Finance (executive); published. If King read as executive -> 0.50."
+  },
+  "cbie_report_q2": {
+   "score": 1.0,
+   "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+   "basis": "SCB Law arts. 18, 25; art. 4",
+   "quote": "The Bank shall submit to the King a report comprising the latest financial and economic developments in the Kingdom and the external auditors' fiscal year-end report; a copy thereof shall be submitted to the Minister of Finance and shall be published",
+   "url": "https://rulebook.sama.gov.sa/en/node/1325",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "External auditors' year-end report published with annual report; auditor independent (art. 18(2)). No explicit IFRS clause; art. 4 refers to best international standards."
+  }
+ },
+ "computed": {
+  "cbie_board": null,
+  "cbie_policy": null,
+  "cbie_obj": null,
+  "cbie_lending": null,
+  "cbie_finindep": null,
+  "cbie_report": null,
+  "cbie_index": null,
+  "cbie_board_ref": null,
+  "cbie_policy_ref": null,
+  "cbie_obj_ref": null,
+  "cbie_lending_ref": null,
+  "cbie_finindep_ref": null,
+  "cbie_report_ref": null,
+  "cbie_index_ref": null
+ }
+}

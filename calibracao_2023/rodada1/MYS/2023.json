@@ -1,0 +1,521 @@
+{
+  "country": "Malaysia",
+  "iso_a3": "MYS",
+  "imf_country_code": 548,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020",
+      "identifier": "Act 701 (as amended by Act A1448 and Act A1616)",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "BNM legislation page",
+        "url": "https://www.bnm.gov.my/legislation",
+        "accessed": "2026-10-29",
+        "result": "HTTP 403 (unreachable); used cbidata.org 2020-10 reprint"
+      },
+      {
+        "source": "AGC Laws of Malaysia portal",
+        "url": "https://lom.agc.gov.my/act-detail.php?language=BI&act=701",
+        "accessed": "2026-10-29",
+        "result": "'Invalid request' (unreachable via curl)"
+      },
+      {
+        "source": "cbidata.org reprint 2020-10",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+        "accessed": "2026-10-29",
+        "result": "read; incorporates Act A1448 and Act A1616 (Currency Act 2020, c.i.f. 1-Oct-2020); no later amendment found by web search"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 15(1)",
+      "quote": "The Governor shall be appointed by the Yang di-Pertuan Agong and the Deputy Governors by the Minister.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor appointed by the Yang di-Pertuan Agong (the King). Codebook option 0.50 lists 'King' literally. Constitutionally the King acts on Cabinet/PM advice (Art. 40), so 0.00/0.25 is the alternative reading."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 15(4)",
+      "quote": "The Governor shall be appointed for a term of five years and the Deputy Governors shall each be appointed for a term of three years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 15(5)",
+      "quote": "The Governor and Deputy Governors shall be eligible for reappointment.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No limit on the number of terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 17(3)",
+      "quote": "The Yang di-Pertuan Agong may terminate the appointment of the Governor or any director appointed under subsection 16(1), and the Minister may terminate the appointment of any Deputy Governor, if he-- (a) becomes of unsound mind or incapable of carrying out his duties; (b) is guilty of serious misconduct",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Grounds are exhaustive: incapacity, serious misconduct, absence, failure to disclose interest (s. 20), disqualification (s. 17(1))."
+    },
+    "cbie_board_q5": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 15(8), 17(1)(a)-(b)",
+      "quote": "shall not occupy any other office or employment whether remunerated or not: Provided that they may if so appointed with the approval of the Minister-- ... (c) become members of any committee or commission referred to in subsection 70(1)",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "General ban on other offices and on being an MP or public officer (s. 17(1)), but Minister may approve membership of government committees/commissions (s. 70(1)) and other listed posts; s. 15(9) also lets any written law confer offices. Alternative reading: 1.00."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 15(2)",
+      "quote": "The Governor and Deputy Governors shall be persons of impeccable reputation with proven experience and recognized knowledge in monetary or financial matters.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 15(1), 16(1)",
+      "quote": "The directors referred to in paragraph 14(3)(c) shall be appointed by the Yang di-Pertuan Agong on the advice of the Minister",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy Governors (board members, s. 14(3)(b)) are appointed by the Minister of Finance; non-executive directors by the King on the Minister's advice. Both are driven by a single minister."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 15(4), 16(6)",
+      "quote": "a director appointed under subsection (1) shall hold office for a term of three years and shall be eligible for reappointment.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy Governors: 3 years (s. 15(4)); directors: 3 years (s. 16(6)); Secretary General to the Treasury, if appointed, sits while in that office (s. 17(2)(a))."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 15(5), 16(6)",
+      "quote": "shall hold office for a term of three years and shall be eligible for reappointment.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No limit on reappointment for Deputy Governors or directors."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 17(3)",
+      "quote": "the Minister may terminate the appointment of any Deputy Governor, if he-- (a) becomes of unsound mind or incapable of carrying out his duties; (b) is guilty of serious misconduct in relation to his duties",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same exhaustive non-policy grounds apply to directors (by the King) and Deputy Governors (by the Minister)."
+    },
+    "cbie_board_q11": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 15(8), 17(1)(b), 17(2)(a)",
+      "quote": "No person shall be appointed or shall remain as Governor, Deputy Governor or other director of the Bank if he-- (a) is or becomes a member of the Senate or House of Representatives ... (b) subject to paragraph (2)(a), is or becomes a public officer",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy Governors: same regime as Governor (ban with Minister-approved exceptions, s. 15(8)). Directors: barred from public office except the Secretary General to the Treasury (s. 17(2)(a)). Mixed; 0.50 chosen."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 15(2), 16(2)(b)",
+      "quote": "the Minister shall have regard to-- (a) that person's probity and standing; (b) that person's knowledge, skill and experience in banking, economics or finance",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy Governors also bound by s. 15(2) (recognized knowledge in monetary or financial matters)."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020 requiring staggered terms; checked ss. 14-18.",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 16(1), 17(2)(a)",
+      "quote": "a director appointed under subsection 16(1) may be the person holding the office of Secretary General to the Treasury",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government representative (Treasury Secretary General) is permitted ('may'), not mandatory. If the author treats the permitted Treasury seat as government participation, alternative is 0.00 (voting director)."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 22(2), 23(1)",
+      "quote": "The monetary policy of the Bank shall be formulated and implemented autonomously by the Bank, without any external influence.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 23(1), 25(2)",
+      "quote": "the \"Monetary Policy Committee\" which shall have the responsibility for formulating the monetary policy and the policies for the conduct of monetary policy operations.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Act does not name the policy rate explicitly; MPC formulates monetary policy and sets terms and conditions of monetary operations (s. 25(2))."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 5(2)(c)",
+      "quote": "(c) to regulate and supervise financial institutions which are subject to the laws enforced by the Bank;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "BNM supervises banks under the Financial Services Act 2013 and Islamic Financial Services Act 2013 (not separately downloaded)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020 giving the Bank a role in approving or opining on the government budget or debt; checked ss. 69-72.",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s. 70(2)(a) general duty to advise Government on economic matters upon request; no budget/debt opinion required. Per H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 0.2,
+      "option": "The executive branch on policy issues, subject to due process and possible protest by the bank",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 72(3)-(8)",
+      "quote": "Acting on the recommendation of the Minister and the statement furnished by the Board, the Cabinet may determine the policy to be adopted by the Bank.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Bank must give effect (s. 72(7)); Board may object in writing, laid before House of Representatives (s. 72(8))."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 5(1), 22(1)",
+      "quote": "the Bank shall pursue a monetary policy which serves the interests of the country with the primary objective of maintaining price stability giving due regard to the developments in the economy.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s. 22(1) makes price stability the primary monetary policy objective, but s. 5(1) sets monetary stability and financial stability as co-equal principal objects. Alternative reading: 0.50."
+    },
+    "cbie_lending_q1": {
+      "score": 0.67,
+      "option": "Advances permitted but with strict limits (e.g., up to 15 percent of government revenue)",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 71(1),(3)",
+      "quote": "shall not at any time exceed twelve and a half per centum of the estimated receipts of the Federation",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Temporary financing for budget revenue deficiencies, capped (together with government securities held) at 12.5% of estimated federal receipts."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 71(3)",
+      "quote": "The aggregate amount of financing extended by the Bank under subsection (1) and securities issued by the Government, purchased by the Bank excluding any such securities acquired in the course of, or held solely for, monetary policy operations, shall not at any time exceed twelve and a half per centum",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Purchases of government securities (no market restriction) are allowed within the 12.5% cap; no primary-market ban."
+    },
+    "cbie_lending_q3": {
+      "score": 0.67,
+      "option": "Specified by the bank charter",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 71(1)-(3)",
+      "quote": "The Board may extend temporary financing to the Government on terms prevailing in the market in respect of temporary deficiencies of budget revenue.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Amount, maturity and rate are fixed in the Act; the Board decides whether to lend. Alternative: 1.00 (Board decides)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 71(1)",
+      "quote": "The Board may extend temporary financing to the Government",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only the (Federal) Government is a borrower under the government-lending article. The Act also allows financing to Bank-owned/jointly Government-owned bodies (s. 48(2)-(4)) and special-purpose funds via financial institutions (s. 49); alternative 0.33/0.00 if these count."
+    },
+    "cbie_lending_q5": {
+      "score": 0.33,
+      "option": "As a percentage of government revenues",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 71(3)",
+      "quote": "twelve and a half per centum of the estimated receipts of the Federation shown in the statement laid before the House of Representatives pursuant to Article 99 of the Federal Constitution",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 0.67,
+      "option": "Within 1 year",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 71(2)",
+      "quote": "shall be repaid as soon as possible and shall in any event be payable not more than three months after the end of the financial year of the Government in which it is extended",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Repayment due within 3 months after the government's financial year-end, i.e. maximum ~15 months for early-year advances; strict reading would give 0.33 (more than 1 year)."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 71(1)",
+      "quote": "extend temporary financing to the Government on terms prevailing in the market",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020 prohibiting primary-market purchases of government securities; s. 71(3) contemplates purchases of government securities; checked ss. 69, 71, 75, 76.",
+      "quote": "securities issued by the Government, purchased by the Bank",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 6",
+      "quote": "The capital of the Bank shall be one hundred million ringgit.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Act states the capital amount and payment of increases (s. 6(2)-(3)) but not how the initial capital is paid (it continued from the 1958 Act, s. 3)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 6(1)",
+      "quote": "The capital of the Bank shall be one hundred million ringgit.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 6(2)",
+      "quote": "The capital may be increased by such amount as the Minister may approve from time to time and the Government shall subscribe and pay the amount of the increase to the Bank.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No duty to maintain capital integrity. s. 49 special-purpose financing funds are permissive, not mandated, so not treated as quasi-fiscal (H-5)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020 for automatic recapitalization on request of the Bank; capital increases need Minister's approval (s. 6(2)).",
+      "quote": "The capital may be increased by such amount as the Minister may approve from time to time",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 6(2)",
+      "quote": "The capital may be increased by such amount as the Minister may approve from time to time and the Government shall subscribe and pay the amount of the increase to the Bank.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Minister = Minister of Finance."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 14(2)(a), 21(3)(b)",
+      "quote": "be responsible for the general administration of the affairs and business of the Bank and the approval of the budget and operating plan of the Bank;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 9, 13(1)(a), 21(4)",
+      "quote": "submit to the Minister a copy of the financial statements of the Bank prepared under section 9 and certified by the Auditor General, and such statements shall then be published in the Gazette",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statements prepared by the Bank and submitted to the Minister for publication; no government approval/adoption step in the Act."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 11",
+      "quote": "The Auditor General shall audit the accounts of the Bank.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 7(2)-(4)",
+      "quote": "(a) such amount as the Minister, on the recommendation of the Board, so determines shall be placed to the credit of the General Reserve Fund; and (b) the remainder shall be paid to the Government",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statute sets the waterfall (provisions, Board reserves, GRF, remainder to Government) but the GRF share above the floors is set by the Minister on Board recommendation; alternative 0.33."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.33,
+      "option": "The decision is made by the central bank in consultation with the government",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 7(4)(a) and provisos",
+      "quote": "such amount as the Minister, on the recommendation of the Board, so determines shall be placed to the credit of the General Reserve Fund",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory floors: 100% of profit to GRF while GRF < capital; at least 30% while GRF < 2x capital. Above that, Minister decides on Board recommendation."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision in Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020 for interim profit payments; profit is determined at the end of each financial year (s. 7(2)).",
+      "quote": "At the end of each financial year, the net profit of the Bank for that year shall be determined",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per H-2 (silence on interim payments read as 'No')."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, s. 7(4)",
+      "quote": "The net profit of the Bank less any unrealized gains and after the transfers under subsection (3) shall be dealt with as follows",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 12(2), 13(1)(b), 13(2), 72(1)",
+      "quote": "The financial statements of the Bank and the report referred to in paragraph (1)(b) shall be laid before the Senate and the House of Representatives",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual Board report to the Minister within 3 months, published and laid before both Houses; Bank must keep Minister informed of policies (s. 72(1)) and send monthly statements (s. 12(2)). Alternative: 0.75."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "Central Bank of Malaysia Act 2009 (Act 701), reprint as at Oct 2020, ss. 10, 11, 13(1)(a)",
+      "quote": "submit to the Minister a copy of the financial statements of the Bank prepared under section 9 and certified by the Auditor General, and such statements shall then be published in the Gazette",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MY_CBLR_2020-10_Central%20Bank%20of%20Malaysia%20Act%202009.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Certified by the Auditor General (public authority). s. 10 lets the Board depart from accounting standards where not appropriate, which could support 0.00."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

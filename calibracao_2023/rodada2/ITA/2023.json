@@ -1,0 +1,515 @@
+{
+  "country": "Italy",
+  "iso_a3": "ITA",
+  "imf_country_code": 136,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Statute of the Bank of Italy (Extraordinary Shareholders' Meeting 31 Mar 2022; DPR 27 Jun 2022; GU 181 of 4 Aug 2022) — cbidata 2022-08 reprint",
+      "identifier": "Statuto della Banca d'Italia (2022)",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "DL 30 Nov 2013 n. 133 conv. L. 29 Jan 2014 n. 5 (art. 4–5, Capital of the Bank of Italy; annex text of D.Lgs. 43/1998)",
+      "identifier": "DL 133/2013",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLA_2014-01_On%20the%20Capital%20of%20Bank%20of%20Italy.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "cbidata.org catalog (country-sources.md ITA): latest entry 2022-08 Statute reprint",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+        "accessed": "2026-10-29",
+        "result": "statute in force in 2023"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "R-G1-1 euro-area block value",
+      "quote": "The appointment of the Governor, his/her reappointment and his/her removal from office ... shall be enacted by means of a decree issued by the President of the Republic",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 18(1): Governor appointed by DPR on PM proposal after Council of Ministers resolution, hearing the Board of Directors (would be 0.00 nationally)."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "R-G1-1 euro-area block value",
+      "quote": "The members of the Governing Board shall have a term of office of six years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 22(2): Governing Board members (incl. Governor) six-year term."
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "R-G1-1 euro-area block value",
+      "quote": "They may be reappointed only once.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 22(2): reappointable only once (would be 0.50 nationally)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "R-G1-1 euro-area block value",
+      "quote": "his/her removal from office in the cases provided for by Article 14(2) of the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 18(1): removal only in the cases of ESCB Statute art. 14(2)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "R-G2-1 euro-area block value",
+      "quote": "Neither the members of the Governing Board nor any employee of the Bank may perform activities in the interest of banks",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 41(1): Governing Board members barred from business/company offices; no explicit government-office ban in the Statute."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G2-1 euro-area block value; no provision in the Statute 2022 on this point (checked full text, Titles I-VII)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute contains no qualification requirement for the Governor by name; art. 16(1) applies to directors."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "R-G2-1 euro-area block value",
+      "quote": "The Board of Directors, acting on a proposal from the Governor, shall appoint the Senior Deputy Governor and the Deputy Governors",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 18(3),(5): Deputy Governors appointed by the Board of Directors on the Governor's proposal, approved by DPR."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "R-G2-1 euro-area block value",
+      "quote": "The members of the Governing Board shall have a term of office of six years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 22(2): six-year term; directors art. 15(2): five years."
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "R-G2-1 euro-area block value",
+      "quote": "They may be reappointed only once.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 22(2): reappointed only once; directors art. 15(2) re-elected not more than twice."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "R-G3-1 euro-area block value",
+      "quote": "remove them from office for the reasons given in Article 14(2) of the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 18(3): Deputy Governors removed for ESCB Statute art. 14(2) reasons."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "R-G3-1 euro-area block value",
+      "quote": "does not hold public offices or positions at central or local government level nor hold positions of a political nature",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 16(2)(c): directors must not hold public offices; art. 41(1)-(2) for Governing Board."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G3-1 euro-area block value",
+      "quote": "Candidates for the position of director shall be selected from among persons with significant experience in business, the professions, university teaching or high-level public management",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 16(1): directors need significant experience in business, professions, academia or public management."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G3-1 euro-area block value; no provision in the Statute 2022 on this point (checked full text, Titles I-VII)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. No standing rotation rule for the Governing Board or Board of Directors in the Statute (regents art. 28(4) only)."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G3-1 euro-area block value",
+      "quote": "The Board of Directors shall consist of the Governor and thirteen directors.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 15(1): Board of Directors = Governor + 13 elected directors; no government member."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "H-4 v2 verdict (Eurosystem = central bank alone) euro-area block value",
+      "quote": "As the central bank of the Italian Republic, the Bank of Italy is an integral part of the European System of Central Banks (ESCB).",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 1(3): Bank pursues ESCB objectives as part of ESCB."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "D.Lgs. 43/1998 art. 3 (as reproduced in DL 133/2013 conv. L. 5/2014 annex); Statute arts. 1(3), 34",
+      "quote": "Successivamente tale determinazione viene effettuata secondo le competenze previste nelle norme del trattato e dello statuto del SEBC.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLA_2014-01_On%20the%20Capital%20of%20Bank%20of%20Italy.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: after euro adoption the interest-rate determination follows Treaty/ESCB competences. Policy rates set within the Eurosystem (central-bank system), counted as the central bank; consistent with euro-area NCB uniformity on non-blocked items."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "R-G4-3; Statute art. 1(4); DL 133/2013 art. 4(1)",
+      "quote": "The Bank of Italy shall be the national competent authority within the framework of the single supervisory mechanism",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Banca d'Italia is the national banking supervisor (SSM NCA); SSM sharing and CICR 'alta vigilanza' ignored per R-G4-3 → 0.00."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "R-G4-5; Statute art. 36 (fiscal agent only); no budget/debt approval role in Statute",
+      "quote": "The Bank of Italy shall act as fiscal agent for the State under special agreements.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Fiscal-agent role is not an active role in budget/debt formulation → 0.00 (R-G4-5, H-2)."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "R-G4-7; Statute art. 1(2); no conflict-resolution/override clause",
+      "quote": "may not seek or accept instructions from other public or private-sector entities",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government directive or override power; bank acts independently on its ESCB objective → 1.00 (R-G4-7, H-2)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "R-G4-11; Statute art. 1(3) (TFEU art. 127(1) objectives)",
+      "quote": "It shall pursue the objectives assigned to the ESCB under Article 127(1) of the Treaty on the Functioning of the European Union",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "TFEU 127(1): price stability primary; support of EU policies does not lower the score (R-G4-11)."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "R-G5-4 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "R-G5-4 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "R-G5-4 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "R-G5-4 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "R-G5-4 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "R-G5-4 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "R-G5-4, R-G5-15 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G5-4 euro-area block value",
+      "quote": "the Bank of Italy may take all the actions and carry out all the operations permitted by the statute of the ESCB",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Prohibition cascade via TFEU art. 123; Statute arts. 34-35 operations only as permitted by ESCB Statute (Chapter IV limits)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G6-1; Statute art. 3(1); DL 133/2013 conv. L. 5/2014 art. 4(2)",
+      "quote": "La Banca d'Italia è autorizzata ad aumentare il proprio capitale mediante utilizzo delle riserve statutarie all'importo di euro 7.500.000.000",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLA_2014-01_On%20the%20Capital%20of%20Bank%20of%20Italy.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BdI authorised to raise its capital to EUR 7.5bn using statutory reserves; shares newly issued at EUR 25,000. Privately held shares: payment (from reserves) is described → 1.00 (R-G6-1 exception satisfied)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 3(1)",
+      "quote": "The capital of the Bank of Italy shall be 7.500.000.000 and shall be divided into 300,000 registered shares the nominal value of which shall be 25,000 each.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Authorised capital quantified (EUR 7.5bn)."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "R-G6-4 euro-area block value; no provision in the Statute 2022 on this point (checked full text, Titles I-VII)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute silent on government capitalisation; art. 38(3) ordinary reserve reconstituted from profits."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G6-4 euro-area block value; no provision in the Statute 2022 on this point (checked full text, Titles I-VII)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. No national automatic-recapitalisation clause in the Statute."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "R-G6-4 euro-area block value; no provision in the Statute 2022 on this point (checked full text, Titles I-VII)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. No treasury-to-bank transfer mechanism in the Statute."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G6-8; Statute art. 19(3)(b)",
+      "quote": "b) approve the annual expenditure budget;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Board of Directors (a bank organ) approves the annual expenditure budget; no government approval → 1.00."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "R-G7-1 euro-area block value",
+      "quote": "shall approve the draft accounts and the report on operations and decide on their presentation for definitive approval to the Shareholders' Meeting",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute arts. 7(1), 37(3): accounts approved by Board of Directors and the (private) Shareholders' Meeting."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "R-G7-1 euro-area block value",
+      "quote": "The accounts shall be audited by an external auditor or auditing firm selected in accordance with Article 27(1) of the statute of the ESCB.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 42(1): external auditor selected under ESCB Statute art. 27(1)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "R-G7-1 euro-area block value",
+      "quote": "The net profit shall be distributed as follows",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 38(2): statutory waterfall (reserves ≤20%, shareholders ≤6% of capital, special reserves ≤20%, State remainder)."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "R-G7-1 euro-area block value",
+      "quote": "a) to ordinary reserves, up to a maximum of 20 per cent of net profit;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute art. 38(2)(a): ordinary reserves up to 20% of net profit; art. 38(3) reconstitution."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "R-G7-11; Statute arts. 7(1), 38 (no interim/estimate-based payments; checked Title V arts. 37-40)",
+      "quote": "The annual ordinary general Shareholders' Meeting shall be held at the Head Office not later than 31 March to approve the annual accounts, the allocation of the net profits",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Profit allocated only on approval of annual accounts; no estimate-based partial payment → 1.00."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "R-G7-12; Statute arts. 37-39 (silence on unrealised gains); no provision in the Statute 2022 on this point (checked full text, Titles I-VII)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No express inclusion of unrealised gains in distributable profit (checked Title V arts. 37-39) → 1.00 (H-2, R-G7-12)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "R-G4-12; Statute art. 40(1)-(2)",
+      "quote": "The Bank of Italy shall submit a report to the Parliament and the Government on its activity as provided for by law.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory report to Parliament and Government plus annual Report by 31 May → 1.00."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "R-G4-14 euro-area block value",
+      "quote": "The external auditor or auditing firm that audits the annual accounts of the Bank in accordance with Article 27 of the statute of the ESCB shall submit its evaluation in a specific report.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IT_CBLR_2022-08_Statuto%20della%20Banca%20d'Italia%20%201936.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Euro-area block value (ITA, founder, 1998); national text not coded. Statute arts. 37(4), 42: external auditor under ESCB Statute art. 27."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

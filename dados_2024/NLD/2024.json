@@ -1,0 +1,557 @@
+{
+  "country": "Netherlands",
+  "iso_a3": "NLD",
+  "imf_country_code": 138,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Bankwet 1998",
+      "identifier": "BWBR0009508",
+      "consolidated_url": "https://wetten.overheid.nl/BWBR0009508/2025-01-01",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Wijzigingswet financiële markten 2024 (Wet van 17 juli 2024), art. VIII",
+      "identifier": "Stb. 2024, 241",
+      "consolidated_url": "https://zoek.officielebekendmakingen.nl/stb-2024-241.html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": true,
+    "enacted_on": "2024-07-17",
+    "in_force_on": "2025-01-01",
+    "sources_checked": [
+      {
+        "source": "wetten.overheid.nl — Bankwet 1998 version history (wijzigingenoverzicht)",
+        "url": "https://wetten.overheid.nl/BWBR0009508/2026-09-22/0/informatie",
+        "accessed": "2026-10-29",
+        "result": "One 2024 amending act: Stb. 2024, 241 (Wijzigingswet financiële markten 2024, signed 17-07-2024, Kamerstuk 36442), in force 01-01-2025 (Stb. 2024, 246). Next amendments are 2026 (Stb. 2026, 60/182/219). Note: country-sources.md URL BWBR0009572 is wrong (it is an oath-form regulation); correct ID is BWBR0009508."
+      },
+      {
+        "source": "Staatsblad 2024, 241 — art. VIII text",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2024-241.html",
+        "accessed": "2026-10-29",
+        "result": "Art. VIII inserts art. 12c Bankwet 1998: internal procedure for the directie's decision on 'failing or likely to fail' assessments under Wft part 3A (resolution). Touches none of the 42 CBIE items."
+      },
+      {
+        "source": "Staatsblad 2024, 246 — inwerkingtredingsbesluit",
+        "url": "https://zoek.officielebekendmakingen.nl/stb-2024-246.html",
+        "accessed": "2026-10-29",
+        "result": "Wijzigingswet financiële markten 2024 in force 01-01-2025 (except listed Wft parts); art. VIII therefore in force 01-01-2025."
+      },
+      {
+        "source": "ECB opinions on Dutch draft legislation (web search; EUR-Lex opinions index redirect not followed)",
+        "url": "https://eur-lex.europa.eu/browse/institutions/bank.html?locale=en",
+        "accessed": "2026-10-29",
+        "result": "No CON/2024 opinion on the Bankwet 1998 found; nearest are CON/2023/45 (bank levy) and CON/2020/6 (DNB governance). Not exhaustive."
+      },
+      {
+        "source": "IMF 2024 Article IV — Kingdom of the Netherlands (press release PR24/106, CR 2024/086)",
+        "url": "https://www.imf.org/en/news/articles/2024/04/05/pr24106-netherlands-imf-executive-board-concludes-2024-article-iv-consultation",
+        "accessed": "2026-10-29",
+        "result": "No mention of central bank law changes."
+      },
+      {
+        "source": "Web search (Dutch): 'wijziging Bankwet 1998 2024 De Nederlandsche Bank'",
+        "url": "https://zoek.officielebekendmakingen.nl/dossier/36442",
+        "accessed": "2026-10-29",
+        "result": "Only 2026 bills (36885 capital requirements; 36846 mortgage-market reporting) and older 2021 bill surfaced; no other 2024 Bankwet change."
+      },
+      {
+        "source": "cbidata.org legislations list",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "5 Netherlands entries (latest 2008 constitution); no 2024 entry."
+      },
+      {
+        "source": "DNB annual report 2024 legal developments",
+        "url": "https://www.dnb.nl/en/publications/",
+        "accessed": "2026-10-29",
+        "result": "Not checked: web-search quota exhausted during run; covered indirectly by the official amendment history above."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (NLD 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024 amendment (Stb. 2024, 241 art. VIII → new art. 12c, resolution FOLTF decision procedure) does not touch this item; carried forward."
+    }
+  },
+  "computed": {
+    "cbie_board": 0.94,
+    "cbie_policy": 0.6,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.8333,
+    "cbie_report": 1.0,
+    "cbie_index": 0.8956,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

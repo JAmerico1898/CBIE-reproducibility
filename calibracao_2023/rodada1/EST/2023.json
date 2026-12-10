@@ -1,0 +1,527 @@
+{
+  "country": "Estonia",
+  "iso_a3": "EST",
+  "imf_country_code": 939,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Eesti Panga seadus (Eesti Pank Act), consolidated text RT I, 01.03.2023, 3 — in force 11.03.2023–30.09.2026 (version in force throughout the rest of 2023; previous version 01.07.2022–10.03.2023)",
+      "identifier": "Riigi Teataja akt 101032023045 (grupiId 159205)",
+      "consolidated_url": "https://www.riigiteataja.ee/akt/101032023045",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Statute of Eesti Pank (Supervisory Board decision 3-1 of 28.04.2015), English reprint — cbidata.org copy",
+      "identifier": "cbidata EE_CBSR_2015-04",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/EE_CBSR_2015-04_Statute%20of%20Eesti%20Pank%202007.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Republic of Estonia (English, cbidata.org copy) — §§65, 78, 111-112",
+      "identifier": "cbidata EE_Constitution_2007",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/EE_Constitution_2007_The%20Constitution%20of%20the%20Republic%20of%20Estonia.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Riigi Teataja public API metadata for akt 101032023045 and current version 130062026013 (amendment list)",
+        "url": "https://www.riigiteataja.ee/public-api/api/v1/akt/130062026013/blob-html",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text. Amendments: RT I, 01.03.2023, 3 (passed 08.02.2023, in force 11.03.2023; payment systems §19^1, §24^2 only); next amendment RT I, 30.06.2026, 1 (in force 01.10.2026)"
+      },
+      {
+        "source": "Riigi Teataja English consolidated XML 521062022003 (01.07.2022–10.03.2023)",
+        "url": "https://www.riigiteataja.ee/en/tolge/xml/521062022003",
+        "accessed": "2026-10-29",
+        "result": "used only to confirm amendment history; country-sources.md link 510122013003 is stale (points to an excise act)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.75,
+      "option": "A council of the central bank board, executive branch, and legislative branch",
+      "basis": "Eesti Pank Act §10(1), §9(2) p.2; Constitution §78 p.12",
+      "quote": "Eesti Panga presidendi nimetab seitsmeks aastaks ametisse Vabariigi President Eesti Panga Nõukogu ettepanekul.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governor (President of Eesti Pank) is appointed for seven years by the President of the Republic on the proposal of the Supervisory Board of Eesti Pank (whose members are appointed by the Riigikogu). Mix of CB board (proposal) and head of state (appointment); 1.00 (CB board) considered since the head of state's role is formal; 0.75 chosen as the head of state is outside the bank."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Eesti Pank Act §10(1)",
+      "quote": "Eesti Panga presidendi nimetab seitsmeks aastaks ametisse Vabariigi President Eesti Panga Nõukogu ettepanekul.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governor appointed for seven years."
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Eesti Pank Act §10(1), 2nd sentence",
+      "quote": "Eesti Panga presidenti ei või nimetada ametisse rohkem kui üheks järjestikuseks ametiajaks.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the governor may not be appointed for more than one consecutive term. Consecutive reappointment barred; non-consecutive not excluded. Read as 'No' (1.00); 0.50 not applicable (it describes a two-consecutive-term limit)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Eesti Pank Act §12(4) (cross-reference to ESCB/ECB Statute art. 14.2)",
+      "quote": "(4) Eesti Panga presidendi ja asepresidendi võib tagasi kutsuda ainult Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirja artiklis 14.2 sätestatud alustel.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the governor and deputy governors may be removed only on the grounds of art. 14.2 ESCB Statute (no longer fulfils conditions / serious misconduct). National law cross-refers explicitly (H-4)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Eesti Pank Act §10(3)",
+      "quote": "Nad ei või olla muus ametis, teenistuses või osalised tegevuses, mis oma olemuselt piirab või võib piirata Eesti Panga iseseisvust",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governor and deputy governors may not hold another office, employment or activity which by its nature restricts or may restrict the independence of Eesti Pank. Not a blanket ban on all offices, but bars offices compromising independence (government office); also §8(3) bars Government members from the Supervisory Board. Coded 'prohibited'."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §10(2)",
+      "quote": "Eesti Panga president peab olema Eesti kodanik, kellel on kõrgharidus.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governor must be an Estonian citizen with higher education."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "Eesti Pank Act §10(2^1), §9(2) p.4",
+      "quote": "Eesti Panga asepresidendid nimetab viieks aastaks ametisse Eesti Panga Nõukogu Eesti Panga presidendi ettepanekul.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: deputy governors appointed for five years by the Supervisory Board on the governor's proposal. 'Rest of the board' read as the Executive Board (juhatus = governor + deputy governors, §13(1)). Alternative: Supervisory Board (Nõukogu), appointed by the Riigikogu (§8(1)) -> 0.50."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Eesti Pank Act §10(2^1)",
+      "quote": "Eesti Panga asepresidendid nimetab viieks aastaks ametisse Eesti Panga Nõukogu Eesti Panga presidendi ettepanekul.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: deputy governors' term five years (Executive Board reading). Supervisory Board chair also five years (§7(1))."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision limiting reappointment of deputy governors in Eesti Pank Act §10 (checked §§10, 13); limit in §10(1) applies to the governor only",
+      "quote": "",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence: reappointment of deputy governors not excluded -> 'Yes' per hypothesis H-2. (Supervisory Board members: max two consecutive terms, §8(9) -> 0.50 under the alternative reading.)"
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Eesti Pank Act §12(4)",
+      "quote": "(4) Eesti Panga presidendi ja asepresidendi võib tagasi kutsuda ainult Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirja artiklis 14.2 sätestatud alustel.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: deputy governors removable only on art. 14.2 ESCB Statute grounds."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Eesti Pank Act §10(3)",
+      "quote": "Nad ei või olla muus ametis, teenistuses või osalised tegevuses, mis oma olemuselt piirab või võib piirata Eesti Panga iseseisvust",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: same incompatibility rule covers deputy governors (see I.5)."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §10(2)",
+      "quote": "Eesti Panga asepresident peab olema Eesti kodanik ja omama kõrgharidust.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a deputy governor must be an Estonian citizen with higher education."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for staggered terms in Eesti Pank Act (checked §§7, 8, 10, 39, 40) or Statute of Eesti Pank (§§6-11)",
+      "quote": "",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §13(1); §9(5); §8(3)",
+      "quote": "Eesti Vabariigi valdkonna eest vastutav minister võib nõukogu istungitest osa võtta, arvestades Euroopa Liidu toimimise lepingu artiklis 130 sätestatut.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the minister responsible for the area MAY attend Supervisory Board meetings (with regard to art. 130 TFEU). Executive Board = governor + deputy governors only; Government members may not sit on the Supervisory Board (§8(3)). Attendance optional, not mandatory, and without vote -> 1.00; 0.50 possible if the author reads the minister's right to attend as participation without vote."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Eesti Pank Act §2(2) p.1; §3(1), (1^1)",
+      "quote": "Euroopa Keskpankade Süsteemi ülesannete täitmisel võivad Eesti Pank ja tema juhtimisorganite liikmed taotleda ja saada täitmiseks juhiseid vaid Euroopa Keskpangalt.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in ESCB tasks Eesti Pank and its bodies may seek/take instructions only from the ECB; §2(2)1 contributes to formulation of euro-area monetary policy; §3(1) independent of other state bodies, not subordinate to Government. Government has no role -> 'central bank alone' (Eurosystem)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §2(2) p.1; §14",
+      "quote": "Euroopa Ühenduse rahapoliitika kujundamisele kaasaaitamine ning Euroopa Keskpanga nõukogu poolt määratletud rahapoliitika elluviimine",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: task to contribute to formulating and to implement the monetary policy defined by the ECB Governing Council. Policy rates set within the Eurosystem, no government role -> Yes."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "Eesti Pank Act §4^1(1)-(2); §9(2) p.4; §2(2) p.3",
+      "quote": "Eesti Panga juures asuva asutusena tegutseb seaduse alusel loodud Finantsinspektsioon.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Financial Supervision Authority operates as an agency AT Eesti Pank with autonomous competence in financial supervision (§4^1(2)); Eesti Pank's Supervisory Board appoints FSA board members (§9(2)4); Eesti Pank does macroprudential supervision (§2(2)3, §24^1). Shared/at-the-bank arrangement -> 0.50."
+    },
+    "cbie_policy_q4": {
+      "score": 0.5,
+      "option": "Legally required to provide opinion on technical aspects",
+      "basis": "Eesti Pank Act §4(2); §4^2",
+      "quote": "Vabariigi Valitsus ei langeta olulisi majanduspoliitilisi otsuseid ilma Eesti Panga seisukohta ära kuulamata.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Eesti Pank advises Government on economic policy; Government does not take important economic policy decisions without hearing Eesti Pank's opinion. Fiscal Council housed at Eesti Pank assesses fiscal forecasts and budget rules (§4^2). No approval power over budget/debt -> 0.50."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Eesti Pank Act §3(1); §2(1); Constitution §112",
+      "quote": "Eesti Pank tegutseb muudest riigiasutustest sõltumatult. Ta annab oma tegevusest aru Riigikogule, ei allu Vabariigi Valitsusele ega ühelegi teisele täidesaatvale riigivõimuasutusele ega kolmandatele isikutele.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Eesti Pank acts independently of other state bodies, reports to the Riigikogu, is not subordinate to the Government. No override/conflict procedure for Government; objective (price stability) clearly defined in §2(1)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Eesti Pank Act §2(1)",
+      "quote": "Eesti Panga esmane eesmärk on hindade stabiilsuse säilitamine. Kooskõlas Euroopa Liidu toimimise lepinguga toetab Eesti Pank ka muude majanduspoliitiliste eesmärkide saavutamist.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: primary objective is maintaining price stability; without prejudice (in line with TFEU) supports other economic policy objectives."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123; §16 repealed 01.01.2011",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National §16 'Krediteerimise keeld' (lending prohibition) repealed from 01.01.2011 (euro adoption); prohibition now rests on TFEU art. 123, applicable via the general cross-reference in §1(3). Per hypothesis H-4 (TFEU used only where national law delegates) a strict reading could give the 'silent' option; coded on the TFEU prohibition because §1(3) makes TFEU part of the bank's legal basis."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "TFEU art. 123 prohibits credit facilities and direct purchase of debt instruments from public bodies. Secondary-market purchases are not prohibited by the Treaty (0.75/0.50 possible readings); coded 'Not allowed' as for other euro-area NCBs relying on art. 123. National §16 'Krediteerimise keeld' (lending prohibition) repealed from 01.01.2011 (euro adoption); prohibition now rests on TFEU art. 123, applicable via the general cross-reference in §1(3). Per hypothesis H-4 (TFEU used only where national law delegates) a strict reading could give the 'silent' option; coded on the TFEU prohibition because §1(3) makes TFEU part of the bank's legal basis."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123; §14 p.1",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to government prohibited (see IV.1); sub-question on terms of advances coded at the top option on the assumption that the author scores conditions of a prohibited facility as maximally restrictive — hypothesis, not yet in conventions.md."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "TFEU art. 123 prohibition covers central government, regional/local authorities and public undertakings alike. Advances to government prohibited (see IV.1); sub-question on terms of advances coded at the top option on the assumption that the author scores conditions of a prohibited facility as maximally restrictive — hypothesis, not yet in conventions.md."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to government prohibited (see IV.1); sub-question on terms of advances coded at the top option on the assumption that the author scores conditions of a prohibited facility as maximally restrictive — hypothesis, not yet in conventions.md."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to government prohibited (see IV.1); sub-question on terms of advances coded at the top option on the assumption that the author scores conditions of a prohibited facility as maximally restrictive — hypothesis, not yet in conventions.md."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances to government prohibited (see IV.1); sub-question on terms of advances coded at the top option on the assumption that the author scores conditions of a prohibited facility as maximally restrictive — hypothesis, not yet in conventions.md. No 0.75/0.25 used (H-Q7 unconfirmed)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §1(3) + TFEU art. 123",
+      "quote": "Eesti Pank juhindub oma tegevuses Eesti Vabariigi põhiseadusest, ... Euroopa Liidu toimimise lepingust, Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirjast",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "TFEU art. 123(1) prohibits direct purchase from public bodies of their debt instruments by NCBs. National §16 'Krediteerimise keeld' (lending prohibition) repealed from 01.01.2011 (euro adoption); prohibition now rests on TFEU art. 123, applicable via the general cross-reference in §1(3). Per hypothesis H-4 (TFEU used only where national law delegates) a strict reading could give the 'silent' option; coded on the TFEU prohibition because §1(3) makes TFEU part of the bank's legal basis."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on payment of initial capital in Eesti Pank Act (checked §§25-27, 30) or Statute of Eesti Pank (§§15-18)",
+      "quote": "",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence: §25(2) fixes the size of capital; §30(2) allocates >=25% of profit to capital up to an amount set by the Riigikogu, but no provision on payment of initial capital -> 'No' per H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §25(2)",
+      "quote": "Eesti Panga põhikapitali suurus on 100 000 000 eurot.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: share capital of Eesti Pank is EUR 100,000,000."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "Eesti Pank Act §3(2); §30(6); §26(2)",
+      "quote": "Eesti Pank ei vastuta riigi varaliste kohustiste eest ja riik ei vastuta Eesti Panga varaliste kohustiste eest.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Eesti Pank is not liable for state obligations and the state is not liable for Eesti Pank's obligations. Losses covered from reserve capital, then share capital with Riigikogu permission (§30(6)); no government capitalisation provision; no quasi-fiscal mandate. 0.67 not supported by text."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalisation in Eesti Pank Act (checked §§3, 25-27, 30) or Statute (§§15-18)",
+      "quote": "",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' (H-2)."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "Eesti Pank Act §1(4); §25(2); §27(2); §30(2),(6)",
+      "quote": "Eesti Panga õiguslikku seisundit võib muuta ainult Eesti Panga seaduse muutmise seaduse kaudu.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "low",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: legal status may be changed only by an act amending the Eesti Pank Act. Capital fixed by law; capital-related decisions lie with the Riigikogu (§27(2), §30(2),(6)). No explicit treasury-transfer provision; inference that any capital transfer needs legislature."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §11(1) p.7; Statute of Eesti Pank §19(1),(4)",
+      "quote": "Eesti Panga presidendi ainupädevusse kuulub: ... 7) Eesti Panga eelarve kinnitamine.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: approval of the budget is the exclusive competence of the Governor; Supervisory Board only gives an opinion (Statute §19(4)) and supervises execution (§9(2)6)."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Eesti Pank Act §9(2) p.8; §31(3)",
+      "quote": "Aastaaruande kinnitab Eesti Panga Nõukogu, kes seejärel esitab selle koos vandeaudiitori aruandega Riigikogule.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the annual report is approved by the Supervisory Board, which then submits it with the auditor's report to the Riigikogu (submission, not approval)."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Eesti Pank Act §31(1); Statute of Eesti Pank §20(1)",
+      "quote": "Eesti Panga Nõukogu nimetab Euroopa Keskpanga nõukogu soovitatud ja Euroopa Liidu Nõukogu heakskiidetud sõltumatud audiitorid",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Supervisory Board appoints independent auditors recommended by the ECB and approved by the EU Council; 'by Riigikogu decision, activity may be audited additionally'. Note: National Audit Office Act §7(1)1 (version 2014-15 read; 2023 text not verified) lists Eesti Pank among entities under NAO economic control -> 0.00 if the author codes laws other than the CB Act (H-3 suggests not)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Eesti Pank Act §30(2)-(5)",
+      "quote": "Käesoleva paragrahvi 2., 3. ja 4. lõikes märgitud eraldiste tegemisest ülejääv kasum kantakse riigieelarvesse.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: >=25% of profit to share capital, >=25% to reserve capital, optional allocations to funds; remainder transferred to state budget."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Eesti Pank Act §30(3); Statute §15(1)",
+      "quote": "Vähemalt 25% aastakasumist suunatakse Eesti Panga Nõukogu otsusel reservkapitali täiendamiseks.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: at least 25% of annual profit goes to reserve capital by Supervisory Board decision. Statutory floor with bank discretion above it; 0.67 (CB discretion) is the alternative."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim profit payments in Eesti Pank Act (checked §§28, 30) — profit distributed from annual profit",
+      "quote": "",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "§30 allocates 'aastakasum' (annual profit) after year-end (§28 financial year = calendar year); no interim distribution provided -> 'No' (H-2 test)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No explicit provision on unrealised gains in Eesti Pank Act; §31(2) annual report per rules under ESCB Statute art. 26.4",
+      "quote": "Eesti Panga aastaaruanne koostatakse vastavalt Euroopa Keskpankade Süsteemi ja Euroopa Keskpanga põhikirja artikli 26.4 alusel kehtestatud eeskirjadele.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: annual report prepared under the rules set under art. 26.4 ESCB Statute (ECB accounting guideline, under which unrealised gains are not recognised as income). Silence-based alternative 0.00."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Eesti Pank Act §3(1); §11(2); §31(3); Constitution §112",
+      "quote": "Riigikogu kuulab ära Eesti Panga presidendi ettekande Eesti Panga aastaaruande kohta.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Riigikogu hears the governor's report on the annual report; the governor reports to the Riigikogu and answers interpellations (§11(2)); bank reports to the Riigikogu (Constitution §112). No reporting to the executive; highest-accountability option chosen as annual reporting to parliament is mandatory. 0.75 alternative."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Eesti Pank Act §31(1),(3),(4)",
+      "quote": "Aastaaruanne avaldatakse Riigi Teatajas ja Eesti Panga Aastaraamatus.",
+      "url": "https://www.riigiteataja.ee/akt/101032023045",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: annual report, certified by independent auditors (§31(1)), is published in Riigi Teataja and the Eesti Pank Yearbook."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

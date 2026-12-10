@@ -1,0 +1,545 @@
+{
+  "country": "Luxembourg",
+  "iso_a3": "LUX",
+  "imf_country_code": 137,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Loi du 23 décembre 1998 relative au statut monétaire et à la Banque centrale du Luxembourg (version consolidée au 30 juillet 2021)",
+      "identifier": "Mémorial A n° 112 du 24.12.1998; last amended by loi du 21 juillet 2021 (doc. parl. 7464)",
+      "consolidated_url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "BCL legal framework - Loi organique page (list of amending laws)",
+        "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/index.html",
+        "accessed": "2026-10-29",
+        "result": "no change: last amending law listed is loi du 21 juillet 2021 (faux monnayage, doc. parl. 7464); consolidated version dated 30 July 2021"
+      },
+      {
+        "source": "Legilux ELI page of the 1998 law",
+        "url": "https://legilux.public.lu/eli/etat/leg/loi/1998/12/23/n12/jo",
+        "accessed": "2026-10-29",
+        "result": "page returned JS shell only (no amendment history readable); no 2024 amending act found via web search of legilux"
+      },
+      {
+        "source": "ECB opinions on Luxembourg draft legislation (BCL page) + web search CON/2024 Luxembourg",
+        "url": "https://www.bcl.lu/en/Legal-Framework/documents_european/avis_bce/index.html",
+        "accessed": "2026-10-29",
+        "result": "no change: no CON/2024 opinion on the BCL organic law; only ECB letter SEC/GovC/X/24/279 (2 Sep 2024) on bill transposing Dir. 2024/1174 (amends 1993 financial sector law, 2015 resolution law, 2021 covered bonds law; not the 1998 BCL law)"
+      },
+      {
+        "source": "IMF 2024 Article IV consultation, Luxembourg (CR 24/155)",
+        "url": "https://www.imf.org/en/publications/cr/issues/2024/06/07/luxembourg-2024-article-iv-consultation-press-release-and-staff-report-and-statement-by-the-549930",
+        "accessed": "2026-10-29",
+        "result": "no mention of central bank law changes"
+      },
+      {
+        "source": "BCL Rapport annuel 2024, section 1.8.2 Législation nationale (adoptée / projets de loi)",
+        "url": "https://www.bcl.lu/fr/publications/rapports_annuels/2024/237022_BCL_RAPPORT_ANNUEL_2024_FR_PART1.pdf",
+        "accessed": "2026-10-29",
+        "result": "no change: 2024 laws adopted are loi du 1er juillet 2024 (DORA) and loi du 15 juillet 2024 (crédits non performants), neither amends the 1998 BCL law; bills 8307, 8476, 8460 do not amend it either"
+      },
+      {
+        "source": "Web search EN/FR ('loi 2024 modifiant loi du 23 décembre 1998 statut monétaire BCL'; 'BCL act amendment 2024')",
+        "url": "https://www.google.com/search?q=loi+2024+modifiant+loi+du+23+d%C3%A9cembre+1998+statut+mon%C3%A9taire+Banque+centrale+du+Luxembourg",
+        "accessed": "2026-10-29",
+        "result": "no change: only 2021 consolidated text and older amendments found"
+      },
+      {
+        "source": "cbidata.org legislations list (JSON)",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: 17 Luxembourg entries, latest 2021-07 reprint; no 2024 entry"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (LUX 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment to the 1998 BCL law found; 2023 value carried forward."
+    }
+  },
+  "computed": {
+    "cbie_board": 0.94,
+    "cbie_policy": 0.7,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.8333,
+    "cbie_report": 1.0,
+    "cbie_index": 0.9122,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

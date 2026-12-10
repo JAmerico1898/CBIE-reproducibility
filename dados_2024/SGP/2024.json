@@ -1,0 +1,551 @@
+{
+  "country": "Singapore",
+  "iso_a3": "SGP",
+  "imf_country_code": 576,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Monetary Authority of Singapore Act 1970 (2020 Revised Edition, current version as at 30 Aug 2024)",
+      "identifier": "MASA1970",
+      "consolidated_url": "https://sso.agc.gov.sg/Act/MASA1970",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Financial Institutions (Miscellaneous Amendments) Act 2024 (No. 12 of 2024), Part 7 s.110",
+      "identifier": "Act 12 of 2024",
+      "consolidated_url": "https://sso.agc.gov.sg/Acts-Supp/12-2024/Published/20240401?DocDate=20240401",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": true,
+    "enacted_on": "2024-03-22",
+    "in_force_on": "2024-08-30",
+    "sources_checked": [
+      {
+        "source": "SSO consolidated MAS Act 1970 – version timeline and legislative history",
+        "url": "https://sso.agc.gov.sg/Act/MASA1970?WholeDoc=1",
+        "accessed": "2026-10-29",
+        "result": "Two 2024 versions: 10 May 2024 (Act 18 of 2022, FSMA 2022 commencement) and 30 Aug 2024 (Act 12 of 2024). No later version up to 30 Oct 2026."
+      },
+      {
+        "source": "SSO text diff: version 28 Apr 2023 vs 10 May 2024",
+        "url": "https://sso.agc.gov.sg/Act/MASA1970/Historical/20240510?DocDate=20240401&ValidDate=20240510",
+        "accessed": "2026-10-29",
+        "result": "FSMA 2022 (Act 18 of 2022, enacted 2022) repealed Parts 4A/4B (control of FIs, resolution) and updated cross-reference in s.23(7A) (loans to resolution-fund trustee). Enacted 2022, not a 2024 reform under H-1; touches no coded item."
+      },
+      {
+        "source": "SSO text diff: version 10 May 2024 vs 30 Aug 2024 + Act 12 of 2024 Acts Supplement",
+        "url": "https://sso.agc.gov.sg/Acts-Supp/12-2024/Published/20240401?DocDate=20240401&WholeDoc=1",
+        "accessed": "2026-10-29",
+        "result": "Amendment found: FIMA Act 2024 Part 7 s.110 amends only MAS Act s.12 (board must meet at least once each calendar quarter instead of once in 3 months; new s.12(4)). Passed 7 Mar 2024, assented 22 Mar 2024, in force 30 Aug 2024. No CBIE question covers board-meeting frequency -> no cell re-coded."
+      },
+      {
+        "source": "ECB Opinions / Convergence Report",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "not applicable (non-EU)"
+      },
+      {
+        "source": "IMF 2024 Article IV consultation (Country Report 24/255) and press releases",
+        "url": "https://www.imf.org/en/Publications/CR/Issues/2024/07/30/Singapore-2024-Article-IV-Consultation-Press-Release-Staff-Report-and-Statement-by-the-552788",
+        "accessed": "2026-10-29",
+        "result": "no mention of MAS Act changes affecting governance/independence (signal only)"
+      },
+      {
+        "source": "MAS annual report / web search 'Monetary Authority of Singapore Act amendment 2024'",
+        "url": "https://sg.rajahtannasia.com/viewpoints/bill-enhancing-mas-investigative-supervisory-and-inspection-powers-passed/",
+        "accessed": "2026-10-29",
+        "result": "only FIMA Act 2024 found (consequential MAS Act amendment, s.12); no other MAS Act amending act in 2024"
+      },
+      {
+        "source": "cbidata.org legislations_list.json",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no 2024 entry for Singapore (latest: 2023-04 reprint)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q2": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_board_q14": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_obj": {
+      "score": 0.5,
+      "option": "Price stability plus other goals including financial stability of the financial system that may conflict with the former, without priority",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q1": {
+      "score": 0.0,
+      "option": "No legal limits on lending",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q2": {
+      "score": 0.0,
+      "option": "In the primary market without limits",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q7": {
+      "score": 0.25,
+      "option": "(data-observed value, not printed in codebook — see codebook.md data note)",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "carried forward from benchmark-2023.csv (SGP 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "2024: MAS Act amended only in s.12 (board meeting frequency) by Act 12 of 2024; article not covered by this question -> carried forward (conventions H-1 v2: re-code only when the item's own article is amended)."
+    }
+  },
+  "computed": {
+    "cbie_board": 0.1186,
+    "cbie_policy": 0.6,
+    "cbie_obj": 0.5,
+    "cbie_lending": 0.4062,
+    "cbie_finindep": 0.7642,
+    "cbie_report": 0.875,
+    "cbie_index": 0.544,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

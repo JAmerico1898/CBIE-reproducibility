@@ -1,0 +1,515 @@
+{
+  "country": "Netherlands",
+  "iso_a3": "NLD",
+  "imf_country_code": 138,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Bankwet 1998 (consolidated, geldend 01-07-2023 t/m 31-12-2024; BWBR0009508)",
+      "identifier": "Stb. 1998, 200; last amended in 2023 by Stb. 2023, 57",
+      "consolidated_url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Statuten van De Nederlandsche Bank N.V. (versie 1 juli 2023)",
+      "identifier": "DNB statutes in force 1 July 2023 (replacing statutes of 16 January 2015)",
+      "consolidated_url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "wetten.overheid.nl Bankwet 1998 version history and diff 04-11-2022 vs 01-07-2023 versions",
+        "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01/0/informatie",
+        "accessed": "2026-10-29",
+        "result": "2023 version (in force 1 Jul 2023, Stb. 2023, 57, enacted 7 Dec 2022): new art. 9h (Financial Stability Committee), supervisory-board reappointment per statutes, CCP-resolution wording; no change to directie appointment/term/dismissal, objectives, lending or profit articles."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Bankwet 1998 art. 12(2) (= Statuten DNB 2023 art. 6(7)): appointment by royal decree (koninklijk besluit) from a recommendation list drawn up by the supervisory board (raad van commissarissen).",
+      "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: President and directors are appointed by Royal Decree for seven years. Codebook lists 'King' under the 0.50 option; a royal decree in NL is countersigned by the minister, so 0.25 (executive collectively) is the alternative reading. Supervisory-board recommendation list does not involve the legislature, so 0.75 not used."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Bankwet 1998 art. 12(2): seven-year term.",
+      "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointed for a period of seven years."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Bankwet 1998 art. 12(2): reappointment in the same function possible once.",
+      "quote": "Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: reappointment to the same function may occur once (max two terms)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Bankwet 1998 art. 12(4): dismissal only if no longer fulfilling requirements or serious misconduct.",
+      "quote": "De president en de directeuren kunnen slechts indien zij niet meer voldoen aan de eisen voor de uitoefening van hun functie of indien zij op ernstige wijze zijn tekortgeschoten bij koninklijk besluit worden geschorst of uit hun functie worden ontheven.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: may be suspended or dismissed by Royal Decree only if they no longer meet the requirements for office or have seriously failed."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision in Bankwet 1998 (checked arts. 12-15) prohibiting other government offices; Statuten DNB 2023 art. 26 only requires internal incompatibility rules drawn up by the bank.",
+      "quote": "",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence -> 'no' option). Statuten art. 26: supervisory board ensures members are bound by rules against incompatible functions (internal rules, not a legal prohibition)."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bankwet 1998 art. 12(3)-(4): supervisory board draws up a job profile (functieprofiel) before each appointment; dismissal if no longer fulfilling 'de eisen' of the function. Statuten art. 6(6): profile for the directie, approved by the Minister.",
+      "quote": "Voorafgaand aan het opmaken van de aanbevelingslijst stelt de raad van commissarissen, de directie gehoord, een functieprofiel op.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: before drawing up the recommendation list the supervisory board sets a job profile. Requirements exist but their content is set in the profile, not the act."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Bankwet 1998 art. 12(2): directors (members of the governing board 'directie') appointed by royal decree like the President.",
+      "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board = directie (president + 3-5 directors). Same reading as I.1; alternative 0.25."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Bankwet 1998 art. 12(2): seven-year term for directors.",
+      "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: seven years."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Bankwet 1998 art. 12(2): reappointment once.",
+      "quote": "Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Bankwet 1998 art. 12(4) applies to president and directors.",
+      "quote": "De president en de directeuren kunnen slechts indien zij niet meer voldoen aan de eisen voor de uitoefening van hun functie of indien zij op ernstige wijze zijn tekortgeschoten bij koninklijk besluit worden geschorst of uit hun functie worden ontheven.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "No provision in Bankwet 1998 (checked arts. 12-15); Statuten art. 26 internal incompatibility rules only.",
+      "quote": "",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bankwet 1998 art. 12(3)-(4) job profile and 'eisen'; Statuten art. 6(6) profielschets for the directie.",
+      "quote": "Er is een profielschets voor de directie. De profielschets wordt opgesteld door de raad van commissarissen, de directie gehoord, en behoeft de instemming van de Minister.",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: there is a profile for the board, drawn up by the supervisory board and approved by the Minister."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in Bankwet 1998 or Statuten requiring staggered terms for the directie (checked Bankwet art. 12; Statuten arts. 6, 11). Statuten art. 11(10) publishes a retirement rota only for the supervisory board.",
+      "quote": "",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2. Transitional staggering (Bankwet arts. 29-30) applied only to the initial supervisory board and bankraad in 1998."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bankwet 1998 art. 12(1): directie composed of president and 3-5 directors appointed under art. 12(2); no government member. Government-appointed member sits only on the supervisory board (art. 13(2)); treasurer-general attends the advisory bankraad (art. 15(4)).",
+      "quote": "De directie bestaat uit een president en ten minste drie en ten hoogste vijf directeuren.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the board consists of a president and 3-5 directors. If the supervisory board (one voting member appointed by government) were treated as 'the board', 0.00 would apply; the bankraad has a non-voting treasury attendee (0.50)."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Bankwet 1998 art. 3(1)(a), 3(3): Bank contributes within the ESCB to determining and implementing monetary policy and may take instructions only from the ECB.",
+      "quote": "Ter uitvoering van het Verdrag is het de Bank toegestaan bij de uitoefening van haar taken en plichten ingevolge het eerste en tweede lid instructies te vragen aan en te aanvaarden van uitsluitend de Europese Centrale Bank.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank may seek and accept instructions only from the ECB. Euro area (H-4): policy set within ESCB, no government role."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bankwet 1998 art. 3(1)(a): determining and implementing monetary policy within the ESCB; no government role in rates.",
+      "quote": "a. het bepalen van het monetaire beleid en het ten uitvoer leggen van dat beleid;",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: determining and implementing monetary policy. Rates set by the ECB Governing Council, of which the President is a member (art. 12(6))."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Bankwet 1998 art. 4(1)(a): Bank supervises financial institutions under the applicable statutes.",
+      "quote": "a. het uitoefenen van toezicht op financiële instellingen op de voet van de daarvoor geldende wettelijke regelingen;",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: exercising supervision over financial institutions under the relevant statutes. Prudential supervision is shared with the ECB (SSM; art. 3(2)) and conduct supervision lies with AFM under the Wft (Wft not read this run); 0.50 is the alternative."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in Bankwet 1998 (checked arts. 2-9h, 18-19) giving the Bank a role in the government budget or debt.",
+      "quote": "",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Bankwet 1998 art. 2(1) price stability objective; art. 3(3) instructions only from the ECB; no ministerial direction power in the act (checked arts. 2-20).",
+      "quote": "Ter uitvoering van het Verdrag heeft de Bank als doelstelling het handhaven van prijsstabiliteit.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank's objective is maintaining price stability. No conflict-resolution procedure allowing government override."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Bankwet 1998 art. 2(1)-(2): price stability objective; support for general economic policy only without prejudice to price stability.",
+      "quote": "Ter uitvoering van het Verdrag ondersteunt de Bank, onverminderd het doel van prijsstabiliteit, het algemene economische beleid in de Europese Unie",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank supports general EU economic policy without prejudice to price stability. Art. 4(1)(c) financial stability is a task, not a co-equal objective."
+    },
+    "cbie_lending_q1": {
+      "score": 0.67,
+      "option": "Advances permitted but with strict limits (e.g., up to 15 percent of government revenue)",
+      "basis": "Bankwet 1998 art. 8(4): on the Minister's request the Bank grants the State uncollateralised current-account credit, repayable the same day (intraday only).",
+      "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat, telkens wanneer Onze Minister dit nodig acht voor de ordelijke afwikkeling van betalingen ten laste van de Staat, kredieten in rekening-courant, zonder onderpand",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: on request of the Minister the Bank grants the State current-account credit without collateral whenever needed for orderly settlement of State payments; repayable the same day. Per H-4/H-5: national law permits intraday credit; strictness rests on same-day repayment, not an amount cap. Alternative 1.00 if TFEU art. 123 (via art. 5) is read as a prohibition."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "Bankwet 1998 art. 5: activities carried out in accordance with the Treaty (TFEU art. 123 bars primary purchases); art. 8(1): transactions in financial markets with no national limit on government securities.",
+      "quote": "De Bank verricht deze werkzaamheden in overeenstemming met het Verdrag.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank carries out these activities in accordance with the Treaty. Per H-4 (national cross-reference to the Treaty)."
+    },
+    "cbie_lending_q3": {
+      "score": 0.33,
+      "option": "Agreed between the central bank and executive",
+      "basis": "Bankwet 1998 art. 8(4): interest agreed between the Minister and the Bank; maturity fixed by law (same day).",
+      "quote": "en tegen een, tussen Onze Minister en de Bank overeen te komen rentevergoeding.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: at an interest rate to be agreed between the Minister and the Bank. Timing/need decided by the Minister."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Bankwet 1998 art. 8(4): credit only to the State (de Staat).",
+      "quote": "verstrekt de Bank aan de Staat",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank provides [credit] to the State. Art. 8(3) operations on behalf of statutory bodies are agency services, not credit."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "No provision in Bankwet 1998 art. 8(4) quantifying the amount of the intraday credit; amount is whatever the Minister deems necessary.",
+      "quote": "",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "low",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "No option fits 'no amount limit'; lowest option chosen. If the author treats advances as prohibited (TFEU 123), IV items would score 1.00."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Bankwet 1998 art. 8(4): State must repay the credit on the day it is granted.",
+      "quote": "De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the State must repay these credits on the day they are granted."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "Bankwet 1998 art. 8(4): rate left to agreement between Minister and Bank, not set at market rates.",
+      "quote": "en tegen een, tussen Onze Minister en de Bank overeen te komen rentevergoeding.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: at a rate agreed between Minister and Bank. H-Q7 five-level scale untested; printed option used."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bankwet 1998 art. 5: Bank's activities in accordance with the Treaty; TFEU art. 123(1) prohibits direct purchase of public debt by ESCB central banks.",
+      "quote": "De Bank verricht deze werkzaamheden in overeenstemming met het Verdrag.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-4: national law cross-refers to the Treaty generally; no explicit national prohibition."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statuten DNB 2023 art. 5(1) (bank statute, per H-3): capital fully issued and paid up.",
+      "quote": "Het maatschappelijk kapitaal van de Bank, dat volledig is geplaatst en gestort, bedraagt vijfhonderd miljoen euro (EUR 500.000.000), verdeeld in vijfhonderd (500) aandelen van een miljoen euro (EUR 1.000.000).",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: authorised capital, fully issued and paid up, EUR 500m in 500 shares of EUR 1m. Per H-3 (statutes count)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statuten DNB 2023 art. 5(1): authorised capital EUR 500,000,000.",
+      "quote": "Het maatschappelijk kapitaal van de Bank, dat volledig is geplaatst en gestort, bedraagt vijfhonderd miljoen euro (EUR 500.000.000), verdeeld in vijfhonderd (500) aandelen van een miljoen euro (EUR 1.000.000).",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "Statuten art. 5(4): issuance of shares by resolution of the general meeting (shareholder: the State). No duty on government to maintain capital in Bankwet 1998 (checked arts. 10-17).",
+      "quote": "Uitgifte van aandelen geschiedt krachtens besluit van de algemene vergadering.",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: shares are issued by resolution of the general meeting. The State as sole shareholder is not stated in the texts read."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in Bankwet 1998 or Statuten 2023 for automatic recapitalisation (checked Bankwet arts. 10-17, Statuten arts. 5, 19-22).",
+      "quote": "",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "Statuten art. 5(4): new capital only via share issue decided by the general meeting (State as shareholder, represented by the Minister of Finance).",
+      "quote": "Uitgifte van aandelen geschiedt krachtens besluit van de algemene vergadering.",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit treasury-transfer clause; inferred from the shareholder decision."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statuten art. 19(2): directie draws up the budget; prior approval of the supervisory board (a bank organ); no government approval.",
+      "quote": "Jaarlijks wordt door de directie een begroting van de voor de Bank te verwachten bestedingen opgesteld vóór één januari van het jaar waarop deze betrekking heeft. Deze begroting behoeft de voorafgaande goedkeuring van de raad van commissarissen.",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the board prepares the annual budget before 1 January; it needs the supervisory board's prior approval."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Bankwet 1998 art. 13(6): supervisory board adopts the annual accounts, which require approval of the shareholders.",
+      "quote": "De raad van commissarissen staat de directie met raad terzijde en stelt de jaarrekening vast. De vastgestelde jaarrekening behoeft de goedkeuring van de aandeelhouders.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the adopted accounts require the shareholders' approval."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "Statuten art. 20(1): external auditor engaged by the general meeting (State as shareholder) on the supervisory board's proposal, per ESCB Statute art. 27.1. No state audit agency in Bankwet/Statuten.",
+      "quote": "De algemene vergadering verleent met inachtneming van artikel 27.1 van de statuten van het Europees Stelsel van Centrale Banken, en op voordracht van de raad van commissarissen, aan een externe accountant de opdracht tot onderzoek van de jaarrekening",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the general meeting engages an external auditor on the supervisory board's proposal. Algemene Rekenkamer powers under the Comptabiliteitswet not checked."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.0,
+      "option": "Left to the discretion of the government",
+      "basis": "Statuten art. 22(2): profit per adopted accounts is at the disposal of the general meeting (the State). No allocation formula in Bankwet 1998.",
+      "quote": "De winst, blijkend uit de vastgestelde jaarrekening, staat ter beschikking van de algemene vergadering.",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: profit is at the disposal of the general meeting."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.33,
+      "option": "The decision is made by the central bank in consultation with the government",
+      "basis": "Bankwet 1998 art. 16(2): Bank may form reserves after profit determination with the Minister's consent; deposits and withdrawals need the Minister's consent.",
+      "quote": "De Bank is bevoegd, met toestemming van Onze Minister, reserves na winstvaststelling te vormen. Stortingen in en onttrekkingen aan deze reserves behoeven de toestemming van Onze Minister.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank may form reserves with the Minister's consent; transfers need the Minister's consent. Consent is stronger than consultation; 0.00 is the alternative."
+    },
+    "cbie_finindep_q11": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Statuten art. 22(3): interim dividend before adoption of the accounts allowed, based on an interim statement of assets.",
+      "quote": "De directie is na voorafgaande goedkeuring van de raad van commissarissen bevoegd ... vóór de vaststelling van de jaarrekening over te gaan tot uitkering van een tussentijdse dividenduitkering op de aandelen.",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the board may, with supervisory board approval, pay an interim dividend before the accounts are adopted."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision in Bankwet 1998 or Statuten excluding unrealised gains from distributable profit (checked Bankwet arts. 16-17, Statuten art. 22). Art. 22(1) limits distributions to equity above paid capital plus legal reserves; whether revaluation reserves bind depends on BW Book 2 (not read).",
+      "quote": "",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "low",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Per hypothesis H-2 (V.12 silence untested). Bankwet art. 17 lets valuation deviate from BW 2:384 per ESCB rules."
+    },
+    "cbie_report_q1": {
+      "score": 0.5,
+      "option": "Annual report to the executive. Informs the executive branch whenever fundamental disequilibria emerge, or reports through the media without specific periodicity",
+      "basis": "Statuten arts. 19(3), 16(3)-(4): annual report within three months, presented to the general meeting (State); Bankwet art. 18: information to the Minister on request; art. 19: President may be heard by Parliament on request (no fixed periodic report).",
+      "quote": "kan de president van de Bank ... door elk der beide kamers der Staten-Generaal op hun verzoek worden gehoord.",
+      "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the President may be heard by either chamber of Parliament at its request. No statutory annual report to Parliament; 0.25 (annual report at specific time) is the alternative."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Statuten art. 19(3) annual accounts within three months; art. 20(4): external auditor certifies fairness; accounts cannot be adopted without the auditor's statement (art. 20(5)).",
+      "quote": "De externe accountant geeft de uitslag van zijn onderzoek weer in een verklaring omtrent de getrouwheid van de jaarrekening.",
+      "url": "https://dnb.nl/media/fqcbxtxn/2-statuten-dnb_tcm46-147537-1.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the external auditor reports in a statement on the true and fair view of the accounts. Bankwet art. 17 allows deviation from Dutch GAAP (BW title 9) to follow ESCB rules, not from international standards."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

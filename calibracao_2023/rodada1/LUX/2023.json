@@ -1,0 +1,521 @@
+{
+  "country": "Luxembourg",
+  "iso_a3": "LUX",
+  "imf_country_code": 137,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Loi du 23 décembre 1998 relative au statut monétaire et à la BCL (consolidated by BCL to 30 July 2021); last amendment: loi du 21 juillet 2021 (Mémorial A n°563)",
+      "identifier": "Mémorial A n°112 du 24 décembre 1998; doc. parl. 4468",
+      "consolidated_url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution du Grand-Duché de Luxembourg, consolidated 1 July 2023 (no central bank provision; Chapter X on établissements publics only)",
+      "identifier": "ELI constitution/1868/10/17/n1",
+      "consolidated_url": "https://data.legilux.public.lu/eli/etat/leg/constitution/1868/10/17/n1/consolide/20230701/fr/pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "BCL 'Loi organique' amendment list (lists amending laws 2007, 2008x2, 2009x2, 2015, 2021; none after 21 July 2021)",
+        "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/index.html",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text; no amendment between 21 July 2021 and end-2023"
+      },
+      {
+        "source": "cbidata.org catalog, latest entry 2021-07 reprint of the 1998 law",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LU_CBLR_2021-07_Loi%20du%2023%20d%C3%A9cembre%201998%20relative%20au%20statut%20mon%C3%A9taire%20et%20%C3%A0%20la%20BCL%20(FRA).pdf",
+        "accessed": "2026-10-29",
+        "result": "consistent with BCL list"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Art. 12(1)-(2): directeur général (governor) appointed by the Grand-Duc on proposal of the Gouvernement en Conseil",
+      "quote": "Les membres de la direction sont nommés par le Grand-Duc sur proposition du Gouvernement en Conseil pour une période de six ans. Les nominations sont renouvelables.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: direction members (DG + 2 directors) appointed by the Grand Duke on proposal of the Government in Council for 6 years, renewable. Codebook lists 'King' under the 0.50 option; the Grand Duke is the head of state acting on cabinet proposal, so 0.25 (executive collectively) is the alternative reading."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Art. 12(2): six-year term",
+      "quote": "Les membres de la direction sont nommés par le Grand-Duc sur proposition du Gouvernement en Conseil pour une période de six ans. Les nominations sont renouvelables.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year term."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 12(2): appointments renewable, no limit",
+      "quote": "Les membres de la direction sont nommés par le Grand-Duc sur proposition du Gouvernement en Conseil pour une période de six ans. Les nominations sont renouvelables.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'appointments are renewable' - no limit on number of terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 12(3); Art. 6(h) (council opinion before dismissal)",
+      "quote": "Le Gouvernement peut proposer au Grand-duc, après avoir consulté le conseil de la Banque centrale, de révoquer un membre de la direction qui ne remplit plus les conditions nécessaires à ses fonctions ou qui a commis une faute grave.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Government may propose to the Grand Duke, after consulting the BCL council, to dismiss a direction member who no longer fulfils the conditions for office or committed serious misconduct (mirrors ESCB Statute art. 14.2)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 7(1) (direction members are ex officio council members) + Art. 7(3) incompatibility with functions conflicting with Art. 5(2) independence",
+      "quote": "Nul ne peut être nommé membre du conseil ni rester membre du conseil s'il exerce des fonctions en dehors de la Banque centrale qui sont en conflit avec les exigences de l'article 5(2)",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: no one may be or remain a council member (which includes the DG ex officio) while exercising outside functions conflicting with art. 5(2) (no instructions from governments). Read as a prohibition of government office; no explicit 'government office' wording, hence medium. Art. 12(4): direction members have civil-servant status."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on qualification requirements for the directeur général; checked arts. 5-13",
+      "quote": "",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2). Art. 12(3) refers to 'conditions nécessaires à ses fonctions' only as a dismissal ground, without defining any qualification."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "Art. 7(1): six council members appointed by the Gouvernement en Conseil; Art. 12(2): two directors appointed by Grand-Duc on Government in Council proposal",
+      "quote": "le conseil comprend six membres nommés par le Gouvernement en Conseil. (2) Les nominations interviennent pour une période de six ans et sont renouvelables.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: council comprises the direction ex officio plus six members appointed by the Government in Council for six years, renewable. Board read as the conseil (approves budget, accounts); majority of other members appointed by the cabinet. If 'board' = direction only, the two directors follow q1 (Grand Duke on cabinet proposal)."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Art. 7(2) (council members six years); Art. 12(2) (directors six years)",
+      "quote": "le conseil comprend six membres nommés par le Gouvernement en Conseil. (2) Les nominations interviennent pour une période de six ans et sont renouvelables.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year term for all board members."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 7(2); Art. 12(2): appointments renewable without limit",
+      "quote": "le conseil comprend six membres nommés par le Gouvernement en Conseil. (2) Les nominations interviennent pour une période de six ans et sont renouvelables.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: renewable, no limit."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 12(3) (directors: unfitness or serious misconduct); Art. 7(3) (council members cannot remain if they hold conflicting outside functions); no other dismissal provision for council members",
+      "quote": "Le Gouvernement peut proposer au Grand-duc, après avoir consulté le conseil de la Banque centrale, de révoquer un membre de la direction qui ne remplit plus les conditions nécessaires à ses fonctions ou qui a commis une faute grave.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Directors: non-policy grounds. Appointed council members: no general dismissal clause, only the art. 7(3) incompatibility (non-policy). Mixed 1.00/0.83 resolved to 0.83."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 7(3): incompatibility of council membership with outside functions conflicting with Art. 5(2)",
+      "quote": "Nul ne peut être nommé membre du conseil ni rester membre du conseil s'il exerce des fonctions en dehors de la Banque centrale qui sont en conflit avec les exigences de l'article 5(2)",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: conflict-of-interest incompatibility read as prohibition of government office (government functions conflict with the no-instructions rule of art. 5(2))."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on qualification requirements for directors or council members; checked arts. 7, 12",
+      "quote": "",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2)."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on staggering of terms; checked arts. 7, 12",
+      "quote": "",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2)."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "Art. 9(5): Minister (or delegate) invited to council meetings without voting rights",
+      "quote": "Le Ministre chargé des relations avec la Banque centrale ou son délégué sont invités aux réunions du conseil et peuvent y participer sans voix délibérative.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Minister responsible for relations with the BCL or his delegate are invited to council meetings and may participate without deliberative vote. Council members appointed by the cabinet are not designated as government representatives."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Art. 2(1)-(2) (BCL integral part of ESCB, follows ECB guidelines/instructions) + Art. 5(2); monetary policy formulated by the Eurosystem (TFEU art. 127, ESCB Statute) - cross-reference per hypothesis H-4",
+      "quote": "fait partie intégrante du Système européen de banques centrales ... Elle agit conformément aux orientations et aux instructions de la Banque centrale européenne ... La mission principale de la Banque centrale consiste à participer à l'exécution des missions du SEBC en vue d'atteindre les objectifs du SEBC.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BCL is an integral part of the ESCB, acts per ECB guidelines; main mission is to take part in ESCB tasks to meet ESCB objectives. Government has no role in monetary policy; per hypothesis H-4."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 2(1)-(2), Art. 5(2); policy rates set by the ECB Governing Council of which the DG is a member (Art. 6(a), Art. 13) - per hypothesis H-4",
+      "quote": "fait partie intégrante du Système européen de banques centrales ... Elle agit conformément aux orientations et aux instructions de la Banque centrale européenne ... La mission principale de la Banque centrale consiste à participer à l'exécution des missions du SEBC en vue d'atteindre les objectifs du SEBC.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Policy rates set within the Eurosystem, no government involvement; per hypothesis H-4."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "No provision entrusting prudential banking supervision to the BCL (CSSF is the supervisor); BCL only monitors general market liquidity (Art. 2(4)) and cooperates on prudential matters (Art. 2(6))",
+      "quote": "La Banque centrale est en charge de la surveillance de la situation générale de la liquidité sur les marchés ainsi que de l'évaluation des opérateurs de marché à cet égard.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BCL is in charge of surveillance of the general liquidity situation on markets and assessment of market operators in that respect. Prudential supervision lies with the CSSF (separate law). Liquidity monitoring could be read as partial supervision (0.50 alternative)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision for BCL role in government budget or debt; checked arts. 2, 6, 11, 24",
+      "quote": "",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2). Art. 24(2) allows acting as fiscal agent only."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Art. 5(2): no instructions may be sought or accepted from governments; no override procedure in the law - per hypothesis H-4",
+      "quote": "ni la Banque centrale, ni un membre quelconque de ses organes ne peuvent solliciter ni accepter des instructions des institutions ou organes de l'Union européenne, des gouvernements des Etats membres ou de tout autre organisme.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: neither the BCL nor any member of its organs may seek or take instructions from EU bodies, Member State governments or any other body. No government override mechanism exists; per hypothesis H-4."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Art. 2(2): main mission is to participate in ESCB tasks to achieve ESCB objectives (price stability primary, TFEU art. 127(1)) - cross-reference per hypothesis H-4",
+      "quote": "fait partie intégrante du Système européen de banques centrales ... Elle agit conformément aux orientations et aux instructions de la Banque centrale européenne ... La mission principale de la Banque centrale consiste à participer à l'exécution des missions du SEBC en vue d'atteindre les objectifs du SEBC.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National law cross-refers to ESCB objectives; ESCB primary objective is price stability (TFEU 127(1)); per hypothesis H-4."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Art. 24(1)",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BCL prohibited from granting overdrafts or any other credit to central/regional/local governments and other public bodies; direct purchase of their debt instruments also prohibited."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Art. 24(1): any credit and direct acquisition of public debt prohibited",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Secondary-market purchases are not expressly limited (Art. 22 allows outright market operations), so 0.50 is the alternative reading; coded as not allowed given the general credit prohibition."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Art. 24(1): lending to government prohibited, so no financing conditions exist; coded at the top option as for a prohibition",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention assumed: prohibition => highest score on lending sub-items (to confirm in TRAIN)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Art. 24(1): credit to all public sector entities prohibited; Art. 24(3) public credit institutions treated as private banks",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention assumed: prohibition => highest score on lending sub-items (to confirm in TRAIN)."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Art. 24(1): lending to government prohibited (zero limit)",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention assumed: prohibition => highest score on lending sub-items (to confirm in TRAIN)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Art. 24(1): lending to government prohibited",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention assumed: prohibition => highest score; H-2 'no mention' (0.00) is the alternative."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Art. 24(1): lending to government prohibited",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Convention assumed: prohibition => highest score on lending sub-items (to confirm in TRAIN)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 24(1): direct acquisition of public-sector debt instruments prohibited",
+      "quote": "Il est interdit à la Banque centrale d'accorder des découverts ou tout autre type de crédit ... aux administrations centrales, aux autorités régionales ou locales, aux autres autorités publiques ...; l'acquisition directe, auprès d'eux, par la Banque centrale, des instruments de leur dette est également interdite.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: direct acquisition from public entities of their debt instruments is prohibited."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 4(1) (State sole holder, capital EUR 25m) and Art. 35(2) (capital constituted by credit/debit of reserve fund)",
+      "quote": "La différence entre l'ancien montant du capital de la Banque centrale, d'un milliard de francs, et le nouveau montant de vingt-cinq millions d'euros, est compensée par un crédit ou un débit du fonds de réserve de la Banque centrale.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the difference between the old capital (1bn francs) and the new EUR 25m is offset by a credit or debit of the reserve fund. Footnote: capital raised to EUR 175m by grand-ducal regulation of 22 May 2009."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 4(1): capital fixed at EUR 25 million",
+      "quote": "L'Etat est l'unique détenteur du capital de la Banque centrale qui est fixé à vingt-cinq millions d'euros. Un règlement grand-ducal peut augmenter le capital par l'incorporation de réserves, sur proposition de la Banque centrale.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the State is sole holder of the capital, fixed at EUR 25 million; a grand-ducal regulation may raise it by incorporating reserves on BCL proposal."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "Art. 4(1): capital may be increased by grand-ducal regulation (on BCL proposal); no State duty to maintain capital; no quasi-fiscal mandate (Art. 24)",
+      "quote": "L'Etat est l'unique détenteur du capital de la Banque centrale qui est fixé à vingt-cinq millions d'euros. Un règlement grand-ducal peut augmenter le capital par l'incorporation de réserves, sur proposition de la Banque centrale.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government can increase capital (via incorporation of reserves) but has no obligation to preserve capital integrity. 0.33 is the alternative if reserve incorporation is not read as capitalisation by government."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalisation; checked arts. 3, 4, 31, 35",
+      "quote": "",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2)."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "Art. 4(1) capital increase by grand-ducal regulation; Art. 18(3) reimbursement for coin tasks by convention with the Treasury",
+      "quote": "La Banque centrale est remboursée et rémunérée pour toutes les tâches afférentes aux pièces visées aux paragraphes 1er et 2, conformément à une convention entre la Banque centrale et le Trésor.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BCL is reimbursed/remunerated for coin tasks under a convention with the Treasury. Transfers from the State arise by executive act/agreement, not by statute-fixed technical criteria or an act of parliament."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 29(2): budget approved by the BCL council; Art. 6(c); Art. 30 only transmission to Government and Chamber",
+      "quote": "Avant la fin de chaque exercice, la direction soumet à l'approbation du conseil le budget des recettes et des dépenses pour l'exercice à venir.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: before year-end the direction submits the budget for the next year to the council for approval. Art. 30: Government in Council decides on discharge of the organs (ex-post) - could be read as 0.50 'ex-post approval'."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 29(1), Art. 6(c): balance sheet and P&L approved by the BCL council",
+      "quote": "Avant le 31 mars de chaque année, la direction soumet à l'approbation du conseil le bilan et le compte de profits et pertes arrêtés au 31 décembre de l'exercice écoulé",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: direction submits balance sheet and P&L to council approval by 31 March. Government's discharge (Art. 30) is not adoption of the balance sheet."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "Art. 15: external auditor (réviseur d'entreprises agréé) proposed by BCL council, approved at ECB level, appointed by Government in Council; no state audit agency in the law",
+      "quote": "A l'issue de la procédure d'agrément au niveau européen, le réviseur est nommé par le Gouvernement en conseil. Le réviseur aux comptes doit être réviseur d'entreprises agréé.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: after ECB approval the auditor is appointed by the Government in Council; must be an approved company auditor."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Art. 31: profit after loss carry-forward paid to Treasury; mandatory allocation to reserve fund until threshold",
+      "quote": "Le bénéfice dégagé par la Banque centrale, tel qu'il résulte des comptes approuvés à la fin de l'exercice financier, et après apurement de tout report de pertes d'exercices antérieurs, s'il y a lieu, est versé au Trésor.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: profit per approved year-end accounts, after clearing past losses, is paid to the Treasury. Government in Council may, on BCL reasoned proposal, divert part to reserves (see q10)."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.33,
+      "option": "The decision is made by the central bank in consultation with the government",
+      "basis": "Art. 31: Government in Council decides allocation to reserve fund on reasoned BCL proposal; allocation mandatory until capital+reserves cover non-income-producing assets",
+      "quote": "le Gouvernement en Conseil peut décider, sur base d'une proposition motivée de la Banque centrale, d'affecter tout ou partie du bénéfice au fonds de réserve ... Toutefois, l'affectation du bénéfice au fonds de réserve ... est obligatoire tant que le total du capital et du fonds de réserve n'atteint pas",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Government may decide, on a reasoned BCL proposal, to allocate all or part of profit to the reserve fund; allocation is mandatory while capital+reserves fall short of non-revenue assets. Mixed objective floor + joint decision; 1.00 or 0.00 are alternatives."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Art. 31: only the profit resulting from accounts approved at the end of the financial year is paid; no provision for interim payments",
+      "quote": "Le bénéfice dégagé par la Banque centrale, tel qu'il résulte des comptes approuvés à la fin de l'exercice financier, et après apurement de tout report de pertes d'exercices antérieurs, s'il y a lieu, est versé au Trésor.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Interim payments implicitly excluded by the year-end approved-accounts rule; per H-2 silence handling."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision including unrealised gains in distributable profit; Art. 4(3) realised gold gains go to reserve fund; Art. 31 profit per approved accounts",
+      "quote": "Les plus-values par rapport à la valeur comptable, que la Banque centrale réaliserait à l'occasion de l'aliénation d'actifs libellés en or, sont à verser directement à son fonds de réserve.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: realised gains on gold disposals go directly to the reserve fund. Law silent on unrealised profits (H-2 open question: silence read as 'No')."
+    },
+    "cbie_report_q1": {
+      "score": 0.75,
+      "option": "Reports to the executive once a year and submits an annual report to Congress",
+      "basis": "Art. 11(2): annual report to Government and Chamber of Deputies; Art. 30 budget/accounts/reports transmitted to both",
+      "quote": "La Banque centrale adresse au Gouvernement et à la Chambre des Députés un rapport annuel sur ses activités et sur la politique monétaire de l'année précédente et de l'année en cours.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BCL sends the Government and the Chamber of Deputies an annual report on its activities and monetary policy. Single annual report to both; 1.00 alternative if read as reporting to executive plus informing parliament annually."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Art. 16 (auditor certifies accounts); Art. 15 (réviseur d'entreprises agréé); Art. 30 (annual accounts published in the Mémorial)",
+      "quote": "Le réviseur aux comptes a pour mission de vérifier et de certifier le caractère exact et complet des comptes de la Banque centrale.",
+      "url": "https://www.bcl.lu/fr/cadre_juridique/documents_nationaux/loi_organique/loi_list/Loi-organique-version-fr-modifiee-au-30-juillet-2021.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the auditor verifies and certifies the accuracy and completeness of the accounts; annual accounts are published in the Official Journal (Art. 30)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

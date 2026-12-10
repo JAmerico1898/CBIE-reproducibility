@@ -1,0 +1,521 @@
+{
+  "country": "Hungary",
+  "iso_a3": "HUN",
+  "imf_country_code": 944,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Act CXXXIX of 2013 on the Magyar Nemzeti Bank, English reprint 'Effective from 24 July 2023' (in force until 31 Dec 2023)",
+      "identifier": "cbidata HU_CBLR_2023-07",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Fundamental Law of Hungary (2011), courtesy translation, Arts. 9, 41, 44",
+      "identifier": "cbidata HU_Constitution_2011",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_Constitution_2011_Constitution%20of%20Hungary.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Jogtar consolidated MNB Act (net.jogtar.hu, docid a1300139.tv)",
+        "url": "https://net.jogtar.hu/jogszabaly?docid=a1300139.tv",
+        "accessed": "2026-10-29",
+        "result": "only current (2026) state served; timeshift URLs return 404, so 2023 Hungarian text unreachable; njt.hu unreachable"
+      },
+      {
+        "source": "cbidata reprints 2023-03, 2023-07 and 2024-01 compared",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023-07 text; 2024-01 reprint (effective 1 Jan 2024) rewords Art. 166(3) loss reimbursement and Art. 12(4)b) equity forecast - out of scope for 2023, coding unaffected"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "Act CXXXIX/2013 Art. 10(2),(7); Fundamental Law Art. 9(4)c), 41(2)",
+      "quote": "The prime minister shall make a proposal for the governor of the MNB to the president of the republic.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor appointed by the President of the Republic on the PM's proposal; appointment requires PM countersignature (Art. 10(7)). Substantive choice is the PM's (one member of the executive); President's role formal. Alternatives 0.25 (executive collectively, as in AUT coding) or 0.50 (head of state) considered."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Art. 10(2); Fundamental Law Art. 41(2)",
+      "quote": "The term of office of the governor of the MNB shall be six years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Six-year term."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Art. 10(2)",
+      "quote": "A person may hold the position of the governor of the MNB at most twice.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Maximum two terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 10(3)-(6), Art. 9(10)",
+      "quote": "The governor of the MNB shall be dismissed by the president of the republic at the proposal of the prime minister, in accordance with the provisions defined in Article 9(10).",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 9(10): dismissal 'exclusively for reasons specified in Article 14.2 of the ESCB Statute' (misconduct / no longer fulfils conditions), with court remedy before submission."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 156(1),(3)",
+      "quote": "they may not hold office in political parties, carry out public activities on behalf of or in the interest of political parties, may not be members of the Parliament or representatives of a local government, or managers or civil servants in local governments or state organisation.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Applies to all Monetary Council members incl. governor; Art. 156(3) governor may not establish any other employment relationship."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 10(3) applying Art. 9(5)",
+      "quote": "Hungarian citizens with outstanding theoretical knowledge and practical professional expertise in issues related to monetary, financial or credit institution activities may be appointed or elected members of the Monetary Council.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 9(5) applies to the governor via Art. 10(3)."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Art. 9(4), Art. 11(1)",
+      "quote": "c) other members, elected by the Parliament for six years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board = Monetary Council (supreme decision-making body). Its external members, by law a majority (Art. 9(3)), are elected by Parliament; deputy governors (2-3) are appointed by the President on the PM's proposal (Art. 11(1)). Coded on the majority; alternative 0.25/0.00 if deputy governors weighted."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Art. 9(4)c); Fundamental Law Art. 41(2) (deputy governors six years)",
+      "quote": "c) other members, elected by the Parliament for six years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "External MC members and deputy governors both serve six years."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision limiting re-election/reappointment of deputy governors or external MC members; checked Arts. 9, 11, 156",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Two-term limit in Art. 10(2) covers only the governor; silence read as reappointment allowed (per hypothesis H-2)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 9(10)-(13), Art. 11(2)",
+      "quote": "the Parliament shall dismiss members of the Monetary Council specified under paragraph (4) subsection c))exclusively for reasons specified in Article 14.2 of the ESCB Statute.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same ESCB 14.2 grounds for deputy governors (President, on PM proposal on governor's recommendation) and external members (Parliament)."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 156(1),(2)",
+      "quote": "may not be members of the Parliament or representatives of a local government, or managers or civil servants in local governments or state organisation.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Applies to all Monetary Council members."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 9(5)",
+      "quote": "Hungarian citizens with outstanding theoretical knowledge and practical professional expertise in issues related to monetary, financial or credit institution activities may be appointed or elected members of the Monetary Council.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms; checked Arts. 9-11",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Law fixes six-year terms but does not require staggering (per hypothesis H-2)."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 9(4)",
+      "quote": "The members of the Monetary Council are: a) the governor of the MNB as chairman of the Monetary Council; b) the deputy governors of the MNB; and c) other members, elected by the Parliament for six years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government representative on the Monetary Council. A minister's representative attends the Financial Stability Council with right of discussion only (Art. 13(8)) and sits on the supervisory board (Art. 14(4)), which are not policy boards."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Art. 4(1), Art. 17; Fundamental Law Art. 41(1)",
+      "quote": "Within the framework provided for by this Act, the MNB shall independently define monetary policy and the instruments for implementing such policy.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Exchange-rate regime set by the government in agreement with the MNB (Art. 22(2)), without prejudice to price stability."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 21",
+      "quote": "The MNB shall determine the central bank base rate as the key interest rate. The Monetary Council shall decide on the level of the base rate.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Art. 4(9), 4(12)",
+      "quote": "The MNB shall have exclusive competence to perform the tasks defined in paragraphs (1) to (5) and in paragraph (9).",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 4(9): MNB supervises the system of financial intermediation (integrated supervisor since 2013)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.5,
+      "option": "Legally required to provide opinion on technical aspects",
+      "basis": "Art. 133; Fundamental Law Art. 44(3)-(4)",
+      "quote": "The MNB shall be entitled to send its opinion on the draft directly to the minister. The governor of the MNB shall present this opinion at the meeting of the Budgetary Council.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "MNB opines on the draft budget; governor is one of three members of the Budget Council, whose prior consent is needed for the State Budget Act (Fundamental Law Art. 44(3)). Alternative 1.00 (approves budget via Budget Council) considered; coded 0.50 because approval rests with the Budget Council, not the MNB."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Art. 1(2), Art. 17",
+      "quote": "The MNB, and the members of its bodies shall be independent in carrying out their task and meeting their obligations conferred upon them by this Act, and shall neither seek nor take instructions from the government",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No override/conflict-resolution procedure for the government; MNB independent on its statutory tasks."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Art. 3(1)-(2)",
+      "quote": "The primary objective of the MNB shall be to achieve and maintain price stability.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Secondary objectives (financial stability, growth, government economic and environmental policy) only without prejudice to the primary objective."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Art. 146",
+      "quote": "The MNB may not extend overdraft facilities or any other type of credit facility to the public sector as defined in Article 123 of the Treaty on the Functioning of the European Union",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Art. 146; Art. 18(b)",
+      "quote": "and shall not purchase debt instruments directly from them",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "All credit to the public sector and direct purchases prohibited. Secondary-market purchases possible only as open-market operations (Art. 18 b)); alternative 0.50 (secondary market without limits) considered."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Art. 146 (prohibition); no provision on terms of government financing",
+      "quote": "The MNB may not extend overdraft facilities or any other type of credit facility to the public sector",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited (Art. 146); ancillary financing-terms question scored at the most independent option because no financing is permitted (untested convention, cf. H-2)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Art. 146 (prohibition covers whole public sector per Art. 123 TFEU)",
+      "quote": "The MNB may not extend overdraft facilities or any other type of credit facility to the public sector",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited (Art. 146); ancillary financing-terms question scored at the most independent option because no financing is permitted (untested convention, cf. H-2)."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Art. 146 (prohibition; no limit formula)",
+      "quote": "The MNB may not extend overdraft facilities or any other type of credit facility to the public sector",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited (Art. 146); ancillary financing-terms question scored at the most independent option because no financing is permitted (untested convention, cf. H-2)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Art. 146 (prohibition; no maturity provision)",
+      "quote": "The MNB may not extend overdraft facilities or any other type of credit facility to the public sector",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited (Art. 146); ancillary financing-terms question scored at the most independent option because no financing is permitted (untested convention, cf. H-2)."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Art. 146 (prohibition); Art. 148(3)",
+      "quote": "The MNB may enter into forward and hedging transactions with the state or as an agent of the state under market conditions.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the public sector prohibited (Art. 146); ancillary financing-terms question scored at the most independent option because no financing is permitted (untested convention, cf. H-2). Remaining state transactions at market conditions (Art. 148(3)); Art. 145(2) treasury account remunerated at market rate."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 146",
+      "quote": "and shall not purchase debt instruments directly from them",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Primary-market purchases from the public sector prohibited."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on the payment of the initial capital; checked Art. 5, 166",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Act states the subscribed capital and State ownership but not how/when it is paid in (per hypothesis H-2)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 5(5)",
+      "quote": "The subscribed capital of the MNB is HUF 10,000,000,000 that is ten billion forints.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "Art. 166(3)",
+      "quote": "Where the amount of equity falls below the subscribed capital at the end of the year under review, the difference shall be directly reimbursed from the central budget to the retained earnings within 5 years, in equal instalments every year",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 166(3) reworded with effect 1 Jan 2024 (2024-01 reprint) but keeps the budget's duty to restore equity; 2023 text coded."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 166(3)",
+      "quote": "the difference shall be directly reimbursed from the central budget to the retained earnings within 5 years, in equal instalments every year",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reimbursement is automatic by law once equity < subscribed capital (no request or government decision needed)."
+    },
+    "cbie_finindep_q5": {
+      "score": 1.0,
+      "option": "The decision is based on technical criteria",
+      "basis": "Art. 166(3)",
+      "quote": "Where the amount of equity falls below the subscribed capital at the end of the year under review, the difference shall be directly reimbursed from the central budget",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Transfer triggered by an accounting criterion (equity vs subscribed capital), equal annual instalments; no Treasury or legislative approval stated."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 131(5); Art. 12(4)d)",
+      "quote": "The MNB shall prepare a detailed annual plan for its operating expenses and investments, separately for its basic and other tasks, prior to the beginning of a financial year.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Plan adopted internally (executive board, Art. 12(4)d)); only an ex-post comparative analysis is sent to the parliamentary committee and State Audit Office for information, no approval."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 12(4)b); Art. 6(2)",
+      "quote": "establishing the accounting report of the MNB, issuing decisions on the payment of dividends according to Article 166(1a)",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Executive board establishes the accounts; the shareholder (minister) is only notified (Art. 6(2)), not asked to approve."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "Art. 6(1)b), Art. 5(4), Art. 144, Art. 15",
+      "quote": "The shareholder shall decide in a Shareholder Resolution: a) establish and amend the Statutes; b) appoint and dismiss the auditor",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Shareholder = State represented by the minister for public finances (Art. 5(4)); auditor (max 5 years, Art. 15) appointed after consulting the State Audit Office president (Art. 144). SAO receives the cost analysis (Art. 131(5)) but no SAO audit of the accounts is provided in the Act."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Art. 166(1),(1b)",
+      "quote": "If the amount of equity exceeds the subscribed capital at the end of the year under review, the MNB shall pay 50% of its profit for the year under review as dividend.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Art. 166(1),(1b),(3)",
+      "quote": "The MNB shall pay dividends based on the decision of the executive board from the positive amount of the retained earnings supplemented by the loss or 50% of the profit of the year under review, up to the amount of the equity exceeding the subscribed capital.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Retention set by statutory formula (50% / equity above subscribed capital); remainder stays in retained earnings."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Art. 166(2)",
+      "quote": "The MNB shall not pay advance dividends.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Art. 147(1)-(3)",
+      "quote": "The MNB shall allocate the exchange rate gain or loss incurred from the revaluation of its foreign currency receivables and liabilities at the official exchange rate in effect on the last day of the year under review to the revaluation reserve due to exchange rate changes.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Unrealised FX and securities revaluation gains go to revaluation reserves in equity, outside distributable profit."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Fundamental Law Art. 41(3); Act Art. 2, 131(2), 135(1),(3),(4)",
+      "quote": "The governor of the MNB shall report to the Parliament's standing committee for economic affairs in writing semi-annually on the MNB's semi-annual activity, with the content corresponding to the content of the annual report.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual report to Parliament (Fundamental Law 41(3)), semi-annual committee reports, quarterly public monetary reports (Art. 135(1)); weekly FX information to the minister and ad hoc information to government (Art. 135(3)-(4))."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Art. 6, Art. 15, Art. 131(5)",
+      "quote": "The executive board shall notify the shareholder of the accounting report by sending the report including the audit opinion to the shareholder",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/HU_CBLR_2023-07_Act%20on%20the%20MNB%202013.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual accounts audited by an external auditor (term-limited, Art. 15); annual report to Parliament. Publication duty follows the Accounting Act (outside MNB Act); deviation from IAS not stated."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

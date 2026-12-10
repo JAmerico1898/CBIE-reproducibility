@@ -1,0 +1,539 @@
+{
+  "country": "Turkey",
+  "iso_a3": "TUR",
+  "imf_country_code": 186,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Law No. 1211 on the Central Bank of the Republic of Türkiye (consolidated, mevzuat.gov.tr; articles used unchanged 22/1/2022–31/12/2023)",
+      "identifier": "Kanun 1211 (RG 26/1/1970-13409)",
+      "consolidated_url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Law No. 1211 — English reprint 2022-01 (author's catalog ★, cbidata.org)",
+      "identifier": "TR_CBLR_2022-01",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/TR_CBLR_2022-01_Law%20on%20the%20Central%20Bank%20of%20the%20Republic%20of%20Turkey.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Presidential Decree No. 3 on appointment procedures of senior public officials (version of 2023-03-05, Wayback snapshot of mevzuat.gov.tr)",
+      "identifier": "CBK 3 (RG 10/7/2018-30474)",
+      "consolidated_url": "https://web.archive.org/web/20230305195853/https://www.mevzuat.gov.tr/MevzuatMetin/19.5.3.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Banking Law No. 5411 (arts. 82, 93)",
+      "identifier": "Kanun 5411",
+      "consolidated_url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5411.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Republic of Türkiye (art. 104)",
+      "identifier": "Kanun 2709",
+      "consolidated_url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2709.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "mevzuat.gov.tr Law 1211 amendment table",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+        "accessed": "2026-10-29",
+        "result": "no change to Law 1211 in 2023 (last amendment before 2024: Law 7351, in force 22/1/2022). Lead for COLLECT: Constitutional Court decision 7/12/2023 E.2018/117 K.2023/212 annulled the 2018 repeal of art. 25 para. 1 and parts of art. 29 (Governor/VG appointment by joint decree, 5-year term) with deferred effect; Law 7587 (24/6/2026) added arts. 68/A-68/B."
+      },
+      {
+        "source": "mevzuat.gov.tr CBK 3 amendment table",
+        "url": "https://www.mevzuat.gov.tr/mevzuatmetin/19.5.3.pdf",
+        "accessed": "2026-10-29",
+        "result": "2023 snapshot coded; later changes: CK-194 (19/2/2026) replaced Annex III (CBRT VG and MPC-member terms changed — re-read in COLLECT); AYM 11/10/2023 K.2023/171 annulled parts of arts. 2, 5, 6, 12."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "Law 1211 art. 25 para. 1 (appointment, term) repealed by KHK-703/151 (2018); CBK No. 3 art. 2(2) + Annex (I) list 'TÜRKİYE CUMHURİYET MERKEZ BANKASI BAŞKANI' -> appointed by Presidential decision.",
+      "quote": "Bu Cumhurbaşkanlığı Kararnamesine ekli (I) sayılı cetvelde yer alan kadro, pozisyon ve görevlere Cumhurbaşkanı kararıyla ... atama yapılır.",
+      "url": "https://web.archive.org/web/20230305195853/https://www.mevzuat.gov.tr/MevzuatMetin/19.5.3.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: posts in Annex (I) [incl. CBRT Governor] are filled by decision of the President. Appointment lives in a Presidential Decree (law-level CBK), not in Law 1211 (H-3: decree-level source, hence medium). Constitution art. 104 (2017) also: President 'appoints and dismisses senior public officials'. Constitutional Court decision 7/12/2023 (E.2018/117 K.2023/212) annulled the repeal of art. 25 para. 1 with deferred effect -> not in force in 2023; check in COLLECT 2024."
+    },
+    "cbie_board_q2": {
+      "score": 0.25,
+      "option": "Equal to 4 years",
+      "basis": "CBK No. 3 art. 7 + Annex (III): Governor term 4 years (version in force 2023, mevzuat snapshot 2023-03-05). Law 1211 itself silent since 2018.",
+      "quote": "TÜRKİYE CUMHURİYET MERKEZ BANKASI BAŞKANI 4 YIL",
+      "url": "https://web.archive.org/web/20230305195853/https://www.mevzuat.gov.tr/MevzuatMetin/19.5.3.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Annex (III) 'term of office' table: CBRT Governor 4 years. Art. 7: 'Bunların görev süreleri ekli (III) sayılı cetvelde gösterilmiştir.' If the author codes only Law 1211 (silent after 2018 repeal) the answer would be 0.00 (not mentioned) — H-3 decides; medium."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision in Law 1211 after repeal of art. 25 para. 1 (which allowed reappointment); CBK 3 art. 7 disapplies art. 4 (incl. 'yeniden atanabilir') to Annex (III) posts; nothing excludes reappointment. Checked Law 1211 arts. 25-28 and CBK 3 arts. 4, 7.",
+      "quote": "Görev süreleri sona erenler, yeniden atanabilir.",
+      "url": "https://web.archive.org/web/20230305195853/https://www.mevzuat.gov.tr/MevzuatMetin/19.5.3.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Quote is CBK 3 art. 4(1) (general rule for Annex I posts: reappointment allowed); art. 7 says art. 4 does not apply to Annex III posts, so for the Governor the texts are silent -> reappointment not excluded -> 'Yes' per hypothesis H-2."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Law 1211 art. 28 para. 2 (unchanged by KHK-703): Governor may be removed only if art. 27 incompatibilities arise or he becomes permanently unable to perform duties.",
+      "quote": "Başkan (Guvernör) ancak, 27 nci maddedeki yasakların gerçekleşmesi ve bu kanunla kendisine verilen görevlerin devamlı surette ifasını imkansız kılacak durumların ortaya çıkması hallerinde, atanmasındaki usule göre görevinden af olunabilir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor may be relieved, by the appointment procedure, only when art. 27 prohibitions occur and he can no longer perform duties. Conflict: Constitution art. 104 (2017) lets the President 'dismiss' senior public officials ('Üst kademe kamu yöneticilerini atar, görevlerine son verir'); CBK 3 art. 4 at-will removal does NOT apply to Annex III posts (art. 7). If the constitution prevails (H-3) the score would be 0.00; author's catalog lists only the 2004 Constitution, so the law text was kept."
+    },
+    "cbie_board_q5": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Law 1211 art. 27 (as amended by KHK-703, 2018): incompatibility unless based on a special law or a Presidential Decree.",
+      "quote": "Başkanlık (Guvernörlük) görevi, özel bir kanuna veya Cumhurbaşkanlığı Kararnamesine dayanmadıkça Banka dışında teşrii, resmi veya özel herhangi bir görev ile birleşemez.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governorship may not be combined with any other office unless based on a special law or a Presidential Decree. The Presidential-Decree exception (added 2018) = executive authorization -> 0.50; art. 27 para. 2 also allows inter-ministerial committee roles."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 25 (remaining paragraph): higher education and knowledge/experience in public finance, economics and banking.",
+      "quote": "Başkan (Guvernör)'ın yüksek öğrenim görmüş, maliye, iktisat ve bankacılık alanlarında bilgi ve tecrübe sahibi olması şarttır.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governor must have higher education and knowledge and experience in public finance, economics and banking."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "Law 1211 art. 19: the six Board members are elected by the General Assembly; art. 8: Class (A) shares belong solely to the Treasury and never fall below 51% of capital, so the Treasury controls the election. Vice Governors: appointed by Presidential decision (CBK 3 Annex I).",
+      "quote": "Banka Meclisi Başkan (Guvernör) ile Genel Kurulca seçilecek altı üyeden kurulur.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board consists of the Governor and six members elected by the General Assembly. Shareholders are not 'different from the government' (art. 8: 'münhasıran Hazineye ait olup, sermayenin yüzde ellibirinden aşağı düşemez'), so 1.00 does not apply; Treasury (Ministry of Treasury and Finance) = one member of the executive. Vice Governors (CBK 3 Annex I, Presidential decision) give the same score."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "Law 1211 art. 20: Board members' term is three years.",
+      "quote": "Banka Meclisi üyelerinin görev süresi, üç yıldır.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: term of Board members is three years. Coded on the Board (Banka Meclisi). Alternatives: Vice Governors 4 years (CBK 3 Annex III) -> 0.25; MPC appointed member 5 years (art. 22/A) -> 0.50. Which body the author treats as 'rest of the board' is untested."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 20 para. 3: re-election of members whose terms expired is permissible.",
+      "quote": "Süreleri biten üyelerin yeniden seçilmeleri caizdir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: members whose terms end may be re-elected (no limit)."
+    },
+    "cbie_board_q10": {
+      "score": 1.0,
+      "option": "No provision for dismissal",
+      "basis": "No provision in Law 1211 on dismissal of elected Board members; checked arts. 15, 19-21 (art. 15(3) 'ibra' = discharge from liability, not removal). Vice Governors: art. 29 applies art. 28 para. 2 (non-policy grounds).",
+      "quote": "",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 1.00 per hypothesis H-2. Caveats: art. 1 makes the Bank subject to private law where the Law is silent (Turkish Commercial Code allows the general assembly to remove directors); if the author codes the Vice Governors, art. 29 -> 28/2 gives 0.83 ('Başkan (Guvernör) Yardımcıları hakkında da 27 nci maddenin birinci fıkrası ve 28 inci maddenin ikinci fıkrası uygulanır')."
+    },
+    "cbie_board_q11": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Law 1211 art. 19 para. 2 (as amended by KHK-703): Board members' duties incompatible with any other office unless based on a special law or Presidential Decree.",
+      "quote": "Üyelerin görevleri, özel bir kanuna veya Cumhurbaşkanlığı Kararnamesine dayanmadıkça, banka dışında teşrii, resmi veya özel her hangi bir görev ile birleşemez.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: members may not hold any other legislative, official or private office unless based on a special law or Presidential Decree. Same reasoning as I.5."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 19 para. 3: higher education and knowledge/experience in banking or economics and public finance.",
+      "quote": "Banka Meclisi üyelerinin yüksek öğrenim görmüş, bankacılık veya iktisat ve maliye alanlarında bilgi ve tecrübe sahibi olmaları şarttır.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Board members must have higher education and knowledge/experience in banking or economics and finance."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 20 para. 2: one third of Board members renewed each year.",
+      "quote": "Her yıl Meclis üyelerinin üçte biri yenilenir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: each year one third of Board members are renewed."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "Law 1211 art. 22/A para. 1: Deputy Minister of Treasury and Finance (or a unit head designated by the Minister) may attend MPC meetings without voting rights. Board (art. 19) has no government representative.",
+      "quote": "Hazine ve Maliye Bakan Yardımcısı veya Bakanın belirleyeceği bir birim amiri toplantılara oy hakkı olmaksızın katılabilir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Deputy Minister of Treasury and Finance or a unit head designated by the Minister may attend [MPC] meetings without voting rights. Participation is optional ('katılabilir'), not mandatory; 1.00 also defensible if the author looks only at the Board."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Law 1211 art. 4 para. 1: Bank determines directly the monetary policy and instruments; art. 4/II(b): inflation target set jointly with the Government, Bank solely authorized and responsible for implementation.",
+      "quote": "Banka, fiyat istikrarını sağlamak için uygulayacağı para politikasını ve kullanacağı para politikası araçlarını doğrudan kendisi belirler.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank itself directly determines the monetary policy and instruments to maintain price stability. Caveat: 'Banka, Hükümetle birlikte enflasyon hedefini tespit eder' (target set jointly with Government) could lead the author to 0.67."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 22(c) Board sets rediscount and advance rates; art. 39 Bank announces rediscount, discount and interest rates set by the Board; art. 4 II(c).",
+      "quote": "Banka, Banka Meclisince zaman zaman tespit edilecek kendi işlemlerinde uygulayacağı reeskont, iskonto ve faiz hadlerini ve açık piyasa politikasının şartlarını ilan eder.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank announces the rediscount, discount and interest rates for its operations as fixed by its Board."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "Banking Law 5411 arts. 82, 93: banks are regulated and supervised by the Banking Regulation and Supervision Agency (BDDK); Law 1211 art. 43 refers to BDDK as supervisor. CBRT supervises only compliance with its own regulations (art. 4) and payment systems.",
+      "quote": "Bankalar ve finansal holding şirketleri ile ... Kurumun gözetim ve denetimine tabi diğer kuruluşların; kuruluş ve faaliyetlerini ... düzenlemek, uygulamak, uygulanmasını sağlamak, uygulamayı izlemek ve denetlemek,",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5411.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Agency (BDDK) regulates, monitors and supervises the establishment and activities of banks and financial holding companies."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "Law 1211 arts. 4/III and 41: Bank is financial and economic adviser and gives opinions only on matters the Government requests; no role in approving or opining on the budget/debt by law. Checked arts. 4, 41, 42.",
+      "quote": "Bu sıfatla Banka, para ve kredi politikası konusunda Hükümetçe incelenmesi istenilecek hususlar hakkında mütalaa beyan eder.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: in this capacity the Bank gives opinions on money and credit policy matters the Government asks it to examine. Opinion only on request, not a legal requirement on budget/debt."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Law 1211 art. 4: price stability primary objective, Bank determines MP directly and exercises its powers independently under its own responsibility; no procedure lets Government override. Art. 26 para. 3: President arbitrates only internal Governor-Board disagreements.",
+      "quote": "Banka, bu Kanun ile kendisine verilen görev ve yetkileri, kendi sorumluluğu altında bağımsız olarak yerine getirir ve kullanır.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank performs and uses its duties and powers independently under its own responsibility. Caveat: art. 26 'Başkan (Guvernör) ile Banka Meclisi arasında mutabakat hasıl olmadığı takdirde, Cumhurbaşkanı hakemlik eder' (President arbitrates Governor-Board disputes); if the author reads this as executive final word the score falls to 0.20/0.00."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Law 1211 art. 4 para. 1-2: primary objective price stability; supports Government growth/employment policies only if not conflicting.",
+      "quote": "Bankanın temel amacı fiyat istikrarını sağlamaktır.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the primary objective of the Bank is to maintain price stability; growth/employment support subordinated ('fiyat istikrarını sağlama amacı ile çelişmemek kaydıyla')."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Law 1211 art. 56 para. 1.",
+      "quote": "Banka, Hazine ile kamu kurum ve kuruluşlarına avans veremez ve kredi açamaz.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank may not grant advances or extend credit to the Treasury and public institutions."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "Law 1211 art. 56: primary-market purchases of Treasury/public debt prohibited; art. 52: outright purchase/sale of securities in open market operations allowed for monetary policy purposes, no quantitative limit.",
+      "quote": "Banka, para politikasının hedefleri çerçevesinde, para arzının ve ekonominin likiditesinin etkin bir şekilde düzenlenmesi amacıyla, Türk Lirası karşılığında menkul kıymet kesin alım satımı ... gibi açık piyasa işlemlerini yapabilir",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: within MP targets the Bank may conduct OMOs such as outright purchases/sales of securities against TL. Art. 52 last para.: OMOs only for MP purposes, not to provide credit to the Treasury — a purpose limit, not a quantitative one. 1.00 ('Not allowed') possible if the author reads art. 52 last para. as a ban on lending."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Law 1211 art. 56: no lending to government permitted; art. 52 OMO terms set by the Bank.",
+      "quote": "Bankaca başvurulacak açık piyasa işlemleri ile bu işlemlerle ilgili usul ve esaslar ... Bankaca belirlenir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: OMOs and their procedures are determined by the Bank. Advances and credit to the Treasury and public institutions are prohibited (art. 56), so there are no financing conditions to code; scored at the most independent option because a prohibition is the tightest limit (§1.1 principle). No hypothesis in conventions.md covers this case — check against author in TRAIN adjudication."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Law 1211 art. 56 prohibits credit to Treasury and public institutions; art. 52 last para.: OMOs not to provide credit to Treasury, public or other institutions.",
+      "quote": "Banka, Hazine ile kamu kurum ve kuruluşlarına avans veremez ve kredi açamaz.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and credit to the Treasury and public institutions are prohibited (art. 56), so there are no financing conditions to code; scored at the most independent option because a prohibition is the tightest limit (§1.1 principle). No hypothesis in conventions.md covers this case — check against author in TRAIN adjudication. Caveat: art. 4/II(d) allows advances to the Savings Deposit Insurance Fund (TMSF) in extraordinary conditions ('olağanüstü hallerde ... bu Fona avans vermeye yetkilidir'); if treated as public-entity lending the score could be 0.33."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "No provision defining a lending limit — lending to government prohibited (Law 1211 art. 56).",
+      "quote": "Banka, Hazine ile kamu kurum ve kuruluşlarına avans veremez ve kredi açamaz.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and credit to the Treasury and public institutions are prohibited (art. 56), so there are no financing conditions to code; scored at the most independent option because a prohibition is the tightest limit (§1.1 principle). No hypothesis in conventions.md covers this case — check against author in TRAIN adjudication."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "No provision on maturity of advances to government — advances prohibited (Law 1211 art. 56).",
+      "quote": "Banka, Hazine ile kamu kurum ve kuruluşlarına avans veremez ve kredi açamaz.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and credit to the Treasury and public institutions are prohibited (art. 56), so there are no financing conditions to code; scored at the most independent option because a prohibition is the tightest limit (§1.1 principle). No hypothesis in conventions.md covers this case — check against author in TRAIN adjudication. Literal silence rule (H-2) would give 0.00."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "No provision on interest on advances to government — advances prohibited (Law 1211 art. 56).",
+      "quote": "Banka, Hazine ile kamu kurum ve kuruluşlarına avans veremez ve kredi açamaz.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances and credit to the Treasury and public institutions are prohibited (art. 56), so there are no financing conditions to code; scored at the most independent option because a prohibition is the tightest limit (§1.1 principle). No hypothesis in conventions.md covers this case — check against author in TRAIN adjudication. See H-Q7 (five-level scale; silence could be 0.25 or 0.50)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 56 para. 1, second sentence.",
+      "quote": "Hazine ile kamu kurum ve kuruluşlarının ihraç ettiği borçlanma araçlarını birincil piyasadan satın alamaz.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank may not purchase debt instruments issued by the Treasury and public institutions in the primary market."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 arts. 5-11 (capital, shares, classes A-D and allocation) and provisional art. 8 (payment of the TL 10m increase from provisions).",
+      "quote": "Söz konusu 10 milyon liralık hisse senetlerine tekabül eden meblağ, Banka nezdinde mevcut provizyonlardan, kanunun yürürlüğe girdiği tarihten itibaren yapılacak ilk Genel Kurul toplantısına kadar defaten karşılanır.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the amount for the TL 10m shares is covered at once from the Bank's provisions before the first General Assembly. Capital structure fully specified; 'initial' capital payment of 1930 itself not restated."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 5: capital TL 25,000,000 divided into 250,000 shares.",
+      "quote": "Bankanın sermayesi 25 000 000 lira olup, her biri yüz liralık 250 000 hisseye ayrılmıştır.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank's capital is TL 25,000,000 divided into 250,000 shares of TL 100."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "Law 1211 art. 5: capital may be increased with the President's approval; no obligation on Government to maintain capital integrity; no mandated quasi-fiscal operations (art. 56 bans credit to public sector).",
+      "quote": "Bu sermaye, Cumhurbaşkanının tasvibiyle artırılabilir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: this capital may be increased with the approval of the President. Fiscal-agent/treasurer role (arts. 4/III, 41) not treated as quasi-fiscal (H-5)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalization in Law 1211; checked arts. 5, 15, 59-62.",
+      "quote": "",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "Law 1211 art. 5: capital increase subject to approval by the President (executive); art. 15(4): General Assembly decides capital increase.",
+      "quote": "Bu sermaye, Cumhurbaşkanının tasvibiyle artırılabilir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: capital may be increased with the President's approval. Executive approval mapped to 'approval by the Treasury' (no act of parliament needed)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 22(ı): the Board prepares the Bank's budget; no provision requiring approval by Government or parliament (checked arts. 15, 22, 42, 58).",
+      "quote": "Bankanın bütçesinin, yıllık faaliyet raporunun, bilanço, kâr ve zarar hesaplarının ve Genel Kurul gündeminin hazırlanması,",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: [Board duty:] preparation of the Bank's budget, annual report, balance sheet and income statements. Absence of external approval read as exclusive right."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 15(2): the General Assembly (an organ of the Bank, art. 13) examines and decides on the balance sheet; art. 58: balance sheet submitted to the Presidency before the GA (information, not approval).",
+      "quote": "Bankanın bilanço, kar ve zarar hesabının tetkiki ile karara bağlanması;",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: [GA duty:] examination of and decision on the balance sheet and income statement. Caveat: Treasury holds >=51% of GA votes (art. 8); author may treat GA adoption as government adoption -> 0.00."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Law 1211 art. 42 para. 1: the President may have the Bank's operations and accounts audited; art. 24: Audit Committee reports copy to the Presidency; independent external audit optional (art. 42 para. 2).",
+      "quote": "Cumhurbaşkanı, Bankanın işlem ve hesaplarını denetlettirebilir. Cumhurbaşkanlığı bu hususta her türlü bilgiyi Bankadan isteyebilir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the President may have the Bank's operations and accounts audited and may request any information. Art. 69 excludes audit under SOE audit law (TBMM audit via budget only). State audit is discretionary ('denetlettirebilir'), hence medium."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Law 1211 art. 60: order of allocation of annual net profit fixed by law; balance to Treasury.",
+      "quote": "Bankanın yıllık safi karı aşağıdaki şekilde dağıtılır:",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the annual net profit is distributed as follows [6% first dividend; up to 5% staff, 10% reserve fund; up to 6% second dividend; balance to Treasury]."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Law 1211 art. 60(c): 10% of the remainder to the reserve fund.",
+      "quote": "Yukarıki yüzde tutarının düşülmesinden sonra kalan miktarın en çok % 5 i, iki aylık maaş tutarını geçmemek üzere Banka mensuplarına ve % 10 u ihtiyat akçesine;",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: after deducting the above percentage, up to 5% of the remainder to staff and 10% to the reserve fund. Note art. 60 last para. (added 2019): accumulated reserves may be added to profit and distributed each year."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim/partial profit payments before year-end in Law 1211; art. 60 distributes annual net profit; art. 57 accounting period = calendar year. Checked arts. 57-61.",
+      "quote": "",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'No' per hypothesis H-2 (untested for V.11). Art. 1 private-law fallback (TCC advance dividends) not applied."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Law 1211 art. 61 para. 2: unrealized FX and gold valuation gains are not included in period profit.",
+      "quote": "Banka lehine oluşan gerçekleşmemiş değerleme farkları, değerlemenin yapıldığı dönem kazancına dahil edilmez",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: unrealized valuation gains in favour of the Bank are not included in the profit of the valuation period."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Law 1211 art. 42 para. 3: Governor reports to the President each April and October; Bank informs the TBMM Planning and Budget Commission twice a year.",
+      "quote": "Başkan (Guvernör) tarafından, Banka faaliyetleri ile uygulanmış ve uygulanacak olan para politikası hakkında her yıl nisan ve ekim aylarında Cumhurbaşkanına rapor sunulur. Banka faaliyetlerine ilişkin olarak, yılda iki defa Türkiye Büyük Millet Meclisi Plan ve Bütçe Komisyonunu bilgilendirir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governor reports to the President on activities and monetary policy each April and October; the Bank informs the Parliament's Planning and Budget Commission twice a year."
+    },
+    "cbie_report_q2": {
+      "score": 0.5,
+      "option": "Discloses financial statements at least once a year, certified by an internal",
+      "basis": "Law 1211 art. 58: annual balance sheet published in the Official Gazette; arts. 23-24: Audit Committee (Bank organ elected by the GA) audits accounts; art. 42 para. 2: independent audit only optional.",
+      "quote": "Banka bilanço, kâr ve zarar hesaplarını bağımsız denetim kuruluşlarına denetlettirebilir.",
+      "url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1211.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank MAY have its balance sheet and income statements audited by independent audit firms (optional). Mandatory certification is by the internal Audit Committee ('Denetleme Kurulu, Bankanın bütün muamele ve hesaplarını denetler', art. 24); publication art. 58 'bilançoyu Resmi Gazete ile yayınlar'."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "country": "Argentina",
+  "iso_a3": "ARG",
+  "imf_country_code": 213,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Carta Orgánica del Banco Central de la República Argentina (Ley 24.144, texto actualizado incl. Ley 26.739 of 2012)",
+      "identifier": "Ley 20.539 texto sustituido por Ley 24.144",
+      "consolidated_url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "InfoLEG texto actualizado (last amendment shown: Ley 26.739, B.O. 28/3/2012)",
+        "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+        "accessed": "2026-10-29",
+        "result": "no change after 2012 shown in consolidated text"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Art. 7 Carta Orgánica (Ley 24.144, text per Decreto 1373/99): President appointed by the Executive with the agreement of the Senate.",
+      "quote": "designados por el Poder Ejecutivo Nacional con acuerdo del Senado de la Nación; durarán seis (6) años en sus funciones pudiendo ser designados nuevamente.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Appointment by the President of the Nation with Senate consent; mapped to the legislative-involvement option (0.50) because a single member of the executive does not decide alone. Alternative reading 0.00 (one member of the executive) if Senate consent is treated as secondary. 'designados por el PEN con acuerdo del Senado' = appointed by the Executive with Senate agreement."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Art. 7: six-year term.",
+      "quote": "designados por el Poder Ejecutivo Nacional con acuerdo del Senado de la Nación; durarán seis (6) años en sus funciones pudiendo ser designados nuevamente.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "durarán seis (6) años = term of six years."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 7: may be appointed again, no limit on number of terms.",
+      "quote": "designados por el Poder Ejecutivo Nacional con acuerdo del Senado de la Nación; durarán seis (6) años en sus funciones pudiendo ser designados nuevamente.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "pudiendo ser designados nuevamente = may be reappointed."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 9: removal by the Executive only for breach of the Charter, disqualifications of art. 8, misconduct or breach of public-official duties, with prior advice of a congressional commission.",
+      "quote": "La remoción de los miembros del directorio será decretada por el Poder Ejecutivo nacional cuando mediare mala conducta o incumplimiento de los deberes de funcionario público, debiéndose contar para ello con el previo consejo de una comisión del Honorable Congreso de la Nación.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Removal for misconduct / breach of duties, decreed by the Executive after advice of a Congress commission."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 8(a): board members (incl. president) may not be government employees or hold other paid posts depending on national, provincial or municipal governments (teaching excepted).",
+      "quote": "No podrán desempeñarse como miembros del directorio: a) Los empleados o funcionarios de cualquier repartición del gobierno nacional y los que tuvieren otros cargos o puestos rentados o remunerados en cualquier forma, que dependiesen directa o indirectamente de los gobiernos nacional, provinciales o municipales",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government employees/officials and holders of other paid public posts cannot be board members."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 6: all board members, including the president, must have proven competence in monetary, banking or finance-related legal matters.",
+      "quote": "Deberán tener probada idoneidad en materia monetaria, bancaria, o legal vinculada al área financiera y gozar de reconocida solvencia moral.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Proven expertise in monetary/banking/legal-financial matters and moral standing."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Art. 7: vice-president and directors appointed by the Executive with Senate agreement (same procedure as the president).",
+      "quote": "designados por el Poder Ejecutivo Nacional con acuerdo del Senado de la Nación; durarán seis (6) años en sus funciones pudiendo ser designados nuevamente.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same mapping as board_q1."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Art. 7: six-year term for vice-president and directors.",
+      "quote": "designados por el Poder Ejecutivo Nacional con acuerdo del Senado de la Nación; durarán seis (6) años en sus funciones pudiendo ser designados nuevamente.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Six-year term."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 7: reappointment allowed without limit.",
+      "quote": "designados por el Poder Ejecutivo Nacional con acuerdo del Senado de la Nación; durarán seis (6) años en sus funciones pudiendo ser designados nuevamente.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "May be reappointed."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 9 applies to all board members ('integrantes del directorio').",
+      "quote": "La remoción de los miembros del directorio será decretada por el Poder Ejecutivo nacional cuando mediare mala conducta o incumplimiento de los deberes de funcionario público, debiéndose contar para ello con el previo consejo de una comisión del Honorable Congreso de la Nación.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same rule as governor."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 8(a) applies to all board members.",
+      "quote": "No podrán desempeñarse como miembros del directorio: a) Los empleados o funcionarios de cualquier repartición del gobierno nacional y los que tuvieren otros cargos o puestos rentados o remunerados en cualquier forma, que dependiesen directa o indirectamente de los gobiernos nacional, provinciales o municipales",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same incompatibility as governor."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 6 qualification requirement applies to all board members.",
+      "quote": "Deberán tener probada idoneidad en materia monetaria, bancaria, o legal vinculada al área financiera y gozar de reconocida solvencia moral.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same requirement as governor."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 58 (transitional): the first board, except president and vice-president, draws lots so that half its members serve only half a term; replacements get full six-year terms. Art. 13: vacancies filled only to complete the period, which preserves the stagger.",
+      "quote": "El primer directorio ... con la excepción del presidente y vicepresidente, dispondrá a través de un sorteo que la mitad de sus integrantes permanezcan en funciones sólo por medio período.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Staggering set by a transitional article; coded Yes because the mechanism is built into the statute. 'half of its members remain in office for only half a term, by lot'."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "Art. 12: the Minister of Economy or his representative may take part in board meetings with voice but no vote.",
+      "quote": "El ministro de Economía y Obras y Servicios Públicos del Poder Ejecutivo nacional, o su representante puede participar con voz, pero sin voto, en las sesiones del directorio.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Participation is optional ('puede'), not mandatory; coded 0.50 because a government representative has a statutory seat without vote. Minister may participate with voice but no vote."
+    },
+    "cbie_policy_q1": {
+      "score": 0.33,
+      "option": "Central bank only advises government",
+      "basis": "Art. 3 (Ley 26.739, 2012): the bank pursues its aims 'within the framework of the policies established by the national government'; art. 29(a): advises the Ministry of Economy and Congress on the exchange regime. Art. 4 last para.: not subject to Executive instructions in exercising its functions.",
+      "quote": "El banco tiene por finalidad promover, en la medida de sus facultades y en el marco de las políticas establecidas por el gobierno nacional, la estabilidad monetaria, la estabilidad financiera, el empleo y el desarrollo económico con equidad social.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Policy framework is set by the government; bank acts within it. Reading between 0.33 and 0.67; 0.33 chosen (stored value of the printed 0.30 option, per H-Q1). Disclosure: codebook.md data note on II.1 lists Argentina 2023 among 0.33 cells — seen in the reference file, not searched. Gloss: 'within the framework of the policies established by the national government'."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 4(b): bank regulates the quantity of money and interest rates; art. 14(c): board fixes interest rates of the bank's credit operations.",
+      "quote": "b) Regular la cantidad de dinero y las tasas de interés y regular y orientar el crédito;",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Regulate the quantity of money and interest rates."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Art. 43: the BCRA supervises financial and exchange activity through the Superintendencia de Entidades Financieras y Cambiarias, which depends directly on the bank's president.",
+      "quote": "El Banco Central de la República Argentina ejercerá la supervisión de la actividad financiera y cambiaria por intermedio de la Superintendencia de Entidades Financieras y Cambiarias, la que dependerá directamente del presidente de la institución.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Supervision exercised by the BCRA through its own Superintendency."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision gives the bank a role in approving or opining on the government budget or debt. Checked arts. 4, 21-27, 29: only fiscal-agent and information duties (art. 25 the bank facilitates Ministry control of loan placements; art. 26 informs the Ministry on monetary situation).",
+      "quote": "ARTICULO 26. — El banco deberá informar al Ministerio de Economía y Finanzas Públicas, sobre la situación monetaria, financiera, cambiaria y crediticia.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only information duties to the Ministry; no budget/debt approval or mandatory opinion."
+    },
+    "cbie_policy_q5": {
+      "score": 0.8,
+      "option": "Government, on policy issues not clearly defined as the central bank's goals",
+      "basis": "No provision on conflict resolution in the Charter (checked arts. 3, 4, 10, 26, 29). Art. 4 last para.: the bank is not subject to orders or instructions of the Executive in exercising its functions; art. 3: aims pursued within the framework of government policies.",
+      "quote": "En el ejercicio de sus funciones y facultades, el banco no estará sujeto a órdenes, indicaciones o instrucciones del Poder Ejecutivo nacional",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit procedure. Bank shielded from Executive instructions within its functions, but its aims sit inside the government's policy framework (art. 3) with broad multiple goals; coded 0.80. Gloss: 'the bank shall not be subject to orders, indications or instructions of the national Executive'."
+    },
+    "cbie_obj": {
+      "score": 0.25,
+      "option": "Price stability together with economic growth/development with no priority",
+      "basis": "Art. 3 (Ley 26.739): monetary stability, financial stability, employment and economic development with social equity, no ordering, within government policies.",
+      "quote": "promover, en la medida de sus facultades y en el marco de las políticas establecidas por el gobierno nacional, la estabilidad monetaria, la estabilidad financiera, el empleo y el desarrollo económico con equidad social.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Monetary stability, financial stability, employment and economic development with social equity — no priority."
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "Art. 20: temporary advances up to 12% of the monetary base plus up to 10% of government cash revenue of the last 12 months, plus an exceptional additional 10% of revenue for up to 18 months.",
+      "quote": "El banco podrá hacer adelantos transitorios al Gobierno nacional hasta una cantidad equivalente al doce por ciento (12%) de la base monetaria ... Podrá, además, otorgar adelantos hasta ... el diez por ciento (10%) de los recursos en efectivo",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Combined ceiling well above 15% of revenue (12% of base + 10% + 10% of revenue)."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "Art. 18(a): bank may buy and sell public securities at market prices, no quantitative limit; art. 22: as fiscal agent it may not subscribe issues on its own account (no primary-market purchases).",
+      "quote": "a) Comprar y vender a precios de mercado, en operaciones de contado y a término, títulos públicos, divisas y otros activos financieros con fines de regulación monetaria, cambiaria, financiera y crediticia.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Secondary-market purchases of government paper allowed without limit; primary subscription barred by art. 22. Gloss: buy and sell public securities at market prices for monetary, exchange, financial and credit regulation."
+    },
+    "cbie_lending_q3": {
+      "score": 0.67,
+      "option": "Specified by the bank charter",
+      "basis": "Art. 20 sets amount ceilings and 12/18-month repayment terms in the Charter itself; interest not specified.",
+      "quote": "Los adelantos a que se refiere el párrafo anterior deberán ser reembolsados dentro de los doce (12) meses de efectuados.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Amount and maturity fixed by statute. Advances must be repaid within 12 months."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Art. 19(a): loans to national government, banks, provinces and municipalities prohibited except art. 20 (advances to the national government only); art. 19(c): no loans to non-financial persons.",
+      "quote": "a) Conceder préstamos al gobierno nacional, a los bancos, provincias y municipalidades, excepto lo prescripto en el artículo 20;",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibited: loans to national government, banks, provinces and municipalities, except art. 20 (national government only)."
+    },
+    "cbie_lending_q5": {
+      "score": 0.67,
+      "option": "As a percentage of central bank capital or other liabilities",
+      "basis": "Art. 20: first limit = 12% of the monetary base (currency plus banks' sight deposits at the BCRA, i.e. central bank liabilities); second and exceptional limits = 10% each of government cash revenue.",
+      "quote": "El banco podrá hacer adelantos transitorios al Gobierno nacional hasta una cantidad equivalente al doce por ciento (12%) de la base monetaria ... Podrá, además, otorgar adelantos hasta ... el diez por ciento (10%) de los recursos en efectivo",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Mixed definition (CB liabilities and government revenue). Coded on the first-listed limit (monetary base = CB liabilities, 0.67); alternative 0.33 if the revenue limit is taken as defining."
+    },
+    "cbie_lending_q6": {
+      "score": 0.67,
+      "option": "Within 1 year",
+      "basis": "Art. 20: ordinary advances repayable within 12 months; exceptional advances within 18 months.",
+      "quote": "Los adelantos a que se refiere el párrafo anterior deberán ser reembolsados dentro de los doce (12) meses de efectuados.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Ordinary advances 12 months; exceptional tranche 18 months (would be 0.33). Coded on the ordinary regime."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "No provision on the interest rate of advances to government; checked arts. 20, 21, 24.",
+      "quote": "",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence coded with printed option 0.50 per H-2. H-Q7 hypothesis (silence = 0.25, inherited CWN scale) not applied because codebook forbids 0.25 without a TRAIN-confirmed rule; conventions.md lists Argentina among 2023 0.25 cells — adjudicate in TRAIN."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 22: in placing government securities as fiscal agent, the bank may not take subscriptions on its own account.",
+      "quote": "El banco podrá colocar los valores en venta directa en el mercado o mediante consorcios financieros. Podrá promover y fiscalizar el funcionamiento de éstos. No podrá tomar suscripciones por cuenta propia.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition worded within the fiscal-agent placement article; read as a ban on primary-market purchases. 'It may not take subscriptions on its own account'."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Art. 5: capital is whatever the initial balance sheet shows; no provision on payment of capital (second paragraph vetoed by Decreto 1860/92).",
+      "quote": "El Capital del banco quedará establecido en el balance inicial que se presentará al momento de promulgarse la presente ley.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital set by initial balance sheet; no payment provisions."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Art. 5: capital not quantified in the statute.",
+      "quote": "El Capital del banco quedará establecido en el balance inicial que se presentará al momento de promulgarse la presente ley.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No amount stated."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "Art. 38: losses charged to reserves, then to capital; the clause obliging government to restore capital was vetoed (Decreto 1860/92, art. 13). No provision on government capitalization. Art. 17(f) only permits productive-investment advances to banks (not mandated quasi-fiscal operations, per H-5).",
+      "quote": "Las pérdidas que experimente el banco en un ejercicio determinado se imputarán a las reservas que se hayan constituido en ejercicios precedentes y si ello no fuera posible afectarán al capital de la institución.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per H-5 (hypothesis) art. 17(f) development lending is permissive, not quasi-fiscal. Silence on recapitalization → 0.33. Losses charged to reserves, then to capital."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalization; checked arts. 5, 38 (government restoration clause vetoed by Decreto 1860/92).",
+      "quote": "",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No provision; per H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision in the Charter on treasury transfers to the bank; checked arts. 5, 38, 40. Any transfer would need a budget appropriation (Ley 24.156 applies to the bank per art. 40).",
+      "quote": "",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence; coded on the 'absent' end per H-2 (hypothesis)."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Art. 15(e): the board drafts the annual budget and sends it 'for approval' to an outside authority (the words 'al Honorable Congreso' were vetoed; Ley 25.780 version naming the Senate was observed). Art. 40: Ley 24.156 applies for budget verification.",
+      "quote": "e) Elaborar y remitir para su aprobación, antes del 30 de setiembre de cada año, el presupuesto anual de gastos, el cálculo de recursos y los sueldos del personal del banco.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Budget is sent for approval outside the bank; approving authority not named in the text. Gloss: draft and send for approval, before 30 September, the annual expense budget."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 15(f): the board approves the balance sheet, income statement and annual report.",
+      "quote": "f) Aprobar el balance general, la cuenta de resultados y la memoria.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board approves balance sheet and results."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 40: external control of the BCRA is entrusted to the Auditoría General de la Nación (state audit body), in addition to Executive-appointed síndicos (art. 36) and external auditors (art. 39).",
+      "quote": "El control externo del BANCO CENTRAL DE LA REPUBLICA ARGENTINA estará a cargo de la Auditoría General de la Nación.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "External control by the national audit office."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Art. 38: non-capitalized profits go to general and special reserves until 50% of capital, remainder transferred to the government.",
+      "quote": "Las utilidades que no sean capitalizadas se utilizarán para el fondo de reserva general y para los fondos de reserva especiales, hasta que los mismos alcancen el CINCUENTA POR CIENTO (50%) del capital del Banco.",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Profit allocation rule set in art. 38."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.67,
+      "option": "The decision is left to the discretion of the central bank",
+      "basis": "Art. 14(f): the board determines sums for capital and reserves under art. 38; art. 38 sets only a 50%-of-capital ceiling.",
+      "quote": "f) Determinar las sumas que corresponde destinar a capital y reservas de acuerdo con lo dispuesto en el artículo 38;",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board decides amounts, statute gives a cap not a formula. Alternative 1.00 if the 50% cap is read as an objective criterion. Gloss: determine the sums to allocate to capital and reserves."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim/partial profit payments; art. 34 fixes an annual financial year closing 31 Dec and art. 38 transfers only residual annual profits. Checked arts. 34, 38.",
+      "quote": "",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'No' (per H-2, to be tested in TRAIN)."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision excluding unrealized gains from distributable profits; art. 34 requires generally accepted accounting standards, art. 38 distributes all non-capitalized profits. Checked arts. 34, 38.",
+      "quote": "",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'not excluded' (per H-2, to be tested)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Art. 10(i): annual report to Congress and appearance before congressional committees at least once each ordinary session; art. 26: informs the Ministry of Economy; art. 42: publishes objectives and plans before each year.",
+      "quote": "i) Deberá presentar un informe anual sobre las operaciones del banco al Honorable Congreso de la Nación. A su vez deberá comparecer ante las comisiones ... al menos una vez durante el período ordinario",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual report to Congress plus committee hearings; information to Ministry."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Art. 39: financial statements must carry the opinion of external auditors chosen by the board from a register, with rotation; report sent to Executive and Congress. Art. 34: generally accepted standards.",
+      "quote": "Los estados contables del banco deberán contar con la opinión de auditores externos, designados por el directorio entre aquellos que se encuentren inscriptos en un registro especial",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/65000-69999/66194/texact.htm",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Financial statements require opinion of external auditors."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

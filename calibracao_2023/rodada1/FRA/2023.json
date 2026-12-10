@@ -1,0 +1,533 @@
+{
+  "country": "France",
+  "iso_a3": "FRA",
+  "imf_country_code": 132,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Code monétaire et financier, Partie législative, Livre Ier, Titre IV 'La Banque de France' (arts. L141-1 to L144-5); read in codes.droit.org consolidation (edition 2026-10-02) with per-article version tags; all cited articles last amended on or before 2023 (later amendments to L141-4 in 2025 and L144-1 in 2026 not relevant)",
+      "identifier": "LEGITEXT000006072026 / LEGISCTA000006154627",
+      "consolidated_url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072026/LEGISCTA000006154627/",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Code monétaire et financier, Partie réglementaire, Livre Ier, Titre IV (arts. R141-1 to R144-14), decree provisions delegated by L144-4",
+      "identifier": "LEGITEXT000006072026 (partie réglementaire)",
+      "consolidated_url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Code monétaire et financier, arts. L612-1, L612-5, L612-18 (ACPR)",
+      "identifier": "LEGITEXT000006072026",
+      "consolidated_url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Légifrance section Titre IV (dated 2023-12-31)",
+        "url": "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072026/LEGISCTA000006154627/2023-12-31/",
+        "accessed": "2026-10-29",
+        "result": "HTTP 403 to scripts; not used"
+      },
+      {
+        "source": "codes.droit.org CMF PDF (Légifrance API data), per-article last-modification tags",
+        "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text; cited articles unchanged since <=2023"
+      },
+      {
+        "source": "cbidata.org reprint 'Statute of Banque de France' 2015-06 (English)",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/FR_CBSR_2015-06_Statute%20of%20Banque%20de%20France%20(FRA).pdf",
+        "accessed": "2026-10-29",
+        "result": "consistency check of L141-1, L141-3"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "CMF art. L142-8 al. 7",
+      "quote": "Le gouverneur et les deux sous-gouverneurs sont nommés par décret en Conseil des ministres pour une durée de six ans renouvelable une fois.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governor and two deputy governors appointed by decree in the Council of Ministers for six years, renewable once. Council of Ministers = executive collectively. Constitutional parliamentary-hearing procedure (Const. art. 13) not read in this run and not scored."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "CMF art. L142-8 al. 7",
+      "quote": "Le gouverneur et les deux sous-gouverneurs sont nommés par décret en Conseil des ministres pour une durée de six ans renouvelable une fois.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year term."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "CMF art. L142-8 al. 7",
+      "quote": "Le gouverneur et les deux sous-gouverneurs sont nommés par décret en Conseil des ministres pour une durée de six ans renouvelable une fois.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'renouvelable une fois' = renewable once, i.e. at most two terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "CMF art. L142-8 al. 8",
+      "quote": "Il ne peut être mis fin, avant terme, à leurs fonctions que s'ils deviennent incapables d'exercer celles-ci ou commettent une faute grave, par révocation sur demande motivée du conseil général statuant à la majorité des membres autres que l'intéressé.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: term can be ended early only for incapacity or serious misconduct, by revocation on a reasoned request of the General Council. Non-policy grounds only."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CMF art. L142-8 al. 9",
+      "quote": "Les fonctions du gouverneur et des sous-gouverneurs sont exclusives de toute autre activité professionnelle publique ou privée, rémunérée ou non [...] Ils ne peuvent exercer de mandats électifs.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: functions exclusive of any other public or private professional activity (exceptions only for teaching / international bodies with General Council approval); no elective mandates."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "CMF art. L142-8 (whole article checked)",
+      "quote": "La limite d'âge applicable à l'exercice de ces fonctions est fixée à soixante-cinq ans.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: only an age limit (65) is set; no professional/competence requirement for the governor in L142-8 (contrast L142-3 I 2°-3° for appointed council members). Silence coded 'No' per hypothesis H-2."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "CMF art. L142-3 I 1°-5°; L142-8 al. 7",
+      "quote": "2° Deux membres nommés par le président de l'Assemblée nationale et deux membres nommés par le président du Sénat [...] 3° Deux membres nommés en conseil des ministres, sur proposition du ministre chargé de l'économie",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Board = Conseil général (administers the bank, L142-2). Besides governor: 2 deputy governors + 2 members appointed by Council of Ministers (executive, 4), 2+2 appointed by presidents of the National Assembly and Senate (legislative, 4), 1 elected staff representative, ACPR vice-president ex officio. Split executive/legislative; 0.50 chosen as the legislative-involvement reading; 0.25 (executive collectively) is the alternative if the author treats the deputy governors as 'rest of the board'."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "CMF art. L142-3 I al. 7; L142-8 al. 7",
+      "quote": "Le mandat des membres du conseil général mentionnés aux 1° à 4° est de six ans sous réserve des dispositions prévues au neuvième alinéa.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year mandate for council members (governor, deputies, appointed members, staff representative)."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "CMF arts. L142-3 (silent on renewal of 2°-3° members), L142-8 al. 7 (deputies renewable once), R142-6 (staff representative re-eligible)",
+      "quote": "Le conseiller général représentant le personnel de la Banque de France est élu au scrutin uninominal majoritaire à un tour. Il est rééligible.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy governors: renewable once (0.50). Appointed council members: no limit on reappointment (L142-3 silent) and staff representative expressly re-eligible (R142-6). Most non-governor board members reappointable without limit -> 'Yes'; per hypothesis H-2 on silence. Alternative 0.50 if the author looks only at the deputies."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "CMF art. L142-8 al. 8 (deputy governors); L142-3 (no dismissal clause for other members)",
+      "quote": "Il ne peut être mis fin, avant terme, à leurs fonctions que s'ils deviennent incapables d'exercer celles-ci ou commettent une faute grave",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: deputy governors removable only for incapacity or serious misconduct. L142-3 contains no dismissal clause for appointed members (silence = 'no provision' 1.00 under H-2). Combined reading: non-policy reasons only."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "CMF art. L142-3 I al. 11; L142-8 al. 9",
+      "quote": "Les fonctions des membres nommés en application des 2°, 3° et 5° ne sont pas exclusives d'une activité professionnelle, après accord du conseil général [...] Ces mêmes membres ne peuvent pas exercer de mandat parlementaire.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointed members may keep a professional activity only with General Council approval (conflict-of-interest and BdF-independence check) and cannot hold a parliamentary mandate; deputies' functions are exclusive of any other activity. No explicit ban on ministerial office for appointed members; coded 'prohibited' because authorisation lies with the bank, not the executive (alternative 0.00)."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CMF art. L142-3 I 2°-3°",
+      "quote": "compte tenu de leur compétence et de leur expérience professionnelle dans les domaines financier ou économique",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointed members chosen for their competence and professional experience in financial or economic fields."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CMF art. L142-3 I al. 8",
+      "quote": "A compter du 1er janvier 2009, le renouvellement des membres visés au 2° s'opère par moitié tous les trois ans.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: parliament-appointed members renewed by half every three years (staggered terms)."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "CMF art. L142-3 II al. 4-5",
+      "quote": "Un censeur, ou son suppléant, nommé par le ministre chargé de l'économie, assiste aux séances du conseil général. Il peut soumettre des propositions de décision à la délibération du conseil.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a censor appointed by the Economy Minister attends General Council meetings and may propose decisions; he has no vote, but decisions are final unless he opposes them (suspensive veto, al. 5). Government representative present without voting rights."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "CMF art. L141-1 al. 1 and 3",
+      "quote": "Dans l'exercice des missions qu'elle accomplit à raison de sa participation au Système européen de banques centrales, la Banque de France [...] ne peut ni solliciter ni accepter d'instructions du Gouvernement ou de toute personne.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BdF participates in ESCB tasks and may neither seek nor accept government instructions. Monetary policy formulated within the Eurosystem with no government role; national law cross-refers to the Treaty (H-4)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CMF art. L141-1 al. 1",
+      "quote": "La Banque de France fait partie intégrante du Système européen de banques centrales [...] et participe à l'accomplissement des missions et au respect des objectifs qui sont assignés à celui-ci par le traité.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: policy rates set within the ESCB/Eurosystem of which BdF is an integral part; no government role in national law (H-4 cross-reference)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "CMF arts. L612-1 I, L612-5 1°, L612-18",
+      "quote": "L'Autorité de contrôle prudentiel et de résolution dispose de l'autonomie financière, dans la limite des dotations que la Banque de France lui attribue. [...] Ce budget constitue un budget annexe de la Banque de France.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: supervision exercised by the ACPR, an independent authority whose supervisory college is chaired by the BdF governor (L612-5 1°) and whose budget is an annex of the BdF budget (L612-18, version of 29 Dec 2023). Shared with BdF, not the central bank alone. L612-1/L612-5 read in the 2026 consolidation; later amendments do not touch these features."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "CMF Livre I Titre IV (arts. L141-1 to L144-5) checked",
+      "quote": "la Banque de France apporte son soutien à la politique économique générale du Gouvernement.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BdF supports the government's general economic policy; no provision gives BdF a role in approving or opining on the government budget or debt. Silence per H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "CMF art. L141-1 al. 2-3",
+      "quote": "Dans ce cadre, et sans préjudice de l'objectif principal de stabilité des prix, la Banque de France apporte son soutien à la politique économique générale du Gouvernement.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: support to government policy is without prejudice to the primary objective of price stability; no government override or conflict procedure; BdF may not accept instructions (al. 3). The censor's veto (L142-3 II) covers only General Council decisions on non-ESCB matters."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "CMF art. L141-1 al. 2",
+      "quote": "Dans ce cadre, et sans préjudice de l'objectif principal de stabilité des prix, la Banque de France apporte son soutien à la politique économique générale du Gouvernement.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: price stability is the primary objective; support to government economic policy is subordinate. Financial-stability role (L141-5-1) is joint with the HCSF and not ranked above price stability."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "CMF art. L141-3 al. 1",
+      "quote": "Il est interdit à la Banque de France d'autoriser des découverts ou d'accorder tout autre type de crédit au Trésor public ou à tout autre organisme ou entreprise publics. L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: overdrafts or any other credit to the Treasury or any other public body or undertaking prohibited; direct purchase of their debt instruments prohibited."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "CMF art. L141-3 al. 1",
+      "quote": "Il est interdit à la Banque de France d'autoriser des découverts ou d'accorder tout autre type de crédit au Trésor public ou à tout autre organisme ou entreprise publics. L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: any credit facility to the State and public bodies prohibited and direct (primary-market) purchase prohibited. Coded 'not allowed'; secondary-market purchases are not addressed by the national law (alternative 0.50/0.75)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "CMF art. L141-3 al. 1",
+      "quote": "Il est interdit à la Banque de France d'autoriser des découverts ou d'accorder tout autre type de crédit au Trésor public ou à tout autre organisme ou entreprise publics. L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to government prohibited outright, so no financing conditions can be set by the executive; coded at the maximum (assumed author convention when advances are prohibited; not in conventions.md, to confirm in TRAIN)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "CMF art. L141-3 al. 1 and 3",
+      "quote": "Il est interdit à la Banque de France d'autoriser des découverts ou d'accorder tout autre type de crédit au Trésor public ou à tout autre organisme ou entreprise publics. L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition extends to the Treasury and all other public bodies and undertakings (public credit institutions only for normal liquidity provision on equal terms with private ones). No public borrower permitted; coded at maximum (prohibition convention, to confirm)."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "CMF art. L141-3 al. 1",
+      "quote": "Il est interdit à la Banque de France d'autoriser des découverts ou d'accorder tout autre type de crédit au Trésor public ou à tout autre organisme ou entreprise publics. L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending prohibited (limit effectively zero); coded at maximum per assumed prohibition convention, to confirm in TRAIN."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "CMF art. L141-3 al. 1",
+      "quote": "Il est interdit à la Banque de France d'autoriser des découverts ou d'accorder tout autre type de crédit au Trésor public ou à tout autre organisme ou entreprise publics. L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending prohibited; maturity question moot; coded at maximum per assumed prohibition convention, to confirm in TRAIN."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "CMF art. L141-3 al. 1",
+      "quote": "Il est interdit à la Banque de France d'autoriser des découverts ou d'accorder tout autre type de crédit au Trésor public ou à tout autre organisme ou entreprise publics. L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending prohibited; interest question moot; coded at maximum per assumed prohibition convention (H-Q7 five-level scale not triggered)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CMF art. L141-3 al. 1",
+      "quote": "L'acquisition directe par la Banque de France de titres de leur dette est également interdite.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: direct acquisition of public-sector debt securities by BdF is prohibited."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "CMF arts. L142-1, L144-4, R144-10",
+      "quote": "La Banque de France est une institution dont le capital appartient à l'Etat.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: capital belongs to the State; R144-10 fixes the amount but no article describes how the capital is paid in. Silence per H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CMF art. R144-10 (delegated by L144-4)",
+      "quote": "Le capital de la Banque de France est de 1 milliard d'euros.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: capital is EUR 1 billion. Set by Conseil d'Etat decree to which L144-4 expressly delegates the capital amount; counted as statute per hypothesis H-3."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "CMF Livre I Titre IV (L141-1 to L144-5; R141-1 to R144-14) checked; L144-4; L141-7",
+      "quote": "Il précise notamment le montant du capital de la Banque de France, les modalités d'établissement de son budget annuel, de financement de ses investissements, de présentation et d'arrêté des comptes, d'affectation du résultat annuel",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "No provision on maintaining capital integrity or on government recapitalisation; capital amount left to decree (L144-4). Services to the State must be remunerated to cover costs (L141-7), so no quasi-fiscal mandate. Silence coded 0.33; alternative 0.67."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "CMF Livre I Titre IV checked; L144-4",
+      "quote": "Un décret en Conseil d'Etat fixe les modalités d'application du présent titre.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No automatic recapitalisation arrangement anywhere in the Title; silence per H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "CMF arts. L144-4, R144-10",
+      "quote": "Le capital de la Banque de France est de 1 milliard d'euros.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "No explicit rule on treasury-to-bank transfers. Capital is fixed by government decree (L144-4/R144-10), so any capital injection would require an executive act; coded 0.50 by inference. Alternative 0.00 if the author treats silence as requiring legislation."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CMF art. L142-2 al. 4; R144-1",
+      "quote": "Le conseil général délibère également de l'emploi des fonds propres et établit [...] les budgets prévisionnels et rectificatifs de dépenses, arrête le bilan et les comptes de la banque",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the General Council establishes the forecast and amending expenditure budgets; no government approval required. Caveat: the minister-appointed censor may oppose General Council decisions (L142-3 II)."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "CMF art. L142-2 al. 4; R144-3",
+      "quote": "Le conseil général délibère également de l'emploi des fonds propres et établit [...] les budgets prévisionnels et rectificatifs de dépenses, arrête le bilan et les comptes de la banque",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the General Council adopts the balance sheet and accounts (R144-3: governor closes the accounts, General Council rules on them within four months)."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "CMF art. L142-2 al. 5; R144-8; R144-13",
+      "quote": "Le conseil général désigne deux commissaires aux comptes chargés de vérifier les comptes de la Banque de France.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: General Council appoints two statutory auditors (on ECB Governing Council recommendation and EU Council approval, R144-8). No state audit agency audits the accounts under the statute; R144-13 only lets the Inspection générale des finances verify annex establishments and branches (alternative 0.00 if read as state audit). Code des juridictions financières searched: no BdF-specific provision."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "CMF art. R144-4 al. 3 (delegated by L144-4); L142-2 al. 4",
+      "quote": "Le conseil général décide enfin de la proposition d'affectation du solde du résultat net à toutes réserves extraordinaires ou spéciales, au report à nouveau et au dividende versé à l'Etat. Cette proposition est soumise à l'approbation du ministre chargé de l'économie.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: after statutory deductions, the General Council proposes allocation of the balance (reserves, carry-forward, dividend to the State), subject to approval by the Economy Minister. Bank proposes, government approves; H-3 (decree delegated by act)."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "CMF art. R144-4 al. 2",
+      "quote": "Un prélèvement de 5 % sur le résultat net de l'exercice est ensuite affecté à une réserve spécifique qui cesse d'être dotée lorsqu'elle atteint un montant égal au double du capital de la Banque de France.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 5% of net profit to a specific reserve until it equals twice the capital. Objective statutory rule; additional reserves are part of the minister-approved proposal (al. 3). H-3 applies."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "CMF arts. R144-3, R144-4",
+      "quote": "Le conseil général est réuni dans les quatre mois de la clôture de l'exercice pour délibérer et statuer sur les comptes annuels de l'exercice écoulé.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: accounts and allocation of results (incl. dividend) decided after year-end; no provision for interim payments. Silence read as 'No' per H-2 (to test)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "CMF art. R144-6 al. 1",
+      "quote": "Les règles obligatoires de comptabilisation et d'évaluation arrêtées en vue de l'établissement du bilan consolidé du Système européen de banques centrales [...] s'appliquent à l'établissement des comptes annuels de la Banque de France",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: ESCB mandatory accounting/valuation rules apply to ESCB-related operations; the law does not explicitly exclude unrealised gains from distributable profit. Coded 'No' by reference to ESCB rules / silence per H-2."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "CMF art. L143-1 al. 1-2",
+      "quote": "Le gouverneur de la Banque de France adresse au Président de la République et au Parlement, au moins une fois par an, un rapport sur les opérations de la Banque de France, la politique monétaire qu'elle met en oeuvre",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governor sends the President of the Republic and Parliament, at least once a year, a report on BdF operations and monetary policy; heard by both finance committees."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "CMF arts. L143-1 al. 3, L142-2 al. 5, R144-6 al. 3, R144-8",
+      "quote": "Les comptes de la Banque de France, ainsi que le rapport des commissaires aux comptes, sont transmis aux commissions des finances de l'Assemblée nationale et du Sénat.",
+      "url": "https://codes.droit.org/PDF/Code%20mon%C3%A9taire%20et%20financier.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: annual accounts and statutory auditors' report sent to both finance committees; two external auditors verify the accounts. Caveat: R144-6 lets the General Council limit the detail of published statements (alternative 0.25)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

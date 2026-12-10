@@ -1,0 +1,509 @@
+{
+  "country": "India",
+  "iso_a3": "IND",
+  "imf_country_code": 534,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Reserve Bank of India Act, 1934 (as amended by the Finance Act, 2022; RBI reprint, cbidata.org 2022-04)",
+      "identifier": "Act No. 2 of 1934",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "cbidata.org catalogue (latest entry 2022-04 reprint)",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+        "accessed": "2026-10-29",
+        "result": "no change"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(1)(a)",
+      "quote": "a Governor and not more than four Deputy Governors to be appointed by the Central Government",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "'Central Government' named as an institution -> 0.25 (I.1 coding note; R-G1-2)."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(4)",
+      "quote": "The Governor and a Deputy Governor shall hold office for such term not exceeding five years as the Central Government may fix when appointing them, and shall be eligible for re-appointment.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Bare ceiling coded at statutory maximum (OC-1 interim; I.2 coding note cites IND s.8(4) -> 0.50). 'as the Central Government may fix' is close to the GBR 'or shorter period' pattern, hence review."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(4)",
+      "quote": "shall be eligible for re-appointment",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment allowed with no numerical limit."
+    },
+    "cbie_board_q4": {
+      "score": 0.0,
+      "option": "At the executive branch's discretion",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.11(1)",
+      "quote": "The Central Government may remove from office the Governor, or a Deputy Governor or any other Director or any member of a Local Board.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Removal clause names the executive and gives no grounds -> 0.00 per I.4 coding note (CHN pattern). C-9 notes IND I.4 is a suspected author error in the official data (R-G3-2 cites IND 0.83); coded from text, flagged."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(2)",
+      "quote": "The Governor and Deputy Governors shall devote their whole time to the affairs of the Bank",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Whole-time clause with Board-permitted honorary work -> 1.00 (R-G2-2, I.5 coding note IND s.8(2))."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) ss.8, 10; no provision setting qualifications for the Governor or Central Board directors (checked ss.8-12)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 silence -> 0.00. s.10 lists only disqualifications (R-G2-3 coding note: negative disqualifications do not count). MPC external members (s.45ZC) have expertise criteria, but the coded board is the Central Board (I.6 coding note, R-G3-8/I.14 use the Central Board)."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(1)(a)-(d)",
+      "quote": "four Directors to be nominated by the Central Government ... ten Directors to be nominated by the Central Government",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "I.7 coding note: IND 'nominated by the Central Government' -> 0.25 (R-G2-5)."
+    },
+    "cbie_board_q8": {
+      "score": 0.25,
+      "option": "Equal to 4 years",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(4)",
+      "quote": "A Director nominated under clause (c) of sub-section (1) shall hold office for a period of four years",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Rest of the Central Board = mainly the ten s.8(1)(c) directors (4 years). Deputy Governors: ceiling of 5 years (would be 0.50); s.8(1)(d) officials at pleasure (0.00). Mixed board components, flagged."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(4) proviso (Act 4 of 2013)",
+      "quote": "Provided that any such Director shall not be appointed for more than two terms, that is, for a maximum period of eight years either continuously or intermittently.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Cap on terms for s.8(1)(c) directors (0.50, I.3 coding note). Deputy Governors reappointable without limit (s.8(4)); s.8(7) general re-nomination. Mixed components: OC-3 / R-G2-11, coded on the component used in I.7-I.8."
+    },
+    "cbie_board_q10": {
+      "score": 0.0,
+      "option": "At the executive branch's discretion",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.11(1)",
+      "quote": "The Central Government may remove from office the Governor, or a Deputy Governor or any other Director",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Same removal clause as the Governor -> I.10 = I.4 (R-G3-2, C-9). Inherits the I.4 flag."
+    },
+    "cbie_board_q11": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(1)(d), s.10(1)(a), s.10(3)",
+      "quote": "No person may be a Director or a member of a Local Board who - (a) is a salaried Government official",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Two government officials sit on the Board by statute (s.8(1)(d)); other directors barred -> 0.50 (R-G3-8, IND cited)."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) ss.8-10; no provision setting professional qualifications for nominated directors",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 silence -> 0.00; s.10 disqualifications only. s.9(1) local-board 'territorial and economic interests' is a representation rule (R-G3-10)."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(4), s.12(5); no provision for standing rotation of board terms",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 silence; s.12(5) casual-vacancy fill for unexpired term is term-continuity, not staggering (R-G3-11)."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.8(1)(d), s.8(3)",
+      "quote": "the Director nominated under clause (d) of sub-section (1) may attend any meeting of the Central Board and take part in its deliberations but shall not be entitled to vote",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory non-voting government member -> 0.50 (I.14 coding note IND). MPC (s.45ZB) has no government member; s.45ZI(9) government may only convey written views."
+    },
+    "cbie_policy_q1": {
+      "score": 0.33,
+      "option": "Central bank only advises government",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.7(1); s.45ZB(3); Preamble (Finance Act 2016)",
+      "quote": "The Central Government may from time to time give such directions to the Bank as it may, after consultation with the Governor of the Bank, consider necessary in the public interest.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Government directive power (R-G4-1 -> 0.33). H-1 v2 lists IND 2016 II.1 as frozen across the MPC reform, so the pre-2016 reading (directive power, no body vested) is applied. Under C-6 the MPC's s.45ZB(3) vesting would otherwise give 0.67 (R-G4-2). II.5 < 1 caps II.1 below 1."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.45ZB(3)-(4)",
+      "quote": "The Monetary Policy Committee shall determine the Policy Rate required to achieve the inflation target. (4) The decision of the Monetary Policy Committee shall be binding on the Bank.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "MPC is a committee 'of the Bank' (s.45ZB(1))."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.42(6)(b)(ii) (cross-ref. Banking Regulation Act 1949 s.35); s.17(15A)",
+      "quote": "which is, in the opinion of the Bank after making an inspection under section 35 of the Banking Regulation Act, 1949, conducting its affairs to the detriment of the interests of its depositors",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "RBI inspects and regulates banks under BR Act 1949 (country-sources note). BR Act text itself not retrieved (indiacode/RBI download failed); evidence read in the RBI Act cross-reference."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) ss.20, 21(2), 21A; no provision giving the Bank a role in approving the budget",
+      "quote": "shall entrust the Bank, on such conditions as may be agreed upon, with the management of the public debt and with the issue of any new loans",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Debt-agent role only -> 0.00 (R-G4-5, never 0.50)."
+    },
+    "cbie_policy_q5": {
+      "score": 0.0,
+      "option": "The executive branch has unconditional priority",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.7(1)",
+      "quote": "The Central Government may from time to time give such directions to the Bank as it may, after consultation with the Governor of the Bank, consider necessary in the public interest.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Directive power with consultation only -> 0.00 (R-G4-6 cites IND s.7)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) Preamble (para. 3, Finance Act 2016); s.45ZA",
+      "quote": "AND WHEREAS the primary objective of the monetary policy is to maintain price stability while keeping in mind the objective of growth",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "'primary' price stability with subordinate growth wording; OC-2 / R-G4-10 caveat record IND (2016) at 1.00. Interim rule applied."
+    },
+    "cbie_lending_q1": {
+      "score": 0.0,
+      "option": "No legal limits on lending",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(5)",
+      "quote": "the making to the Central Government and State Governments of advances repayable in each case not later than three months from the date of the making of the advance",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances permitted with no quantified cap in the statute (limits set by agreement outside the Act) -> 0.00 (R-G5-1; IND q1 0 cited). Not a zero cascade: dedicated article coded item by item (R-G5-7)."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(8)",
+      "quote": "the Purchase and sale of securities of the Central Government or a State Government of any maturity",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "General power to buy/sell government securities, no primary-market ban -> 0.25 (R-G5-6(i), IND s.17(8) cited)."
+    },
+    "cbie_lending_q3": {
+      "score": 0.67,
+      "option": "Specified by the bank charter",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(5)",
+      "quote": "advances repayable in each case not later than three months from the date of the making of the advance",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Generic 'the Bank shall be authorized' with statutory maturity term; no bank organ expressly decides -> 0.67 (R-G5-9, CAN analogue)."
+    },
+    "cbie_lending_q4": {
+      "score": 0.67,
+      "option": "Government plus local governments",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(4), s.17(5)",
+      "quote": "the making to local authorities, scheduled banks, State co-operative banks and State Financial Corporations of loans and advances",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Central + State governments (s.17(5)) and local authorities (s.17(4)); financial public bodies treated as banks -> 0.67 (R-G5-10, IND cited)."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(5); no provision quantifying a limit on advances to government",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No limit in the CB statute -> 0.00 (R-G5-1, H-2 table)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(5)",
+      "quote": "advances repayable in each case not later than three months from the date of the making of the advance",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 0.25,
+      "option": "Interest rates not specified in law",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(5); no provision on interest for government advances",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Five-level scale: silence -> 0.25 (R-G5-15, IND cited; H-Q7)."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.17(8); no provision prohibiting primary-market purchases",
+      "quote": "the Purchase and sale of securities of the Central Government or a State Government of any maturity",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No ban in the CB statute (H-2 table IV.8 -> 0.00). Any FRBM Act restriction is outside the CB statute (H-3, not coded)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.4",
+      "quote": "The capital of the Bank shall be five crores of rupees.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital clause, state-owned since 1948 -> 1.00 (R-G6-1, IND s.4 cited)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.4",
+      "quote": "The capital of the Bank shall be five crores of rupees.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022); no provision on government capitalisation or loss coverage (checked ss.4, 5, 46, 47, 57)",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Non-euro silence -> 0.00 (R-G6-5). s.46 one-off statutory transfer of Rs 5 crore securities to the Reserve Fund is not a capital-increase/loss duty; flagged."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022); no provision for automatic recapitalisation",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 silence (R-G6-6)."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.46",
+      "quote": "The Central Government shall transfer to the Bank rupee securities of the value of five crores of rupees to be allocated by the Bank to the Reserve Fund.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Only a fixed one-off transfer written into the Act; no criterion-triggered or bank-requested mechanism (R-G6-7) -> 0.00."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.7(2); no provision on the Bank's budget",
+      "quote": "the general superintendence and direction of the affairs and business of the Bank shall be entrusted to a Central Board of Directors",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Act silent on budget; OC-4 / R-G6-9 (author not uniform). Board's general management power, no government approval of the budget in the Act (CAN analogue -> 1.00)."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.53(2)",
+      "quote": "transmit to the Central Government a copy of the annual accounts signed by the Governor, the Deputy Governors and the Chief Accounting Officer of the Bank, and certified by the auditors",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Transmission for publication, no approval -> 1.00 (V.7 coding note IND)."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) ss.50, 51",
+      "quote": "Not less than two auditors shall be appointed, and their remuneration fixed, by the Central Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Executive-appointed auditors; CAG under s.51 is ad hoc -> 0.50 (R-G7-5, R-G7-4)."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.67,
+      "option": "Left to the discretion of the central bank",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.47",
+      "quote": "After making provision for bad and doubtful debts, depreciation in assets, contributions to staff and superannuation funds and for all other matters ... usually provided for by bankers, the balance of the profits shall be paid to the Central Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-7 (IND s.47)."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.0,
+      "option": "Left to the discretion of the government",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) ss.46, 47; no provision for allocation of profits to the reserve fund",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 0.00 (R-G7-10, IND cited)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.47; no provision for estimate-based partial payments",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-11."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.47; no provision including unrealised gains in distributable profits",
+      "quote": "",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-12."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) s.53(2); s.45ZM",
+      "quote": "together with a report by the Central Board on the working of the Bank throughout the year, and the Central Government shall cause such accounts and report to be published in the Gazette of India",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory annual report -> 1.00 (R-G4-12, IND s.53(2) cited). Also semi-annual Monetary Policy Report (s.45ZM)."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "RBI Act 1934 (reprint as amended by Finance Act 2022) ss.50, 52(2), 53(2)",
+      "quote": "they shall state whether, in their opinion, the balance-sheet is a full and fair balance-sheet containing all necessary particulars and properly drawn up so as to exhibit a true and correct view",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/IN_CBLR_2022-04_The%20Reserve%20Bank%20of%20India%20Act%201934.PDF",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "External auditors (not bank organs, not the CAG) certify the published annual accounts (R-G4-13/14 logic: score by auditor)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

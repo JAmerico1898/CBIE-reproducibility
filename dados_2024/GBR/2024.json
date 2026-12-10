@@ -1,0 +1,557 @@
+{
+  "country": "United Kingdom",
+  "iso_a3": "GBR",
+  "imf_country_code": 112,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Bank of England Act 1998 (c. 11), as amended",
+      "identifier": "1998 c. 11",
+      "consolidated_url": "https://www.legislation.gov.uk/ukpga/1998/11/contents",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Bank of England Act 1998 — cbidata.org reprint 2023-06 (legislation.gov.uk PDF generated 2023-09-09)",
+      "identifier": "GB_CBLR_2023-06",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/GB_CBLR_2023-06_Bank%20of%20England%20Act%201998.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "legislation.gov.uk — Bank of England Act 1998 contents and changes-to-legislation (affected) list",
+        "url": "https://www.legislation.gov.uk/changes/affected/ukpga/1998/11",
+        "accessed": "2026-10-29",
+        "result": "unreachable (HTTP 202 empty body / bot protection; WebFetch also empty). Used cbidata reprint's 'changes yet to be applied' annex instead."
+      },
+      {
+        "source": "cbidata.org reprint 2023-06 (generated 2023-09-09), annex 'Changes and effects yet to be applied'",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/GB_CBLR_2023-06_Bank%20of%20England%20Act%201998.pdf",
+        "accessed": "2026-10-29",
+        "result": "Only pending effects are from 2016 c.14 and Financial Services and Markets Act 2023 (c.29, Royal Assent 29 Jun 2023): s.6/Sch.2 cash ratio deposits omitted, s.6A + Sch.2ZA Bank of England levy inserted, Pt 3B (CCPs/CSDs) inserted, ss.37-40 & Sch.7 wording. Enacted 2023 -> not a 2024 reform under H-1."
+      },
+      {
+        "source": "FSMA 2023 s.70 commencement (SI 2024/250, Commencement No. 5 Regs 2024) and Bank of England Levy (Amount of Levy Payable) Regulations 2024",
+        "url": "https://www.legislation.gov.uk/uksi/2024/250/note/made",
+        "accessed": "2026-10-29",
+        "result": "2024 SIs only commence 2023-enacted provisions (levy in force 1 Jan/1 Mar 2024) and set levy amounts; no new amendment of Bank of England Act 1998 enacted in 2024. Signal only (search snippet)."
+      },
+      {
+        "source": "ECB opinions / Convergence Report",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "not applicable (UK not an EU member state)"
+      },
+      {
+        "source": "IMF 2024 Article IV (Country Report 24/203) and press release 24/259",
+        "url": "https://www.imf.org/en/Publications/CR/Issues/2024/07/03/United-Kingdom-2024-Article-IV-Consultation-Press-Release-Staff-Report-and-Statement-by-the-551376",
+        "accessed": "2026-10-29",
+        "result": "no change: mentions Bernanke Review follow-up and QT; no central bank law change"
+      },
+      {
+        "source": "Bank of England legislation/governance pages (Act, Charters and related documents; Court governance)",
+        "url": "https://www.bankofengland.co.uk/-/media/boe/files/about/legislation/boe-charter.pdf",
+        "accessed": "2026-10-29",
+        "result": "no 2024 legislative change to Court/MPC/objectives found (search-level check)"
+      },
+      {
+        "source": "Web search: \"Bank of England Act 1998\" amended 2024; BoE Act amendment 2024 statutory instrument / Act 2024",
+        "url": "https://www.google.com/search?q=%22Bank+of+England+Act+1998%22+amended+2024",
+        "accessed": "2026-10-29",
+        "result": "no 2024-enacted amendment; only FSMA 2023 effects commencing in 2024 and 2021 macro-prudential order. Bank Resolution (Recapitalisation) Act 2025 amends Banking Act 2009 and is a 2025 matter."
+      },
+      {
+        "source": "cbidata.org legislations_list.json",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: latest United Kingdom entry is 2023-06 reprint; no 2024 entry"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 0.67,
+      "option": "Central bank participates but has little influence",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 0.0,
+      "option": "The executive branch has unconditional priority",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 0.25,
+      "option": "Price stability together with economic growth/development with no priority",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 0.0,
+      "option": "No legal limits on lending",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 0.0,
+      "option": "In the primary market without limits",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 0.0,
+      "option": "Decided by the executive branch alone",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 0.0,
+      "option": "All of the above and to the private sector, also if it is not mentioned otherwise",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 0.0,
+      "option": "At below market rates",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 0.0,
+      "option": "Left to the discretion of the government",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (GBR 2023); no 2024-enacted amendment found",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.4936,
+    "cbie_policy": 0.334,
+    "cbie_obj": 0.25,
+    "cbie_lending": 0.125,
+    "cbie_finindep": 0.4442,
+    "cbie_report": 1.0,
+    "cbie_index": 0.4411,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

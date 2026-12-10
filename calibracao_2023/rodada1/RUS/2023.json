@@ -1,0 +1,527 @@
+{
+  "country": "Russia",
+  "iso_a3": "RUS",
+  "imf_country_code": 922,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Federal Law No. 86-FZ of 10.07.2002 'On the Central Bank of the Russian Federation (Bank of Russia)' (ConsultantPlus consolidated; 2023 wording checked against per-article amendment annotations)",
+      "identifier": "86-FZ",
+      "consolidated_url": "https://www.consultant.ru/document/cons_doc_LAW_37570/",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Russian Federation (arts. 75, 83, 103, 114; as amended 2020)",
+      "identifier": "Constitution RF 1993",
+      "consolidated_url": "https://www.consultant.ru/document/cons_doc_LAW_28399/",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "cbidata.org reprint: Federal Law on Bank of Russia 2002 (English, 2021-07), cross-check only",
+      "identifier": "RU_CBLR_2021-07",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/RU_CBLR_2021-07_Federal%20Law%20on%20Bank%20of%20Russia%202002.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "ConsultantPlus consolidated 86-FZ (per-article amendment annotations)",
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/",
+        "accessed": "2026-10-29",
+        "result": "TRAIN blind coding of law in force in 2023. The 2023 amendments (253-FZ 13.06.2023 arts. 12, 19 terminology; 286-FZ 10.07.2023 arts. 14, 19 anti-corruption; 298-FZ art. 25) do not change coded features. Post-2023 edits (97-FZ 2024 art. 13; 275-FZ 2024 art. 46 caput; 105-FZ 2025 arts. 5, 25, 95; 505-FZ 2025 arts. 14, 15) disregarded for 2023."
+      },
+      {
+        "source": "cbidata.org RU_CBLR_2021-07 English reprint (author's latest catalog entry)",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/RU_CBLR_2021-07_Federal%20Law%20on%20Bank%20of%20Russia%202002.pdf",
+        "accessed": "2026-10-29",
+        "result": "legislation PDF only; used to cross-check pre-2024 wording of arts. 22 and 46"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "86-FZ art. 14 parts 1-2; art. 5; Constitution arts. 83(г), 103(1)(г)",
+      "quote": "Председатель Банка России назначается на должность Государственной Думой сроком на пять лет большинством голосов от общего числа депутатов Государственной Думы.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/a51704dfe938fd13fb7a3b3a6263f147329aa50a/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "State Duma appoints on nomination by the President (art. 14 part 2; Constitution art. 83(г)). Executive nominates, legislature appoints; coded as legislative appointment. Alternative 0.00 if the President's nomination is treated as decisive."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "86-FZ art. 14 part 1",
+      "quote": "Председатель Банка России назначается на должность Государственной Думой сроком на пять лет",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/a51704dfe938fd13fb7a3b3a6263f147329aa50a/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor's term: 5 years."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "86-FZ art. 14 part 6",
+      "quote": "Одно и то же лицо не может занимать должность Председателя Банка России более трех сроков подряд.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/a51704dfe938fd13fb7a3b3a6263f147329aa50a/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment allowed up to three consecutive terms. The codebook's restricted option is 'two consecutive terms'; three is looser, so coded 'Yes'. Alternative 0.50 if any consecutive-term cap counts as restricted."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "86-FZ art. 14 parts 7-8",
+      "quote": "Председатель Банка России может быть освобожден от должности только в случаях: истечения срока полномочий; невозможности исполнения служебных обязанностей...; совершения уголовно наказуемого деяния...; нарушения федеральных законов, которые регулируют вопросы, связанные с деятельностью Банка России",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/a51704dfe938fd13fb7a3b3a6263f147329aa50a/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Duma may dismiss on the President's proposal, but only on the listed grounds: term expiry, health, resignation, crime, breach of CB laws, anti-corruption breaches, loss of citizenship. All are non-policy grounds."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "86-FZ art. 20 item 10; art. 19 part 1 (Governor sits on the Board of Directors, art. 15)",
+      "quote": "не вправе совмещать свою основную деятельность с иной оплачиваемой деятельностью, кроме преподавательской, научной и иной творческой деятельности.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/81efef4fbc6ea161a00ba8bac716140c2a3e1cfc/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor may not combine the post with any other paid activity except teaching, research or creative work, which excludes government office. Art. 19 also bars Board of Directors members from being deputies, civil servants or Government members."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "86-FZ art. 14 part 3 (citizenship only); no professional qualification provision; checked arts. 14, 15.1, 19, 20",
+      "quote": "На должность Председателя Банка России может быть назначен гражданин Российской Федерации, не имеющий гражданства (подданства) иностранного государства либо вида на жительство",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/a51704dfe938fd13fb7a3b3a6263f147329aa50a/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only a citizenship / no-foreign-residence condition (116-FZ of 30.04.2021); no professional or expertise requirement. Treated as no qualification requirement per hypothesis H-2. Alternative 1.00 if citizenship counts."
+    },
+    "cbie_board_q7": {
+      "score": 0.75,
+      "option": "A council of the central bank board, executive branch, and legislative branch",
+      "basis": "86-FZ art. 15 part 3; art. 5",
+      "quote": "Члены Совета директоров назначаются Государственной Думой на должность сроком на пять лет по представлению Председателя Банка России, согласованному с Президентом Российской Федерации.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/47f211359c4b43c16ee5ed84b18c4414272fe57e/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board members are proposed by the CB Governor, agreed with the President (executive) and appointed by the State Duma (legislature), so all three are involved."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "86-FZ art. 15 part 3",
+      "quote": "Члены Совета директоров назначаются Государственной Думой на должность сроком на пять лет",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/47f211359c4b43c16ee5ed84b18c4414272fe57e/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board members' term: 5 years."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision limiting reappointment of Board members; checked arts. 15, 15.1, 16-19",
+      "quote": "Члены Совета директоров назначаются Государственной Думой на должность сроком на пять лет по представлению Председателя Банка России",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/47f211359c4b43c16ee5ed84b18c4414272fe57e/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statute silent on reappointment of Board members (the art. 14 part 6 limit applies to the Governor only); reappointment not excluded, so coded 'Yes' per hypothesis H-2."
+    },
+    "cbie_board_q10": {
+      "score": 0.33,
+      "option": "At the legislative branch's discretion",
+      "basis": "86-FZ art. 15 part 4",
+      "quote": "Члены Совета директоров освобождаются от должности: ... до истечения указанного в настоящей статье срока полномочий - Государственной Думой по представлению Председателя Банка России",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/47f211359c4b43c16ee5ed84b18c4414272fe57e/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Early dismissal by the State Duma on the Governor's proposal, with no grounds stated (only extra anti-corruption grounds are listed). Coded legislative discretion. Alternative 0.67 (CB board discretion), since only the Governor can initiate."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "86-FZ art. 19 part 1",
+      "quote": "Члены Совета директоров не могут быть депутатами Государственной Думы и сенаторами Российской Федерации, ... государственными служащими, а также членами Правительства Российской Федерации.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/6aa0cdae3ca960e7c9df0a092f71cba2525023a6/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board members may not be deputies, senators, civil servants or Government members, and may not belong to political parties (part 3). 253-FZ of 13.06.2023 changed terminology only."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on qualification of Board members; checked arts. 15, 15.1, 19",
+      "quote": "Члены Совета директоров работают на постоянной основе в Банке России.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/47f211359c4b43c16ee5ed84b18c4414272fe57e/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No qualification requirement for Board members (art. 15.1 is only an asset-declaration duty). Coded 'No' per hypothesis H-2."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on staggered terms; checked arts. 14-17",
+      "quote": "Члены Совета директоров назначаются Государственной Думой на должность сроком на пять лет по представлению Председателя Банка России",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/47f211359c4b43c16ee5ed84b18c4414272fe57e/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No staggering requirement; coded 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "86-FZ art. 21 part 2",
+      "quote": "Министр финансов Российской Федерации и министр экономического развития Российской Федерации или по их поручению ... участвуют в заседаниях Совета директоров с правом совещательного голоса.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/4e121093ab794122ec389690f5d8b49e8a41f900/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Finance and Economic Development ministers attend Board of Directors meetings with an advisory vote. The Government also sends 3 of 12 members to the National Financial Council (art. 12), which is not the policy board."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "86-FZ arts. 1 part 2, 4 item 1, 18 item 1, 45; Constitution art. 75(2)",
+      "quote": "Функции и полномочия, предусмотренные Конституцией Российской Федерации и настоящим Федеральным законом, Банк России осуществляет независимо от других федеральных органов государственной власти",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/b4462d67983458f852997a29344a8d8cb4cc611e/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Board develops and conducts monetary policy 'in interaction with the Government' (arts. 4, 18); the Duma considers the guidelines (arts. 5, 45); the Bank acts independently (art. 1; Constitution art. 75(2)). Alternative 0.67 given the 'interaction' wording and Constitution art. 114(1)(б) (the Government ensures a unified monetary policy)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "86-FZ art. 18 item 9",
+      "quote": "принимает решения: ... об изменении процентных ставок Банка России;",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/ce2166c8ed9a4a7afaf7ac52a09c560112fafa1b/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Board of Directors decides changes to Bank of Russia interest rates."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "86-FZ art. 4 item 9; art. 56",
+      "quote": "Банк России является органом банковского регулирования и банковского надзора.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/90e5db89b2a3592410665ca7c8a7087b5b66948d/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Bank of Russia is the sole banking regulator and supervisor (and has also been the non-bank finance megaregulator since 2013)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.5,
+      "option": "Legally required to provide opinion on technical aspects",
+      "basis": "86-FZ art. 21 parts 1 and 4",
+      "quote": "Банк России консультирует Министерство финансов Российской Федерации по вопросам графика выпуска государственных ценных бумаг Российской Федерации и погашения государственного долга Российской Федерации",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/4e121093ab794122ec389690f5d8b49e8a41f900/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Bank advises the Finance Ministry on the schedule for issuing government securities and repaying debt, and takes part in drafting the Government's economic policy. It has no approval power."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "No explicit conflict-resolution procedure in 86-FZ; art. 1 part 2; Constitution art. 75(2)",
+      "quote": "Защита и обеспечение устойчивости рубля - основная функция Центрального банка Российской Федерации, которую он осуществляет независимо от других органов государственной власти.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_28399/4db010c9950baa1d07371f4a0ab352d5a0027d20/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The law has no override procedure. The Constitution and art. 1 make the Bank independent in its main function (ruble stability), so no other body has the final word on it. A lower score is possible if silence is read differently."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "86-FZ art. 34.1; art. 3; Constitution art. 75(2)",
+      "quote": "Основной целью денежно-кредитной политики Банка России является защита и обеспечение устойчивости рубля посредством поддержания ценовой стабильности",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/5ce85243fc3ba24bd95ab702432bab628c7383de/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 34.1 (2013) makes price stability the main goal of monetary policy, and Constitution art. 75(2) makes ruble stability the Bank's main function. But art. 3 lists ruble stability alongside banking-system and payment-system goals and financial-market development and stability, with no ranking. Alternative 0.50 if art. 3 governs."
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "86-FZ art. 22 part 1; art. 46 caput and item 1",
+      "quote": "Банк России не вправе предоставлять кредиты Правительству Российской Федерации для финансирования дефицита федерального бюджета ... за исключением тех случаев, когда это предусматривается федеральным законом о федеральном бюджете.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/0c316aab7f557c58d610e07c3b879f02138e3322/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Credit to fund the deficit is barred unless the annual federal budget law provides for it, and art. 46 lets the Bank lend to the Government against collateral. The CB law sets no quantified cap, so coded as permitted with loose limits. Alternative 1.00 if the general prohibition is read as decisive."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "86-FZ art. 22 part 1; art. 46 item 2",
+      "quote": "покупать государственные ценные бумаги при их первичном размещении, за исключением тех случаев, когда это предусматривается федеральным законом о федеральном бюджете.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/0c316aab7f557c58d610e07c3b879f02138e3322/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Primary purchases are barred unless the budget law provides for them; open-market (secondary) purchases are allowed without limit (art. 46 item 2). Coded as primary market with limits, since the budget law is the only route. Alternative 0.50 if the prohibition is decisive."
+    },
+    "cbie_lending_q3": {
+      "score": 0.33,
+      "option": "Agreed between the central bank and executive",
+      "basis": "86-FZ art. 22; art. 23 part 4; art. 4 item 11",
+      "quote": "Банк России и Министерство финансов Российской Федерации в необходимых случаях заключают соглашения о проведении указанных выше операций по поручению Правительства Российской Федерации.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/38939cd0bff1216f312158b1c8db74348938701e/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No article says who sets the terms of credit to the Government. Operations for the Government run under Finance Ministry–Bank agreements (art. 23), and exceptional credit is set by the budget law (art. 22). Coded 'agreed'. Alternative 1.00 (Board decides operations, arts. 18, 46)."
+    },
+    "cbie_lending_q4": {
+      "score": 0.33,
+      "option": "All of the above plus public enterprises",
+      "basis": "86-FZ art. 22 part 2; art. 46 caput",
+      "quote": "Банк России не вправе предоставлять кредиты для финансирования дефицитов бюджетов государственных внебюджетных фондов, бюджетов субъектов Российской Федерации и местных бюджетов.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/0c316aab7f557c58d610e07c3b879f02138e3322/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to cover regional/local budget deficits is barred (art. 22 part 2). But art. 46 allows operations, including credit, with the Government and the Deposit Insurance Agency (a state corporation). Coded as including public enterprises. Alternative 1.00 (only government)."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "No provision quantifying limits on lending to government; checked arts. 22, 23, 46",
+      "quote": "Банк России не вправе предоставлять кредиты Правительству Российской Федерации для финансирования дефицита федерального бюджета ... за исключением тех случаев, когда это предусматривается федеральным законом о федеральном бюджете.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/0c316aab7f557c58d610e07c3b879f02138e3322/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The CB law sets no quantified limit; any lending is left to the annual budget law. Lowest option used for 'no limit'. Alternative 1.00 if lending is treated as prohibited."
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "No provision on maturity of credit to government; checked arts. 22, 46 (the 1-year cap in item 1.1 covers only unsecured credit to credit institutions)",
+      "quote": "предоставлять кредиты под обеспечение ценными бумагами и другими активами;",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/5bccdca53cd069a3d9f9a28d9ef78af4d626bc51/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No maturity set for credit to the Government; per H-2 silence -> 0.00."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "No provision on interest rate of credit to government; checked arts. 22, 23, 46",
+      "quote": "предоставлять кредиты под обеспечение ценными бумагами и другими активами;",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/5bccdca53cd069a3d9f9a28d9ef78af4d626bc51/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Interest rate on credit to the Government not specified. Used the printed option for silence (0.50); H-Q7 suggests the author may use 0.25 for silence, to be confirmed in TRAIN."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "86-FZ art. 22 part 1",
+      "quote": "покупать государственные ценные бумаги при их первичном размещении, за исключением тех случаев, когда это предусматривается федеральным законом о федеральном бюджете.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/0c316aab7f557c58d610e07c3b879f02138e3322/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Primary purchases are barred by default, but the federal budget law can override this, so the prohibition is not absolute. Alternative 1.00 if the default rule is coded."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on payment of initial capital; checked arts. 2, 10, 97",
+      "quote": "Банк России имеет уставный капитал в размере 3 млрд. рублей.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/5f169ea626723361c02d6e304fca66c75f1e9d6c/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The law states the capital amount but not how or when it is paid in (art. 97 only sets the 1 Jan 2003 effective date). Coded 'No' per H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "86-FZ art. 10",
+      "quote": "Банк России имеет уставный капитал в размере 3 млрд. рублей.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/5f169ea626723361c02d6e304fca66c75f1e9d6c/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Authorised capital quantified: RUB 3 billion."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "86-FZ art. 2 parts 2-3; no provision on recapitalisation by the State",
+      "quote": "Государство не отвечает по обязательствам Банка России, а Банк России - по обязательствам государства, если они не приняли на себя такие обязательства или если иное не предусмотрено федеральными законами.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/29b331ed29f71a20829a4761c5edb066b266b9ff/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The State is not liable for the Bank's obligations, the Bank covers expenses from its own income, and there is no capital-maintenance or recapitalisation clause. Loss-compensation and consolidation operations (arts. 46, 76.12) are permitted, not mandated for the government (H-5). Alternatives 0.67 or 0.00."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on automatic recapitalisation; checked arts. 2, 10, 11, 26",
+      "quote": "Банк России осуществляет свои расходы за счет собственных доходов.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/29b331ed29f71a20829a4761c5edb066b266b9ff/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No automatic recapitalisation mechanism."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision on treasury transfers to the Bank; capital fixed by statute (art. 10); art. 26 part 2",
+      "quote": "Изменение размера и порядка перечисления Банком России прибыли в федеральный бюджет осуществляется отдельным федеральным законом",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/cdf81b8e3df3ac921f02131ec7689f289c6ba650/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital is fixed in the statute (art. 10), so any change or transfer needs a federal law. Art. 26 part 2 likewise requires a separate federal law for profit-transfer changes."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "86-FZ art. 18 items 4-6; art. 13 item 2; art. 12 part 1",
+      "quote": "утверждает смету расходов Банка России, исходя из утвержденных Национальным финансовым советом общих объемов расходов Банка России",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/ce2166c8ed9a4a7afaf7ac52a09c560112fafa1b/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Board of Directors approves the budget within totals approved by the National Financial Council. Art. 12 makes the NFC a collegial body of the Bank, though its members come from parliament, the President and the Government. No government approval. Alternative 0.00 if the NFC is treated as an external political body."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "86-FZ art. 18 item 2; art. 26",
+      "quote": "утверждает годовую финансовую отчетность Банка России, рассматривает аудиторское заключение по годовой финансовой отчетности Банка России",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/ce2166c8ed9a4a7afaf7ac52a09c560112fafa1b/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Board of Directors approves the annual financial statements, and the profit transfer follows that approval (art. 26). The Duma only considers the annual report (art. 5)."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "86-FZ art. 5 (Accounts Chamber audit on Duma decision); art. 25 (Accounts Chamber opinion on state-secret accounts); art. 93",
+      "quote": "принимает решение о проверке Счетной палатой Российской Федерации финансово-хозяйственной деятельности Банка России, его структурных подразделений и учреждений",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/bc1c9aa2b5a88fe1bb1bdb9142a14c25cf7c5cb5/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The Accounts Chamber (state audit body) checks the state-secret accounts every year, with its opinion included in the annual report (art. 25), and can audit the Bank on a Duma decision. The external auditor is chosen by the NFC (art. 93). Alternative 0.50."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "86-FZ art. 26 part 1",
+      "quote": "Банк России перечисляет в федеральный бюджет 75 процентов фактически полученной им по итогам года прибыли, остающейся после уплаты налогов и сборов",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/cdf81b8e3df3ac921f02131ec7689f289c6ba650/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The statute fixes the payout: 75% of after-tax profit to the federal budget, the rest to reserves and funds."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.67,
+      "option": "The decision is left to the discretion of the central bank",
+      "basis": "86-FZ art. 26 part 1; art. 13 item 12",
+      "quote": "Оставшаяся прибыль Банка России направляется Советом директоров в резервы и фонды различного назначения.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/cdf81b8e3df3ac921f02131ec7689f289c6ba650/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The retained 25% is fixed by statute, but the Board splits it among reserves and funds; the NFC approves the distribution procedure on the Board's proposal (art. 13 item 12). Alternative 1.00 (statutory share)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "86-FZ art. 26 part 1",
+      "quote": "После утверждения годовой финансовой отчетности Банка России Советом директоров Банк России перечисляет в федеральный бюджет 75 процентов",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/cdf81b8e3df3ac921f02131ec7689f289c6ba650/",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Profit is transferred only after the annual financial statements are approved; no interim payments."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "86-FZ art. 26 part 1; art. 11",
+      "quote": "перечисляет в федеральный бюджет 75 процентов фактически полученной им по итогам года прибыли",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/cdf81b8e3df3ac921f02131ec7689f289c6ba650/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "The payout is based on 'actually received' annual profit (фактически полученной), read as excluding unrealised gains. No explicit revaluation-reserve clause."
+    },
+    "cbie_report_q1": {
+      "score": 0.75,
+      "option": "Reports to the executive once a year and submits an annual report to Congress",
+      "basis": "86-FZ arts. 5, 25, 45; Constitution art. 103(1)(г.1)",
+      "quote": "Банк России ежегодно не позднее 15 мая года, следующего за отчетным, представляет в Государственную Думу годовой отчет Банка России.",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/69c1e270cd41f8dceddaddf0d398c5c8e2200241/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual report to the Duma by 15 May, forwarded to the President and Government (art. 25). Monetary policy guidelines go yearly to the President and Government, then the Duma (art. 45). The Governor reports to the Duma. Alternative 1.00."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "86-FZ arts. 25, 93",
+      "quote": "Национальный финансовый совет до завершения отчетного года принимает решение об обязательном аудите годовой финансовой отчетности Банка России и определяет аудиторскую организацию",
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_37570/fc00e8425ef7273c570a1979eb9c11fc92737072/",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Detailed annual financial statements (art. 25) carry an external audit firm's opinion (art. 93) and are published in the annual report by 15 July; the balance sheet is published monthly. The Bank sets its own accounting standards (art. 4 item 14) but nothing explicitly allows deviation from international standards."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

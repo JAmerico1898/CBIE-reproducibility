@@ -1,0 +1,533 @@
+{
+  "country": "Portugal",
+  "iso_a3": "PRT",
+  "imf_country_code": 182,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Lei Orgânica do Banco de Portugal (Lei 5/98, consolidated to Lei 73/2020; BdP Portuguese edition March 2021)",
+      "identifier": "Lei n.º 5/98, de 31 de janeiro (last amended by Lei n.º 73/2020, de 17 de novembro)",
+      "consolidated_url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Protocolo (n.º 4) relativo aos Estatutos do SEBC e do BCE (arts. 2, 7, 14.2, 21, 27.1 read; cross-referred by Lei 5/98 arts. 3, 27(7), 33(3), 46)",
+      "identifier": "CELEX 12016E/PRO/04",
+      "consolidated_url": "https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:12016E/PRO/04",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Statute of Banco de Portugal (English reprint 2020-11, cbidata.org) — cross-check only",
+      "identifier": "PT_CBLR_2020-11",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/PT_CBLR_2020-11_Decreto-Lei%205-98.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "BdP consolidated Lei Orgânica (Mar 2021) amendment list ends at Lei 73/2020",
+        "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+        "accessed": "2026-10-29",
+        "result": "no change after 2020-11 in that edition"
+      },
+      {
+        "source": "Diário da República consolidated page (JS app; returned error page in browser)",
+        "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/1998-34460575",
+        "accessed": "2026-10-29",
+        "result": "unreachable"
+      },
+      {
+        "source": "Web search for 2021-2023 amendments to Lei 5/98",
+        "url": "https://diariodarepublica.pt/dr/detalhe/lei/73-2020-148747521",
+        "accessed": "2026-10-29",
+        "result": "no amendment after Lei 73/2020 found"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "Art. 27(2): Governor designated by Council of Ministers resolution on Finance Minister's proposal; parliamentary committee gives only a reasoned (non-binding) opinion (art. 27(3)).",
+      "quote": "O Governador e os demais membros do Conselho de administração são designados por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela área das finanças, após parecer fundamentado da comissão competente da Assembleia da República.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor and board appointed by Council of Ministers resolution on proposal of the finance minister, after reasoned opinion of the competent parliamentary committee. Parliament's opinion is not binding, so not coded as a joint council."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Art. 33(2): five-year term for all members of the Board of Directors, which the Governor chairs (art. 33(1)).",
+      "quote": "Os membros do Conselho de Administração exercem os respetivos cargos por um prazo de cinco anos, renovável por uma vez e por igual período mediante resolução do Conselho de Ministros.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: members serve five years, renewable once for an equal period by Council of Ministers resolution."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Art. 33(2): term renewable once. Art. 27(9) also allows a new designation after a cooling-off period equal to time served.",
+      "quote": "Os membros do Conselho de Administração exercem os respetivos cargos por um prazo de cinco anos, renovável por uma vez e por igual período mediante resolução do Conselho de Ministros.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Renewable once = max two consecutive terms. Art. 27(9) (Lei 73/2020) permits re-designation after a gap equal to the period served — not consecutive, so 0.50 kept."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 33(3)-(4): Board members irremovable save for the grounds of ESCB Statute art. 14.2 (no longer fulfils conditions / serious misconduct); dismissal by Council of Ministers resolution.",
+      "quote": "Os membros do Conselho de Administração são inamovíveis, só podendo ser exonerados dos seus cargos caso se verifique alguma das circunstâncias previstas no n.º 2 do artigo 14.º dos Estatutos do SEBC/BCE.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: members are irremovable and may only be dismissed in the circumstances of art. 14.2 ESCB Statute (read in this run: 'deixar de preencher os requisitos ... ou se tiver cometido falta grave'). Explicit national cross-reference (H-4)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 61(2): Board members may not exercise any paid function outside the Bank (sole exception: university teaching authorised by Finance Minister); art. 64(1) also applies Estatuto do Gestor Público.",
+      "quote": "não podem os membros do Conselho de Administração exercer quaisquer funções remuneradas fora do Banco, salvo o exercício de funções docentes no ensino superior, desde que autorizado pelo Ministro das Finanças",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: board members may not hold any paid function outside the Bank, except university teaching if authorised by the Finance Minister. Government office is covered by the general ban; the ministerial authorisation only concerns teaching, so 'prohibited' rather than 0.50. Interpretation -> medium."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 27(1): fit-and-proper and competence requirements for Governor and board; art. 27(8) adds 3-year cooling-off from supervised entities/auditors.",
+      "quote": "O Governador e os demais membros do Conselho de Administração são escolhidos de entre pessoas com reconhecida idoneidade, sentido de interesse público, experiência profissional, capacidade de gestão, conhecimento e competência técnica relevantes e adequados ao exercício das respetivas funções.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: chosen among persons of recognised integrity, public-interest sense, professional experience, management capacity and relevant technical competence."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "Art. 27(2): same procedure for the other board members (Vice-Governors, Administrators).",
+      "quote": "O Governador e os demais membros do Conselho de administração são designados por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela área das finanças, após parecer fundamentado da comissão competente da Assembleia da República.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Council of Ministers resolution after non-binding parliamentary opinion."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Art. 33(2): five-year term.",
+      "quote": "Os membros do Conselho de Administração exercem os respetivos cargos por um prazo de cinco anos, renovável por uma vez e por igual período mediante resolução do Conselho de Ministros.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Art. 33(2): renewable once; art. 27(9) non-consecutive re-designation after cooling-off.",
+      "quote": "Os membros do Conselho de Administração exercem os respetivos cargos por um prazo de cinco anos, renovável por uma vez e por igual período mediante resolução do Conselho de Ministros.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Art. 33(3)-(4): irremovable except on ESCB art. 14.2 grounds; applies to all Board members.",
+      "quote": "Os membros do Conselho de Administração são inamovíveis, só podendo ser exonerados dos seus cargos caso se verifique alguma das circunstâncias previstas no n.º 2 do artigo 14.º dos Estatutos do SEBC/BCE.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National law extends the art. 14.2 ESCB grounds to every Board member."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Art. 61(2): no paid functions outside the Bank for any Board member (teaching exception).",
+      "quote": "não podem os membros do Conselho de Administração exercer quaisquer funções remuneradas fora do Banco, salvo o exercício de funções docentes no ensino superior, desde que autorizado pelo Ministro das Finanças",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same reading as board_q5."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 27(1): requirements apply to all Board members.",
+      "quote": "O Governador e os demais membros do Conselho de Administração são escolhidos de entre pessoas com reconhecida idoneidade, sentido de interesse público, experiência profissional, capacidade de gestão, conhecimento e competência técnica relevantes e adequados ao exercício das respetivas funções.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms; checked arts. 27, 33 (art. 27(10) only lets a sitting member become Governor/Vice-Governor for the remainder of the term; art. 27(6) gender quota).",
+      "quote": "",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 33(1): Board = Governor, one or two Vice-Governors, three to five Administrators; no government representative. Art. 45: Board of Auditors members (appointed by Finance Minister) may attend Board meetings without vote.",
+      "quote": "O Conselho de Administração é composto pelo Governador, que preside, por um ou dois Vice-Governadores e por três a cinco Administradores.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Board composed of the Governor (chair), one or two Vice-Governors and three to five Administrators. Auditors attending without vote are not government representatives."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Arts. 3(2), 15, 27(7): Bank participates in the ESCB, acts under ECB guidelines, and its organs may not seek or take instructions from sovereign bodies. Government has no role in monetary policy.",
+      "quote": "O Governador e os demais membros do Conselho de Administração gozam de independência nos termos dos Estatutos do Sistema Europeu de Bancos Centrais e do Banco Central Europeu (SEBC/BCE), não podendo solicitar ou receber instruções",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governor and board enjoy independence under the ESCB/ECB Statute and may not seek or receive instructions. Euro-area: policy set within ESCB, not by government (H-4)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 16(1)(a): Bank adopts measures or intervenes to secure monetary policy objectives, in particular regarding interest rates, in accordance with ECB rules.",
+      "quote": "Adotar providências genéricas ou intervir, sempre que necessário, para garantir os objetivos da política monetária e cambial, em particular no que se refere ao comportamento das taxas de juro e de câmbio",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: adopt general measures or intervene to secure monetary and FX policy objectives, especially interest and exchange rate behaviour. Rates set within the Eurosystem (H-4)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Art. 17(1)-(2): Banco de Portugal supervises credit institutions, financial companies and other entities; participates in SSM prudential supervision.",
+      "quote": "Compete ao Banco de Portugal exercer a supervisão das instituições de crédito, sociedades financeiras e outras entidades que lhe estejam legalmente sujeitas",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank supervises credit institutions, financial companies and other entities subject to it. Shared only with the ECB under the SSM (art. 17(2)); no other national agency -> coded 'alone'. Alternative 0.50 if SSM sharing is counted."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision giving the Bank a role in approving or opining on the State budget or debt; art. 12(e) only a general advisory competence. Checked arts. 12, 18-19, 22.",
+      "quote": "Aconselhar o Governo nos domínios económico e financeiro, no âmbito das suas atribuições.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: advise the Government in economic and financial fields within its remit. General advice is not a legal duty to opine on budget/debt technical aspects."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "No conflict-resolution procedure in Lei 5/98; art. 3(2) binds the Bank to ESCB objectives and ECB guidelines, and art. 27(7) bars instructions from sovereign bodies, so the Bank has final say on its objectives.",
+      "quote": "O Banco prossegue os objetivos e participa no desempenho das atribuições cometidas ao SEBC e está sujeito ao disposto nos Estatutos do SEBC/BCE",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank pursues the objectives and tasks of the ESCB and is subject to the ESCB/ECB Statute. Per H-4 (explicit delegation)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Art. 3(2) Lei 5/98: Bank pursues the ESCB objectives (explicit delegation); ESCB Statute art. 2 (read in this run): primary objective is price stability. Art. 12(c) financial stability is a task, not a competing objective.",
+      "quote": "O Banco prossegue os objetivos e participa no desempenho das atribuições cometidas ao SEBC",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank pursues the ESCB objectives. ESCB art. 2: 'o objetivo primordial do SEBC é a manutenção da estabilidade dos preços' (https://eur-lex.europa.eu/legal-content/PT/TXT/HTML/?uri=CELEX:12016E/PRO/04). Per H-4."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Art. 18(1): any form of credit to the State and public entities prohibited (exceptions art. 19: public credit institutions on equal terms, IMF obligations, coin holdings ≤10%).",
+      "quote": "É vedado ao Banco conceder descobertos ou qualquer outra forma de crédito ao Estado e serviços ou organismos dele dependentes, a outras pessoas coletivas de direito público e a empresas públicas",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank may not grant overdrafts or any other credit to the State, its services, other public-law bodies and public enterprises."
+    },
+    "cbie_lending_q2": {
+      "score": 0.5,
+      "option": "In the secondary market with lax or without limits",
+      "basis": "Art. 18(2) bans direct purchase of State debt; art. 24(1)(b) allows buying/selling public debt in the secondary market with no quantitative limit in the national law.",
+      "quote": "Comprar e vender títulos da dívida pública em mercado secundário, sem prejuízo do disposto no n.º 2 do artigo 18.º",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: buy and sell public debt securities in the secondary market, without prejudice to art. 18(2). No limits set nationally. Alternative 1.00 if the primary-market ban is read as 'not allowed'."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Art. 18(1): credit to government prohibited; no financing terms exist. Art. 18(1) prohibits any credit to the State and the wider public sector, so no financing conditions/limits/maturity/rate exist; coded at the top option by the dimension principle (working assumption, not an H-rule).",
+      "quote": "É vedado ao Banco conceder descobertos ou qualquer outra forma de crédito ao Estado e serviços ou organismos dele dependentes, a outras pessoas coletivas de direito público e a empresas públicas",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded at top option; to be checked in adjudication."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Art. 18(1) bars credit to the State, other public-law bodies, public enterprises and entities under dominant influence of State, regions or municipalities. Art. 18(1) prohibits any credit to the State and the wider public sector, so no financing conditions/limits/maturity/rate exist; coded at the top option by the dimension principle (working assumption, not an H-rule).",
+      "quote": "É vedado ao Banco conceder descobertos ou qualquer outra forma de crédito ao Estado e serviços ou organismos dele dependentes, a outras pessoas coletivas de direito público e a empresas públicas",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Whole public sector excluded; public credit institutions only on equal terms with private banks (art. 19(a)). Prohibition coded at top option."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "No lending limit needed: credit to government prohibited (art. 18(1)). Art. 18(1) prohibits any credit to the State and the wider public sector, so no financing conditions/limits/maturity/rate exist; coded at the top option by the dimension principle (working assumption, not an H-rule).",
+      "quote": "É vedado ao Banco conceder descobertos ou qualquer outra forma de crédito ao Estado e serviços ou organismos dele dependentes, a outras pessoas coletivas de direito público e a empresas públicas",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded at top option."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "No maturity clause because credit to government prohibited (art. 18(1)). Art. 18(1) prohibits any credit to the State and the wider public sector, so no financing conditions/limits/maturity/rate exist; coded at the top option by the dimension principle (working assumption, not an H-rule).",
+      "quote": "É vedado ao Banco conceder descobertos ou qualquer outra forma de crédito ao Estado e serviços ou organismos dele dependentes, a outras pessoas coletivas de direito público e a empresas públicas",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded at top option; not read as 'silence' (H-2 0.00) since the advance itself is banned."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "No interest clause because credit to government prohibited (art. 18(1)). Art. 18(1) prohibits any credit to the State and the wider public sector, so no financing conditions/limits/maturity/rate exist; coded at the top option by the dimension principle (working assumption, not an H-rule).",
+      "quote": "É vedado ao Banco conceder descobertos ou qualquer outra forma de crédito ao Estado e serviços ou organismos dele dependentes, a outras pessoas coletivas de direito público e a empresas públicas",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition coded at top option; H-Q7 five-level scale not applied."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 18(2): direct purchase of debt securities issued by the State or public entities prohibited.",
+      "quote": "Fica igualmente vedado ao Banco garantir quaisquer obrigações do Estado ou de outras entidades referidas no número anterior, bem como a compra direta de títulos de dívida emitidos pelo Estado ou pelas mesmas entidades.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: also prohibited to guarantee State obligations and to purchase directly State-issued debt."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on payment/subscription of the initial capital; checked arts. 1, 4, 5 (art. 4 only states amount and increase procedure).",
+      "quote": "",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 4(1): capital of EUR 1,000,000.",
+      "quote": "O Banco dispõe de um capital de 1 000 000 €",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank has capital of EUR 1,000,000."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "Art. 4: capital may be increased 'namely' by incorporating reserves, by Board decision authorised by the Finance Minister; no duty on the State to maintain capital, no quasi-fiscal mandate (art. 18 bans credit to public sector).",
+      "quote": "O Banco dispõe de um capital de 1 000 000 €, que pode ser aumentado, designadamente, por incorporação de reservas, deliberada pelo Conselho de Administração. 2 – A deliberação do aumento de capital deve ser autorizada pelo Ministro das Finanças.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: capital may be increased, namely by incorporating reserves, by Board decision; the increase must be authorised by the Finance Minister. 'Designadamente' leaves room for other forms, incl. State contribution. Per H-5 no quasi-fiscal ops."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalisation at the Bank's request; checked arts. 4, 5, 53.",
+      "quote": "",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "Art. 4(2): any capital increase needs Finance Minister's authorisation; no other treasury-to-bank transfer mechanism.",
+      "quote": "O Banco dispõe de um capital de 1 000 000 €, que pode ser aumentado, designadamente, por incorporação de reservas, deliberada pelo Conselho de Administração. 2 – A deliberação do aumento de capital deve ser autorizada pelo Ministro das Finanças.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Finance Minister authorisation read as Treasury approval."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Art. 52: operating budget drawn up annually and only communicated to the Finance Minister (no approval); art. 43(1)(c) Board of Auditors gives an opinion.",
+      "quote": "Será elaborado anualmente um orçamento de exploração. 2 – O orçamento de cada ano será comunicado ao Ministro das Finanças até 30 de novembro do ano anterior.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: an operating budget is drawn up annually and communicated to the Finance Minister by 30 November. Communication ≠ approval."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Art. 54(1)-(2): report, balance sheet and accounts sent to the Finance Minister for approval (tacit after 30 days).",
+      "quote": "o Banco envia ao Ministro das Finanças, para aprovação, o relatório, o balanço e as contas anuais de gerência, depois de discutidos e apreciados pelo Conselho de Administração",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank sends the report, balance sheet and annual accounts to the Finance Minister for approval."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 54(6): Bank exempt from Tribunal de Contas prior control and from subsequent control only for ESCB-related matters, so the state audit court retains subsequent control elsewhere; art. 46 + ESCB art. 27.1 external auditors; art. 41 Board of Auditors appointed by Finance Minister.",
+      "quote": "O Banco não está sujeito à fiscalização prévia do Tribunal de Contas nem à fiscalização sucessiva no que diz respeito às matérias relativas à sua participação no desempenho das atribuições cometidas ao SEBC.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: not subject to Court of Auditors prior control, nor to subsequent control on ESCB-related matters. Residual TdC control -> 'Yes'. Alternative 0.50 (independent external auditors, Board of Auditors named by Finance Minister) if the author ignores the residual TdC control."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "Art. 53(2): 10% legal reserve, 10% other reserves by Board, remainder to State as dividends or to other reserves upon Finance Minister approval on Board proposal.",
+      "quote": "c) O remanescente para o Estado, a título de dividendos, ou para outras reservas, mediante aprovação do Ministro das Finanças, sob proposta do Conselho de Administração.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the remainder goes to the State as dividends or to other reserves, with Finance Minister approval on proposal of the Board. Bulk of profit allocated by Board proposal + ministerial approval -> negotiation. Alternative 1.00 (prescribed by statute) since the first 20% is fixed."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Art. 5(1) and 53(2)(a): unlimited reserve fed by 10% of each year's result.",
+      "quote": "O Banco tem uma reserva sem limite máximo, constituída por transferência de 10% do resultado de cada exercício, apurado nos termos do artigo 53.º.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Bank has a reserve without ceiling, built by transferring 10% of each year's result."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim/partial payments to the State; checked arts. 53-54: distribution only of the year's result after accounts (art. 53(2)).",
+      "quote": "O resultado do exercício, apurado nos termos do número anterior, é distribuído da forma seguinte",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the year's result, determined as above, is distributed as follows. Silence + year-end distribution read as 'No' (H-2 test case)."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Art. 53(1): result = total income and other gains attributable to the year minus listed costs/provisions; no exclusion of unrealised gains (only a special reserve for gold-sale gains, art. 53(1)(b)).",
+      "quote": "O resultado do exercício é apurado deduzindo-se ao total de proveitos e outros lucros imputáveis ao exercício as verbas correspondentes aos custos a seguir indicados",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the year's result is total income and other gains attributable to the year less listed costs. No exclusion of unrealised profits -> 'Yes' (not prohibited) per H-2 test. Alternative 1.00 if silence read as 'No'."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Art. 54(1): annual report and accounts to the Finance Minister by 31 March; art. 54(4): Governor then informs the Assembleia da República on monetary and exchange-rate policy.",
+      "quote": "Na sequência da apresentação do relatório, balanço e contas anuais de gerência, o Governador informará a Assembleia da República, através da Comissão Permanente de Economia, Finanças e Plano, sobre a situação e orientações relativas à política monetária e cambial.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: after presenting the annual report and accounts, the Governor informs Parliament (economy/finance committee) on monetary and exchange-rate policy."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Art. 54(3): report, balance sheet and accounts published in Diário da República; art. 46 + ESCB Statute art. 27.1: accounts audited by independent external auditors. Monthly summary balance (art. 55).",
+      "quote": "Sem prejuízo da competência do Conselho de Auditoria, as contas do Banco são também fiscalizadas por auditores externos, nos termos do disposto no n.º 1 do artigo 27.º dos Estatutos do SEBC/BCE.",
+      "url": "https://www.bportugal.pt/sites/default/files/anexos/legislacoes/lei_organica_banco_de_portugal.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: accounts also audited by external auditors under ESCB art. 27.1 ('auditores externos independentes'). Art. 63: chart of accounts approved by Finance Minister — not read as authorising deviation from standards."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

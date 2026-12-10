@@ -1,0 +1,551 @@
+{
+  "country": "Lithuania",
+  "iso_a3": "LTU",
+  "imf_country_code": 946,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Lietuvos Respublikos Lietuvos banko įstatymas (Law on the Bank of Lithuania), 1 December 1994 No I-678 — official consolidated text (e-seimas) unreachable to scripts/browser (Cloudflare 403); fallback read: cbidata.org reprint 2021-12 (consolidated version valid from 02-01-2022, as last amended 23 Dec 2021 No XIV-822)",
+      "identifier": "I-678 (TAIS.5847 / TAR.1B4D7B687895)",
+      "consolidated_url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.5847/asr",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Law on the Bank of Lithuania 1994 — English reprint 2021-12 (cbidata.org fallback)",
+      "identifier": "LT_CBLR_2021-12",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LT_CBLR_2021-12_Law%20on%20the%20Bank%20of%20Lithuania%201994.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "e-seimas / e-TAR consolidated Law I-678 and its editions/amendment history",
+        "url": "https://e-seimas.lrs.lt/portal/legalActEditions/lt/TAD/TAIS.15110",
+        "accessed": "2026-10-29",
+        "result": "page blocked (HTTP 403 Cloudflare, curl, WebFetch and Playwright; e-tar.lt and infolex.lt also 403). Amendment history read via search-engine extracts of the e-TAR editions page and tagidas.lt: three 2024 amending laws — XIV-2717 (13 Jun 2024, Art. 43 only; TAR 2024-06-20, in force 2024-11-01), XIV-2721 (13 Jun 2024, Arts 43-3, 43-6, 43-7, 47-7, new 43-4; in force 2024-11-01), XIV-2880 (11 Jul 2024, Arts 42, 43-7, 47 and Annexes 1, 3; MiCA package). All are in Chapter 7/7-1/7-3 (financial-market supervision: confidentiality of supervisory information, sanctions, fines, infringement reports, supervised-entity list, consumer disputes, cash-handling sanctions) and Annexes 1 (supervision contributions) and 3 (EU acts list). Checked against the 2021-12 text: none touches a CBIE item (board arts 10-17, policy/objective arts 3, 7-8, lending arts 39, finances arts 20-24, reporting arts 51-52). Next CBIE-relevant amendment is XV-327 of 25 Jun 2025 (arts 8, 11, 42, 43, 46, Annex 3) — 2025, not 2024. => no CBIE change in 2024"
+      },
+      {
+        "source": "tagidas.lt weekly legal-acts guide (2024-06-26)",
+        "url": "https://www.tagidas.lt/gidai/2024062601/",
+        "accessed": "2026-10-29",
+        "result": "confirms titles: XIV-2717 'Lietuvos banko įstatymo Nr. I-678 43 straipsnio pakeitimo įstatymas' and XIV-2721 '... 43-3, 43-6, 43-7, 47-7 straipsnių pakeitimo ...' (adopted 2024-06-13, in force 2024-11-01); no CBIE item"
+      },
+      {
+        "source": "ECB Opinions on draft national legislation (CON/2024) — search for Lithuania",
+        "url": "https://www.ecb.europa.eu/ecb/legal/opinions/html/index.en.html",
+        "accessed": "2026-10-29",
+        "result": "no change: no 2024 ECB opinion on the Law on Lietuvos bankas found; the next one is Aug 2025 (CRD VI transposition, appointment/dismissal and cooling-off — a 2025 item)"
+      },
+      {
+        "source": "IMF 2024 Article IV (Country Report 24/242; PR 24/284)",
+        "url": "https://www.imf.org/en/News/Articles/2024/07/22/pr-24284-lithuania-imf-concludes-2024-article-iv-consultation",
+        "accessed": "2026-10-29",
+        "result": "no change: no mention of central bank law reform"
+      },
+      {
+        "source": "Bank of Lithuania Annual Report 2024 / legal-framework page",
+        "url": "https://www.lb.lt/en/publications/annual-report-2024?html=1",
+        "accessed": "2026-10-29",
+        "result": "page blocked (HTTP 403); not read. Finance Ministry / LB news (finmin.lrv.lt) on the 11 Jul 2024 MiCA law: LB designated supervisor of crypto-asset service providers — supervision scope only, no governance change"
+      },
+      {
+        "source": "Web search LT/EN ('Lietuvos banko įstatymo pakeitimo įstatymas 2024', 'XIV-2721 OR XIV-2880', 'ECB opinion Lithuania 2024')",
+        "url": "https://finmin.lrv.lt/lt/naujienos/finansu-ministerija-priimti-reguliavimo-pokyciai-pades-tvariam-kripto-sektoriaus-vystymuisi/",
+        "accessed": "2026-10-29",
+        "result": "no CBIE change: only the three supervision-chapter laws above for 2024; XV-153 (10 Apr 2025, art. 23) and XV-327 (25 Jun 2025) belong to 2025"
+      },
+      {
+        "source": "cbidata.org legislations_list.json",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: latest Lithuania entry is the 2021-12 reprint; no 2024 entry"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "XIV-2880 (11 Jul 2024) amends Art. 42 (list of supervised financial market participants, MiCA); Bank of Lithuania remains bank supervisor; euro-entry value carried forward (R-G4-3)"
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "carried forward from benchmark-2023.csv (LTU 2023); 2024 amending laws XIV-2717, XIV-2721, XIV-2880 touch only supervision-chapter articles and Annexes 1, 3",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": 0.94,
+    "cbie_policy": 0.7,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.8333,
+    "cbie_report": 1.0,
+    "cbie_index": 0.9122,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

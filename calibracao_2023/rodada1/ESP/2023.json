@@ -1,0 +1,521 @@
+{
+  "country": "Spain",
+  "iso_a3": "ESP",
+  "imf_country_code": 184,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Ley 13/1994, de 1 de junio, de Autonomía del Banco de España (texto consolidado, versión vigente a 31/12/2023; última actualización publicada 30/12/2014)",
+      "identifier": "BOE-A-1994-12553",
+      "consolidated_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Reglamento Interno del Banco de España (Resolución de 28 de marzo de 2000) - corroborating only; arts. 29-31 unchanged since 2000",
+      "identifier": "BOE-A-2000-6533",
+      "consolidated_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-6533",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "cbidata.org reprint: Law 13/1994 (English, last revision Nov 2023)",
+      "identifier": "ES_CBLR_2023-11",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ES_CBLR_2023-11_Ley%2013%201994%20de%201%20de%20junio%20de%20Autonom%C3%ADa%20del%20Banco%20de%20Espa%C3%B1a.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "BOE consolidated text, version at 31/12/2023",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+        "accessed": "2026-10-29",
+        "result": "no change in 2023 (last update published 30/12/2014, Ley 36/2014 DA 8)"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Ley 13/1994 art. 24.1: Governor appointed by the King on proposal of the President of the Government; Minister of Economy appears before Congress committee beforehand (hearing, no vote).",
+      "quote": "El Gobernador del Banco de España será nombrado por el Rey, a propuesta del Presidente del Gobierno, entre quienes sean españoles y tengan reconocida competencia en asuntos monetarios o bancarios.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor appointed by the King on proposal of the Prime Minister, among Spaniards of recognised competence in monetary/banking matters. Codebook option 0.50 literally lists 'King' as appointing authority; substantively the proposal is by one member of the executive (PM), which would give 0.00. Literal codebook reading chosen; alternative 0.00."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Ley 13/1994 art. 25.1: six-year term for Governor.",
+      "quote": "El mandato de Gobernador y Subgobernador tendrá una duración de seis años, sin posible renovación para el mismo cargo.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor and Deputy Governor term is six years, not renewable."
+    },
+    "cbie_board_q3": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Ley 13/1994 art. 25.1: 'sin posible renovación'.",
+      "quote": "El mandato de Gobernador y Subgobernador tendrá una duración de seis años, sin posible renovación para el mismo cargo.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: no renewal possible for the same office."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Ley 13/1994 art. 25.4.c: dismissal by Government only for permanent incapacity, serious breach of duties, supervening incompatibility or prosecution for wilful offence; on proposal of the Consejo de Gobierno (except prosecution), after hearing.",
+      "quote": "Separación acordada por el Gobierno, por incapacidad permanente para el ejercicio de su función, incumplimiento grave de sus obligaciones, incompatibilidad sobrevenida o procesamiento por delito doloso.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: separation agreed by Government for permanent incapacity, serious breach of obligations, supervening incompatibility or indictment for an intentional crime."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Ley 13/1994 art. 26.1: Governor subject to senior-officials incompatibility regime and incompatible with any public or private profession or activity.",
+      "quote": "Además, serán incompatibles para el ejercicio de cualquier profesión o actividad pública o privada, salvo cuando sean inherentes a su condición o les vengan impuestas por su carácter de representantes del Banco.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Governor and Deputy are incompatible with any public or private profession or activity, unless inherent to the post or as Bank representatives."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Ley 13/1994 art. 24.1: Spanish nationality and recognised competence in monetary or banking matters.",
+      "quote": "El Gobernador del Banco de España será nombrado por el Rey, a propuesta del Presidente del Gobierno, entre quienes sean españoles y tengan reconocida competencia en asuntos monetarios o bancarios.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: must be Spanish with recognised competence in monetary or banking matters."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "Ley 13/1994 art. 24.2-3: Deputy Governor designated by the Government on the Governor's proposal; six Consejeros designated by the Government on proposal of the Minister of Economy, after hearing the Governor. Art. 20.1.d-e: two ex officio members (Director General of Treasury, CNMV Vice-President).",
+      "quote": "Los seis Consejeros serán designados por el Gobierno, a propuesta del Ministro de Economía y Hacienda, oído el Gobernador del Banco de España.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the six Councillors are designated by the Government (Council of Ministers) on the Minister of Economy's proposal, after hearing the Governor. Deputy also designated by the Government (on Governor's proposal)."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Ley 13/1994 art. 25.1-2: Deputy Governor six years; non-ex-officio Consejeros six years.",
+      "quote": "Los Consejeros no natos tendrán un mandato de seis años, renovables por una sola vez.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: non-ex-officio Councillors have a six-year mandate, renewable once. Ex officio members (Treasury DG, CNMV VP) sit by virtue of office."
+    },
+    "cbie_board_q9": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "Ley 13/1994 art. 25.2: Consejeros renewable once; art. 25.1: Deputy Governor not renewable.",
+      "quote": "Los Consejeros no natos tendrán un mandato de seis años, renovables por una sola vez.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Councillors' six-year mandate renewable only once (max two terms). Mixed board: Deputy non-renewable (would be 1.00); the six Councillors (majority of appointed members) set the score."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Ley 13/1994 art. 25.4.c applies the same closed list of grounds to Deputy Governor and non-ex-officio Consejeros.",
+      "quote": "Separación acordada por el Gobierno, por incapacidad permanente para el ejercicio de su función, incumplimiento grave de sus obligaciones, incompatibilidad sobrevenida o procesamiento por delito doloso.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: same non-policy dismissal grounds as the Governor. Ex officio members (Treasury DG, CNMV VP) leave the board with their government office; not coded as discretionary dismissal."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "Ley 13/1994 art. 26.2: Consejeros barred only from professional activities linked to credit institutions, securities markets or private financial institutions; no bar on government office. Art. 20.1.d: Treasury DG sits on the Consejo ex officio.",
+      "quote": "Los Consejeros no podrán ejercer durante su mandato actividades profesionales relacionadas con entidades de crédito, cualquiera que sea su naturaleza, con los mercados de valores o con instituciones financieras privadas.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Councillors may not exercise professional activities related to credit institutions, securities markets or private financial institutions during their mandate. Deputy Governor is fully barred (art. 26.1, would be 1.00), but Councillors face no bar on government office; alternative 1.00 if author reads art. 26.2/28 as a general prohibition."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Ley 13/1994 art. 24.2-3: Deputy must meet Governor's conditions; Consejeros must be Spanish with recognised competence in economics or law.",
+      "quote": "Deberán ser españoles, con reconocida competencia en el campo de la economía o el derecho.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Councillors must be Spanish with recognised competence in economics or law."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Ley 13/1994 arts. 24-25: no provision requiring staggered terms; art. 25.5 gives a replacement a full ordinary term.",
+      "quote": "En caso de cese de cualquiera de las personas relacionadas en este artículo antes de la extinción de su mandato, su sustituto tendrá el plazo de mandato ordinario que le corresponda según el cargo que ostentara.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a replacement after early departure gets the full ordinary term (no staggering rule). Silence on staggering -> 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "Ley 13/1994 art. 20.1.d-e and 20.3: Director General of Treasury and CNMV Vice-President are members but have no vote on monetary policy/ESCB matters; art. 20.4: Minister or Secretary of State may attend with voice, no vote.",
+      "quote": "El Director general del Tesoro y Política Financiera y el Vicepresidente de la Comisión Nacional del Mercado de Valores carecerán de voto cuando el Consejo se pronuncie sobre asuntos referentes a las materias que, reguladas en el capítulo II, están comprendidas en la sección 1.a",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Treasury DG and CNMV VP lack a vote when the Council decides on monetary-policy (and ESCB-related) matters. They do vote on other matters, so 0.00 is the alternative reading."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Ley 13/1994 art. 7.3.a and 7.4: BdE participates in defining/executing ESCB monetary policy; neither Government nor any other body may give it instructions. National law cross-refers to the Treaty (H-4).",
+      "quote": "ni el Gobierno, ni ningún otro órgano nacional o comunitario podrán dar instrucciones al Banco de España, ni éste podrá recabarlas o aceptarlas.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: neither the Government nor any national or Community body may give instructions to the BdE, nor may it seek or accept them. Policy formulated within the ESCB without government role; per H-4."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Ley 13/1994 art. 7.3.a, 9.1 and 7.4: BdE (within ESCB) defines and executes monetary policy and conducts the operations; no government instructions.",
+      "quote": "Definir y ejecutar la política monetaria de la Comunidad.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: (BdE participates in) defining and executing the Community's monetary policy. Rates set within the ESCB, no government role; per H-4."
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "Ley 13/1994 art. 7.6: BdE supervises credit institutions, without prejudice to the prudential supervision exercised by the Autonomous Communities within their competences.",
+      "quote": "El Banco de España deberá supervisar, conforme a las disposiciones vigentes, la solvencia, actuación y cumplimiento de la normativa específica de las entidades de crédito",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BdE must supervise the solvency, conduct and compliance of credit institutions; the same paragraph reserves prudential supervision by the Autonomous Communities (and SSM under EU law). Alternative 0.00 if the author treats the BdE as sole banking supervisor."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "Ley 13/1994 art. 7.5.e (generic advice to Government) and art. 10.2 (Governor may be convened to the Consejo de Política Fiscal y Financiera): no provision giving BdE a role in approving or opining on the budget or debt.",
+      "quote": "Asesorar al Gobierno, así como realizar los informes y estudios que resulten procedentes.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: advise the Government and prepare appropriate reports/studies. Generic advisory role only, no legally required opinion on budget/debt."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Ley 13/1994 art. 7.2 (price stability primary objective; support of government policy only without prejudice to it) and art. 7.4 (no instructions). No conflict-resolution procedure giving the Government an override.",
+      "quote": "Sin perjuicio del objetivo principal de mantener la estabilidad de precios y del cumplimiento de las funciones que ejerce en tanto miembro del SEBC en los términos del artículo 105.1 del Tratado, el Banco de España apoyará la política económica general del Gobierno.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: without prejudice to the primary objective of price stability and its ESCB functions, the BdE supports the Government's general economic policy. No override mechanism; bank has final say on its objectives (with art. 7.4)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Ley 13/1994 art. 7.2: 'objetivo principal de mantener la estabilidad de precios'.",
+      "quote": "Sin perjuicio del objetivo principal de mantener la estabilidad de precios y del cumplimiento de las funciones que ejerce en tanto miembro del SEBC en los términos del artículo 105.1 del Tratado, el Banco de España apoyará la política económica general del Gobierno.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: primary objective of maintaining price stability; support for general economic policy is subordinate."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Ley 13/1994 art. 13.2: overdrafts and any other credit to State, regions, local bodies and public entities prohibited (exceptions: public credit institutions as ordinary banks; IMF obligations).",
+      "quote": "Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de crédito por el Banco de España al Estado, Comunidades Autónomas, Corporaciones locales o cualquiera de los organismos o entidades a los que se refiere el artículo 104 del Tratado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: authorisation of overdrafts or any other type of credit by the BdE to the State, Autonomous Communities, local corporations or public bodies is prohibited."
+    },
+    "cbie_lending_q2": {
+      "score": 0.75,
+      "option": "In the secondary market with restricted limits",
+      "basis": "Ley 13/1994 art. 14.2: no direct purchase from the issuer; purchases only in the markets in the exercise of its functions. Art. 13.2 prohibits any credit.",
+      "quote": "El Banco de España no podrá adquirir directamente del emisor ninguna modalidad de Deuda Pública. Sólo podrá adquirirla en los mercados en el ejercicio de las funciones que tiene encomendadas.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BdE may not acquire public debt directly from the issuer; it may acquire it only in the markets in the exercise of its functions. Purpose restriction read as 'restricted'; alternatives 1.00 (credit prohibited, art. 13.2) or 0.50 (no quantitative limit)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Ley 13/1994 art. 13.2: all credit to government prohibited, so no financing terms to set; no provision giving the executive any say.",
+      "quote": "Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de crédito por el Banco de España al Estado, Comunidades Autónomas, Corporaciones locales o cualquiera de los organismos o entidades a los que se refiere el artículo 104 del Tratado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: credit to government prohibited. Lending prohibited -> top score assumed (most independent); hypothesis, to test in TRAIN."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Ley 13/1994 art. 13.2: prohibition covers State, Autonomous Communities, local corporations and public bodies; public credit institutions only on the same terms as other banks.",
+      "quote": "Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de crédito por el Banco de España al Estado, Comunidades Autónomas, Corporaciones locales o cualquiera de los organismos o entidades a los que se refiere el artículo 104 del Tratado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: prohibition extends to all public-sector borrowers. Prohibition -> top score assumed; hypothesis, to test in TRAIN."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Ley 13/1994 art. 13.2: full prohibition, no limit formula needed.",
+      "quote": "Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de crédito por el Banco de España al Estado, Comunidades Autónomas, Corporaciones locales o cualquiera de los organismos o entidades a los que se refiere el artículo 104 del Tratado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: credit to government prohibited. Full prohibition -> top score assumed (equivalent to zero cap); hypothesis, to test in TRAIN."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Ley 13/1994 art. 13.2: full prohibition of advances.",
+      "quote": "Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de crédito por el Banco de España al Estado, Comunidades Autónomas, Corporaciones locales o cualquiera de los organismos o entidades a los que se refiere el artículo 104 del Tratado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: credit prohibited. Full prohibition -> top score assumed rather than 'no mention of maturity' (0.00); hypothesis, to test in TRAIN."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Ley 13/1994 art. 13.2: full prohibition of advances; art. 4.2 requires disclosure of any operation not at market conditions.",
+      "quote": "Queda prohibida la autorización de descubiertos o la concesión de cualquier otro tipo de crédito por el Banco de España al Estado, Comunidades Autónomas, Corporaciones locales o cualquiera de los organismos o entidades a los que se refiere el artículo 104 del Tratado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: credit prohibited. Full prohibition -> top score assumed; see H-Q7 (five-level scale); hypothesis, to test in TRAIN."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Ley 13/1994 art. 14.2: BdE may not acquire any public debt directly from the issuer.",
+      "quote": "El Banco de España no podrá adquirir directamente del emisor ninguna modalidad de Deuda Pública.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BdE may not acquire any form of public debt directly from the issuer."
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Ley 13/1994 (consolidated text in force 31/12/2023, last update 30/12/2014) art. 4 (régimen económico), art. 21.1.g and whole text: no provision on payment of initial capital.",
+      "quote": "",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Ley 13/1994 contains no capital clause (capital historically set by Decreto-ley 18/1962, not coded). Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Ley 13/1994 (consolidated text in force 31/12/2023, last update 30/12/2014) art. 4 (régimen económico), art. 21.1.g and whole text: no provision quantifying authorized capital.",
+      "quote": "",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No capital amount in Ley 13/1994. Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "Ley 13/1994 (consolidated text in force 31/12/2023, last update 30/12/2014) art. 4 (régimen económico), art. 21.1.g and whole text: no provision on government capitalization or maintenance of capital; no mandate for quasi-fiscal operations (art. 4.2 only requires disclosure of non-market operations).",
+      "quote": "",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence on capitalization read as 'law does not allow' (0.33); no quasi-fiscal mandate (H-5). Hypothesis H-2."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Ley 13/1994 (consolidated text in force 31/12/2023, last update 30/12/2014) art. 4 (régimen económico), art. 21.1.g and whole text: no provision on automatic recapitalization.",
+      "quote": "",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence -> 'No' per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "Ley 13/1994 (consolidated text in force 31/12/2023, last update 30/12/2014) art. 4 (régimen económico), art. 21.1.g and whole text: no provision on Treasury transfers to the Bank.",
+      "quote": "",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence: no mechanism -> lowest option per H-2 (any transfer would require a budget law). Weak; alternative 0.50."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Ley 13/1994 art. 4.2: budget proposal approved by the Consejo de Gobierno is sent to the Government and then to the Cortes Generales for approval.",
+      "quote": "La propuesta de presupuesto de gastos de funcionamiento e inversiones del Banco de España, una vez aprobada por su Consejo de Gobierno, según el artículo 21.1.g), será remitida al Gobierno, que la trasladará a las Cortes Generales para su aprobación.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the BdE's operating and investment budget proposal, once approved by its Governing Council, is sent to the Government, which forwards it to Parliament for approval (ex ante)."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Ley 13/1994 art. 4.2: Government approves balance sheet and accounts on proposal of Minister of Economy.",
+      "quote": "Corresponderá al Gobierno, a propuesta del Ministro de Economía y Hacienda, aprobar el balance y cuentas del ejercicio del Banco, que serán remitidos a las Cortes Generales para su conocimiento.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Government approves the Bank's balance sheet and annual accounts; sent to Parliament for information."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Ley 13/1994 art. 4.2: BdE subject to external control of the Tribunal de Cuentas (state audit court), without prejudice to ESCB Statute art. 27.",
+      "quote": "el Banco de España quedará sujeto a la fiscalización externa del Tribunal de Cuentas, de acuerdo con lo dispuesto en la Ley Orgánica 2/1982, de 12 de mayo, del Tribunal de Cuentas.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the BdE is subject to external audit by the Court of Audit."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "Ley 13/1994 art. 21.1.g: Consejo de Gobierno formulates the profit-distribution proposal; art. 4.2: Government approves balance and accounts. No statutory allocation rule. Reglamento Interno art. 30.3 (corroborating): Bank proposes reserve allocation to the Ministry, remainder to Treasury.",
+      "quote": "Aprobar la propuesta de presupuestos del Banco, así como formular sus cuentas anuales y la propuesta de distribución de beneficios.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: (Council) approves the budget proposal and draws up annual accounts and the proposal for distribution of profits. Bank proposes, Government approves -> negotiation. Profit transfer regime set by Real Decreto (decree, not coded per H-3)."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.33,
+      "option": "The decision is made by the central bank in consultation with the government",
+      "basis": "Ley 13/1994 art. 21.1.g + 4.2 (Bank proposes distribution, Government approves accounts); Reglamento Interno art. 30.3: Bank's memorandum to Ministry justifying amounts to reserves, rest to Treasury.",
+      "quote": "Conjuntamente con las cuentas anuales, se elevará la propuesta de distribución al Ministerio de Economía y Hacienda, mediante memorándum en el que se expresen las razones por las que el Banco de España estime conveniente se destinen fondos, y en qué cuantía, al aumento de su patrimonio neto",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2000-6533",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss (Reglamento Interno art. 30.3): with the accounts, the distribution proposal is sent to the Ministry by memorandum stating why and how much the Bank considers should go to reserves. Quote is from the bank's internal regulation (corroborating); the Act itself only has art. 21.1.g."
+    },
+    "cbie_finindep_q11": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Ley 13/1994 (consolidated text in force 31/12/2023, last update 30/12/2014) art. 4 (régimen económico), art. 21.1.g and whole text: no provision prohibiting interim profit payments to the Treasury before year end.",
+      "quote": "",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'not prohibited' (0.00); H-2 test case for V.11. Profit-payment regime is set by Real Decreto (not coded, H-3). Alternative 1.00 if author reads silence as 'No'."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Ley 13/1994 (consolidated text in force 31/12/2023, last update 30/12/2014) art. 4 (régimen económico), art. 21.1.g and whole text: no provision excluding unrealized gains from distributable profits.",
+      "quote": "",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as 'not excluded' (0.00); H-2 test case for V.12. Alternative 1.00."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Ley 13/1994 art. 10.1: BdE regularly informs Cortes Generales and Government on objectives and execution of monetary policy; Governor may be summoned by parliamentary committees. Art. 21.1.c: annual report and reports to Cortes/Government.",
+      "quote": "El Banco de España informará regularmente a las Cortes Generales y al Gobierno de los objetivos y ejecución de la política monetaria",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the BdE shall regularly inform Parliament and the Government on the objectives and execution of monetary policy."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Ley 13/1994 art. 4.2: annual balance and accounts with detailed report sent to Cortes, external control by Tribunal de Cuentas, 'sin perjuicio' of ESCB Statute art. 27 (independent external auditors). Reglamento Interno arts. 29.6 and 31: publication in BOE and audit by independent external auditors.",
+      "quote": "En el informe que acompañe al balance y cuentas del ejercicio se desglosarán, atendiendo a su naturaleza, las distintas operaciones o rúbricas del balance del Banco.",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1994-12553&tn=1&p=20231231",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the report accompanying the balance and accounts must break down the balance-sheet operations by nature. Independent audit via cross-reference to ESCB Statute art. 27 (H-4); alternative 0.75 (Tribunal de Cuentas = public authority)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

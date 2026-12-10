@@ -1,0 +1,521 @@
+{
+  "country": "Greece",
+  "iso_a3": "GRC",
+  "imf_country_code": 174,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Statute of the Bank of Greece, Tenth Edition (consolidated; amendments in force up to December 2013; official BoG English translation, 2016)",
+      "identifier": "Law 3424/1927 (Gov. Gazette A 298), as amended up to Law 4099/2012 and Law 4170/2013",
+      "consolidated_url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Bank of Greece 'Statute' page (EN and EL): latest consolidated edition offered is the Tenth Edition (amendments to Dec 2013)",
+        "url": "https://www.bankofgreece.gr/en/the-bank/legal-framework/statute",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text from the Tenth Edition; no later consolidated edition published by BoG"
+      },
+      {
+        "source": "ECB opinions on Greek draft laws 2018-2023 sampled (CON/2018/11, CON/2021/25, CON/2022/28, CON/2023/39) and web searches for post-2013 ratifications of Statute amendments",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52022AB0028",
+        "accessed": "2026-10-29",
+        "result": "no Statute amendment found 2014-2023; none of the sampled opinions concerns the Statute"
+      },
+      {
+        "source": "Law 4892/2022 (cited in country-sources note) - article list",
+        "url": "https://www.taxheaven.gr/law/4892/2022",
+        "accessed": "2026-10-29",
+        "result": "social-security (e-EFKA) law; no visible Bank of Greece Statute provision"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "Statute art. 29",
+      "quote": "The Governor and the Deputy Governors shall be appointed for a six-year term by a Presidential Decree on a proposal of the Council of Ministers, following a proposal by the General Council of the Bank.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor appointed by Presidential Decree on proposal of the Council of Ministers, after a (non-binding) proposal of the Bank's General Council. Substantive choice by the Council of Ministers (collective executive); President's role formal. Alternative 0.75 (bank board + executive + legislature) rejected: no legislative involvement."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Statute art. 29: six-year term",
+      "quote": "The Governor and the Deputy Governors shall be appointed for a six-year term by a Presidential Decree on a proposal of the Council of Ministers, following a proposal by the General Council of the Bank.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Six-year term."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Statute art. 29",
+      "quote": "Both the Governor and Deputy Governors are eligible for reappointment.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Reappointment allowed without limit on number of terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Statute art. 24",
+      "quote": "The Governor, any of the Deputy Governors and any of the members of the General Council may be relieved from office by the General Meeting of Shareholders, if they are no longer capable of performing their duties or are guilty of serious misconduct",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Dismissal by the shareholders' General Meeting only for incapacity or serious misconduct (statute violation, disclosure of confidential information, abuse of position). ESCB Statute art. 14.2 not cross-referred by national law."
+    },
+    "cbie_board_q5": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Statute art. 29 (full-time devotion; exception for boards of public-law entities, public enterprises, State advisory bodies 'by law')",
+      "quote": "They shall devote their whole time to the affairs of the Bank, except in cases where, by law, they are members of the Board of Directors of legal entities of Public Law, Public Enterprises or State advisory Bodies.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Governor must work full time but may sit on boards of public-law entities / public enterprises / State advisory bodies where a law so provides; not an outright prohibition. Closest option is the conditional prohibition (0.50), though the exception is by law rather than executive authorisation. Alternative 1.00 considered."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 35A (MPC members, Governor being ex officio member)",
+      "quote": "The members of the Monetary Policy Council shall be appointed from among persons of recognised standing and professional experience in monetary or banking matters, and shall perform their duties on a full-time basis.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 29 sets no qualification for the Governor specifically; the Governor is ex officio MPC member and art. 35A requires MPC members to have recognised standing and professional experience in monetary or banking matters. Applying it to the Governor is interpretive."
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "Statute art. 29 (Deputy Governors) and art. 35A (other MPC members)",
+      "quote": "three (3) other members, who shall be appointed by a Presidential Decree, to be issued on a proposal by the Council of Ministers, following a Governor's opinion",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Board taken as Deputy Governors + Monetary Policy Council (monetary-policy decision body). Deputy Governors: as Governor (art. 29); other three MPC members: Presidential Decree on Council of Ministers' proposal after Governor's opinion. The six non-executive Councillors of the General Council are elected by the shareholders' General Meeting (art. 21) - not used; if used, 1.00."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Statute art. 29 (Deputy Governors six years); art. 35A (other MPC members six years)",
+      "quote": "The term of office of the remaining members is six years and is renewable.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy Governors and other MPC members: six years. (General Council Councillors: renewable three-year term, art. 21 - not used.)"
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Statute arts. 29 and 35A",
+      "quote": "The term of office of the remaining members is six years and is renewable.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy Governors eligible for reappointment (art. 29); other MPC members' term renewable (art. 35A); Councillors renewable (art. 21)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Statute art. 24 (Deputy Governors and General Council members, MPC members being ex officio GC members); art. 35A with art. 26 (deemed resignation for absence)",
+      "quote": "The Governor, any of the Deputy Governors and any of the members of the General Council may be relieved from office by the General Meeting of Shareholders, if they are no longer capable of performing their duties or are guilty of serious misconduct",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same grounds as for the Governor: incapacity or serious misconduct."
+    },
+    "cbie_board_q11": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "Statute art. 29 (Deputy Governors); art. 35A (other MPC members full time, civil servants cannot retain post); art. 22 (Councillors may not be Government members, civil servants, MPs)",
+      "quote": "They shall devote their whole time to the affairs of the Bank, except in cases where, by law, they are members of the Board of Directors of legal entities of Public Law, Public Enterprises or State advisory Bodies.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Deputy Governors share the Governor's exception for public-law boards 'by law'; other MPC members must be full-time and leave civil-service posts. Coded consistently with I.5; alternative 1.00 considered."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 35A",
+      "quote": "The members of the Monetary Policy Council shall be appointed from among persons of recognised standing and professional experience in monetary or banking matters, and shall perform their duties on a full-time basis.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "MPC members: recognised standing and professional experience in monetary or banking matters."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 35A (staggered initial terms; replacement rule); art. 21 (staggered retirement of Councillors)",
+      "quote": "the term of office of its members, except for the Governor and one of the Deputy Governors, may exceptionally be less than six years so as to ensure the said Council's gradual and partial renewal",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Law provides for gradual and partial renewal of the MPC through staggered initial terms; replacements serve the remainder of the term (plus a full term if under two years remain), preserving the staggering. Staggering sits in a transitional clause, hence medium."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "Statute art. 47",
+      "quote": "The Minister of Finance may appoint a General Commissioner of the State who shall have the right to attend all General Meetings of Shareholders and meetings of the General Council, but shall not have the right to vote.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government Commissioner attends the General Council without vote (with a suspensive veto on legality, art. 47). Not a member of the MPC."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Statute art. 2(a), art. 35A; art. 5A (no instructions)",
+      "quote": "The main tasks of the Bank of Greece shall be to: (a) define and implement monetary policy.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Within the euro area the Bank acts as integral part of the ESCB (art. 2). Per H-4 national law coded; no government role in monetary policy."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 35A (MPC decides monetary policy definition and implementation); art. 55(10)",
+      "quote": "The Monetary Policy Council shall be responsible for decisions pertaining to monetary policy definition and implementation and to the conduct of exchange rate policy",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit mention of policy rates; setting rates is part of monetary policy implementation entrusted to the Bank (within the ESCB from euro adoption)."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Statute art. 2(d), art. 55A",
+      "quote": "The Bank of Greece shall exercise prudential supervision over credit institutions, insurance companies, as well as over the following categories of enterprises and institutions of the financial sector",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "National law entrusts supervision of credit institutions (and insurers, other financial firms) to the Bank of Greece alone. SSM role of the ECB (EU regulation) not reflected in the national statute; alternative 0.50 if SSM counted."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "Statute art. 5B (consultation only on draft legislation on its own tasks); no provision on budget/debt",
+      "quote": "The Bank of Greece shall be consulted on any draft legislative provision concerning the tasks referred to in Article 2 hereof.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No role in approving or advising on the government budget or debt; consultation limited to legislation on the Bank's own tasks. Per H-2 silence => no involvement."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Statute art. 5A (no instructions); art. 4 (primary objective); arts. 47, 49 (legality/other disputes to a three-member committee)",
+      "quote": "When carrying out the tasks conferred upon them, neither the Bank of Greece nor any member of its decision-making bodies shall seek or take instructions from the Government or any organisation.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government override of policy. Art. 47 suspensive veto of the State Commissioner concerns legality only and is resolved by a committee (Government rep, General Council rep, chair agreed or President of the Supreme Court); art. 49 arbitration for other disputes. Alternative 0.60 (council) considered."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Statute art. 4",
+      "quote": "The primary objective of the Bank of Greece shall be to ensure price stability. Without prejudice to this primary objective, the Bank shall support the general economic policy of the Government.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Price stability primary; support for government economic policy subordinate."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Statute art. 46; art. 56(7)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 56(7): the Bank is not entitled to directly or indirectly grant advances to the State."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Statute art. 46; art. 56(7)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Direct and indirect credit to State and public enterprises prohibited. Art. 55(8) allows dealing in securities in money/capital markets (secondary market) without explicit limits; alternative 0.50 considered."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Statute art. 46 (prohibition)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the State and public enterprises is prohibited (arts. 46, 56(7)); following the convention for prohibited lending, subsidiary lending items take the most independent option."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Statute art. 46 (prohibition covers State and public enterprises); art. 56(8)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the State and public enterprises is prohibited (arts. 46, 56(7)); following the convention for prohibited lending, subsidiary lending items take the most independent option. Private-sector lending limited to credit institutions/market participants against collateral (art. 55(10))."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Statute art. 46 (prohibition)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the State and public enterprises is prohibited (arts. 46, 56(7)); following the convention for prohibited lending, subsidiary lending items take the most independent option."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Statute art. 46 (prohibition)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the State and public enterprises is prohibited (arts. 46, 56(7)); following the convention for prohibited lending, subsidiary lending items take the most independent option. H-2 reading (no mention of maturity => 0.00) rejected because advances are prohibited."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Statute art. 46 (prohibition)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Lending to the State and public enterprises is prohibited (arts. 46, 56(7)); following the convention for prohibited lending, subsidiary lending items take the most independent option. Per H-Q7 no 0.75/0.25 used."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 46 (no direct or indirect credit, including by way of discounts); art. 56(7)",
+      "quote": "It is not permitted to the Bank to grant, directly or indirectly, credit facilities to the State or to public enterprises, by way of discounts, loans, advances or overdrafts",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit wording on primary-market purchases of government securities; the ban on direct or indirect credit facilities covers it. National text does not cross-refer to TFEU art. 123 (H-4)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 8",
+      "quote": "The share capital of the Bank, determined upon establishment thereof at 400,000,000 drachmae, was divided into 80,000 shares (each of a value of 5,000 drachmae), was fully paid up by the National Bank of Greece",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Initial capital, share count and payment by the National Bank of Greece described."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 8 (capital fixed at 168m drachmae from 1957; editorial bracket: EUR 111,243,361.60 after 2008 increase under art. 9)",
+      "quote": "the share capital of the Bank now amounts to 111,243,361.60 euros, divided into 19,864,886 shares, each of a nominal value of 5.60 euros",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statute text quantifies capital; current euro amount appears in a bracketed editorial note reflecting later increases under art. 9."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "Statute arts. 8-9 (capital increases by General Council subject to Government approval, fully paid up by shareholders); art. 75 (development lending) repealed 1998",
+      "quote": "The share capital of the Bank may be increased by a decision of the General Council, subject to the approval of the Government. Every such increase shall be fully paid up",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No provision for the Government to maintain or inject capital; the State is only a shareholder capped at 35% (art. 8). No quasi-fiscal mandate (H-5). Alternative 0.67 considered."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision; checked arts. 8-10, 71",
+      "quote": "The share capital of the Bank may be increased by a decision of the General Council, subject to the approval of the Government.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No automatic recapitalization arrangement (H-2 silence)."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.5,
+      "option": "The transfer requires approval by the Treasury",
+      "basis": "Statute art. 9",
+      "quote": "The share capital of the Bank may be increased by a decision of the General Council, subject to the approval of the Government.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital increases need Government approval (in practice a Council of Ministers' Act, see art. 8 note)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 20 (General Council manages all affairs); arts. 29, 35A, 38 (remuneration set by General Council); art. 50 (no government regulations); no budget-approval provision",
+      "quote": "The general management of the affairs of the Bank shall be entrusted to the General Council, which shall be responsible to the General Meeting of Shareholders.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No government role in the Bank's budget; statute silent on a formal budget. H-2 alternative (silence => 0.00) considered and rejected because all non-reserved powers rest with the General Council."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Statute art. 19(b), art. 27(q); art. 11",
+      "quote": "The annual General Meeting of Shareholders shall be the only competent body to decide on the following matters: (a) approval of the annual report; (b) approval of the balance sheet following the report of the Auditors",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Balance sheet approved by the General Council for submission (art. 27(q)) and adopted by the shareholders' General Meeting, the Bank's supreme body (art. 11); no government approval. State holds at most 35% of shares."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Statute art. 44 (auditors elected by General Meeting; independent external auditors under ESCB Statute art. 27); art. 48",
+      "quote": "The aforementioned audit shall be carried out without prejudice to the audit by independent external auditors under Article 27 of the Statute of the European System of Central Banks.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No state audit agency; art. 48: no State representative has access to the Bank's books except the Commissioner for art. 47 purposes."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Statute art. 71",
+      "quote": "one-half of the surplus shall be allocated to the regular reserve fund, until such reserve fund is equal to the capital, and the remaining half shall be paid to the State.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Distribution order fixed: provisions, 12% dividend, reserve, State."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Statute art. 71(1); art. 10",
+      "quote": "one-half of the surplus shall be allocated to the regular reserve fund, until such reserve fund is equal to the capital, and the remaining half shall be paid to the State.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Fixed share (50%) to regular reserve until it equals the capital."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim payments; art. 71 (annual net profits); art. 19(c)",
+      "quote": "The annual General Meeting of Shareholders shall be the only competent body to decide on the following matters: ... (c) appropriations to reserves and other special funds; the determination of dividends, and any other disposal of net profits",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Profits distributed only via annual General Meeting decision; no interim payments provided (per hypothesis H-2: silence read as 'No')."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Statute art. 54A (ESCB accounting rules); art. 71 footnote citing Law 1083/1980 art. 8(1) (FX valuation differences to special account)",
+      "quote": "Differences arising from the evaluation of foreign currency or exchange claims and obligations of the Bank of Greece ... shall be entered, as of financial year 1980, in a special account and not brought to the financial results.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Unrealised FX valuation gains kept out of the distributable result (Law 1083/1980, cited in the statute) and ESCB accounting rules apply (art. 54A)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Statute art. 5B",
+      "quote": "The Bank of Greece shall submit to the Greek Parliament and to the Council of Ministers an annual report on the monetary policy of the previous and the current year.",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Plus an in-year supplementary report, annual supervision report to Parliament, Governor hearings before the competent parliamentary committee."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Statute arts. 44, 52-54, 54A",
+      "quote": "The Bank shall also publish, annually, and not later than one month prior to the date of the annual General Meeting of Shareholders, its balance sheet and Profit and Loss account",
+      "url": "https://www.bankofgreece.gr/RelatedDocuments/BoG_Statute_Tenth_Edition.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual balance sheet and P&L published (Government Gazette), monthly statements; audited by elected auditors and independent external auditors (ESCB art. 27); ESCB accounting rules (art. 54A)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

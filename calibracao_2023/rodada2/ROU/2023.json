@@ -1,0 +1,539 @@
+{
+  "country": "Romania",
+  "iso_a3": "ROU",
+  "imf_country_code": 968,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Legea nr. 312/2004 privind Statutul Băncii Naţionale a României (text published by BNR as its statute)",
+      "identifier": "Legea 312/2004, M.Of. 582/30.06.2004",
+      "consolidated_url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Legea nr. 312/2004, article-by-article text (legeaz.net, 'legislaţie actualizată')",
+      "identifier": "Legea 312/2004",
+      "consolidated_url": "https://legeaz.net/legea-312-din-2004-statutul-bnr/",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "legislatie.just.ro consolidated form (DetaliiDocument/52450, DetaliiDocumentAfis/53133, FormaPrintabila)",
+        "url": "https://legislatie.just.ro/Public/DetaliiDocument/52450",
+        "accessed": "2026-10-29",
+        "result": "unreachable: curl --http1.1 (TLS renegotiation then server close), Python urllib (RemoteDisconnected), Playwright browser (ERR_HTTP2_PROTOCOL_ERROR), WebFetch (socket hang up)"
+      },
+      {
+        "source": "cdep.ro legislative history (ida=50359); lege5.ro",
+        "url": "https://www.cdep.ro/pls/legis/legis_pck.htp_act?ida=50359",
+        "accessed": "2026-10-29",
+        "result": "unreachable (timeout / DNS failure)"
+      },
+      {
+        "source": "BNR website, Cadru legal -> Legea nr. 312/2004 (read in browser)",
+        "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+        "accessed": "2026-10-29",
+        "result": "full text of arts. 1-59 read; published by BNR as its statute; no amendment annotations"
+      },
+      {
+        "source": "legeaz.net article pages, arts. 1-50 (labelled updated legislation)",
+        "url": "https://legeaz.net/legea-312-din-2004-statutul-bnr/",
+        "accessed": "2026-10-29",
+        "result": "text matches the BNR text on coded articles (e.g. art. 33); no amendment annotations"
+      },
+      {
+        "source": "ECB Convergence Report June 2024, s. 7.5 (amendment detection only, not a scoring basis)",
+        "url": "https://www.ecb.europa.eu/press/other-publications/convergence/pdf/ecb.cr202406~475c2172bc.en.pdf",
+        "accessed": "2026-10-29",
+        "result": "no changes since the June 2022 report on the points it identifies; cites arts. 2(3), 3, 6, 7, 26, 33(6)-(7), 43, 47(2) with the same content as the BNR text. Only known post-2004 amendment attempt found (2019, art. 30 gold reserves) does not touch any coded item."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Law 312/2004 art. 33(3): all Board members, including the Governor (executive management named), are appointed by Parliament on proposal of its standing committees.",
+      "quote": "Membrii Consiliului de administraţie al Băncii Naţionale a României, cu nominalizarea conducerii executive, sunt numiţi de Parlament, la propunerea comisiilor permanente de specialitate ale celor două Camere ale Parlamentului.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G1-2: legislature itself appoints (ROU Parliament 0.50). Gloss: Board members, with the executive management named, are appointed by Parliament on the proposal of the standing committees of both Chambers."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Law 312/2004 art. 33(4): appointments for 5 years, renewable; applies to the Governor as Board president (art. 33(2)(a)).",
+      "quote": "Numirile se fac pe o perioadă de 5 ani, cu posibilitatea reînnoirii mandatului.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointments are made for 5 years, with possibility of renewal."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 33(4): mandate renewable with no numerical limit.",
+      "quote": "Numirile se fac pe o perioadă de 5 ani, cu posibilitatea reînnoirii mandatului.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Renewal allowed without cap -> 'Yes' (I.3 coding note)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Law 312/2004 art. 33(6)-(7): removal by Parliament only if the member no longer meets the conditions for office or is guilty of serious misconduct; no other grounds or procedure (33(7)); appeal to the High Court (33(9)).",
+      "quote": "Revocarea din funcţie a oricărui membru al consiliului de administraţie se face de către Parlament, la propunerea comună a comisiilor permanente de specialitate ale celor două Camere ale Parlamentului, dacă acesta încetează să îndeplinească condiţiile necesare pentru exercitarea atribuţiilor sale sau dacă se face vinovat de abateri grave.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Closed list of non-policy causes -> 0.83 (I.4 coding note; contrast R-G1-7). Gloss: removal by Parliament on joint proposal of the committees if the member ceases to fulfil the conditions for office or is guilty of serious misconduct."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Law 312/2004 art. 34(1) bars Board members (incl. Governor) from Parliament, parties, judiciary and public administration; art. 34(4) exclusive dedication.",
+      "quote": "Membrii Consiliului de administraţie al Băncii Naţionale a României nu pot fi deputaţi ori senatori, sau membri ai unui partid politic şi nu pot face parte din autoritatea judecătorească sau din administraţia publică.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G2-2 general bar. Gloss: Board members may not be deputies or senators, party members, or part of the judiciary or public administration."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No qualification requirement in Law 312/2004 for the Governor or Board; checked arts. 32-35, 53. Art. 33(6) refers to 'conditions necessary' for office but none are listed.",
+      "quote": "dacă acesta încetează să îndeplinească condiţiile necesare pentru exercitarea atribuţiilor sale",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 silence (I.6 -> 0.00). The art. 33(6) phrase (gloss: if he ceases to meet the conditions necessary to exercise his duties) is the only reference; no conditions are specified."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Law 312/2004 art. 33(3): Parliament appoints all 9 Board members.",
+      "quote": "Membrii Consiliului de administraţie al Băncii Naţionale a României, cu nominalizarea conducerii executive, sunt numiţi de Parlament, la propunerea comisiilor permanente de specialitate ale celor două Camere ale Parlamentului.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "I.7 coding note: 0.50 when the legislature itself appoints (ROU Parliament); R-G2-5 same procedure as Governor -> I.7 = I.1."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "Law 312/2004 art. 33(4): 5-year term for all Board members.",
+      "quote": "Numirile se fac pe o perioadă de 5 ani, cu posibilitatea reînnoirii mandatului.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointments for 5 years, renewable."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 33(4): renewable without limit.",
+      "quote": "Numirile se fac pe o perioadă de 5 ani, cu posibilitatea reînnoirii mandatului.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointments for 5 years, renewable."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Law 312/2004 art. 33(6)-(7): the same removal clause applies to any Board member.",
+      "quote": "Revocarea din funcţie a oricărui membru al consiliului de administraţie se face de către Parlament, la propunerea comună a comisiilor permanente de specialitate ale celor două Camere ale Parlamentului, dacă acesta încetează să îndeplinească condiţiile necesare pentru exercitarea atribuţiilor sale sau dacă se face vinovat de abateri grave.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G3-2: same clause as the Governor -> I.10 = I.4."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Law 312/2004 art. 34(1),(4): incompatibility with public administration applies to all Board members; no government officials sit on the Board (art. 33(2)).",
+      "quote": "Membrii Consiliului de administraţie al Băncii Naţionale a României nu pot fi deputaţi ori senatori, sau membri ai unui partid politic şi nu pot face parte din autoritatea judecătorească sau din administraţia publică.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Board members may not be deputies, senators, party members, or part of the judiciary or public administration."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No qualification requirement for Board members in Law 312/2004 (checked arts. 32-34); art. 33(2)(c) only says 5 members are not BNR employees.",
+      "quote": "7 membri, dintre care 2 sunt şi viceguvernatori, iar ceilalţi 5 membri nu sunt salariaţi ai Băncii Naţionale a României.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 silence (I.12 -> 0.00). Gloss: 7 members, 2 of whom are deputy governors and the other 5 are not BNR employees."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No staggering rule in Law 312/2004: all members appointed for 5 years (art. 33(4)); vacancies filled under the same rules (art. 33(5)).",
+      "quote": "În cazul descompletării consiliului de administraţie, completarea locurilor vacante se face pe funcţia respectivă, cu respectarea prevederilor alin. (3) şi (4).",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 / R-G3-11: no standing rotation. Gloss: vacancies are filled for the respective position under paras (3) and (4)."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 33(10): Minister of Public Finance and a secretary of state 'may participate' without vote; they are not members (composition art. 33(2)).",
+      "quote": "La şedinţele Consiliului de administraţie al Băncii Naţionale a României pot participa ministrul finanţelor publice şi un secretar de stat din Ministerul Finanţelor Publice, fără drept de vot.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G3-12 (ROU art. 33(10)): optional attendance, not membership. Gloss: the Minister of Public Finance and a secretary of state may attend Board meetings, without voting rights."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Law 312/2004 art. 33(1)(a): the Board decides monetary and exchange-rate policy; art. 3(1): BNR and its organs neither seek nor receive instructions; no government lever or override.",
+      "quote": "Consiliul de administraţie al Băncii Naţionale a României hotărăşte, în condiţiile legii: a) politicile în domeniul monetar şi al cursului de schimb, urmărind aducerea la îndeplinire a acestora;",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-2: the Minister's non-voting attendance (art. 33(10)) is not a lever; II.5 = 1. Gloss: the Board decides monetary and exchange-rate policies and pursues their implementation."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 20(1)-(2): BNR sets and publishes lending conditions and the minimum interest rate on credit to credit institutions; art. 33(1)(a) Board decides monetary policy.",
+      "quote": "Banca Naţională a României stabileşte şi face publice condiţiile de creditare, nivelul minim al ratei dobânzii la creditele care se acordă instituţiilor de credit",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BNR sets and publishes lending conditions and the minimum interest rate on loans to credit institutions."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "Law 312/2004 art. 25(1): BNR has exclusive competence to license credit institutions and is responsible for their prudential supervision; art. 2(2)(b).",
+      "quote": "Banca Naţională a României are competenţa exclusivă de autorizare a instituţiilor de credit şi răspunde de supravegherea prudenţială a instituţiilor de credit pe care le-a autorizat să opereze în România",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BNR has exclusive competence to authorise credit institutions and is responsible for their prudential supervision."
+    },
+    "cbie_policy_q4": {
+      "score": 1.0,
+      "option": "Approves government budget and/or debt",
+      "basis": "Law 312/2004 art. 3(3): BNR cooperates with the Ministry of Public Finance in setting the macroeconomic indicators on which the draft annual budget is based.",
+      "quote": "Banca Naţională a României colaborează cu Ministerul Finanţelor Publice în vederea stabilirii indicatorilor macroeconomici în baza cărora se va elabora proiectul anual de buget.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-5: formal participation in setting budget parameters (ROU art. 3(3)) -> 1.00; never 0.50. Gloss: BNR cooperates with the MoPF to set the macroeconomic indicators for the draft annual budget."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "No conflict-resolution or override clause in Law 312/2004; art. 3(1) bars instructions; art. 2(1) price-stability objective in BNR's exclusive remit.",
+      "quote": "În îndeplinirea atribuţiilor, Banca Naţională a României şi membrii organelor sale de conducere nu vor solicita sau primi instrucţiuni de la autorităţile publice sau de la orice altă instituţie sau autoritate.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-7. Gloss: in performing its tasks, BNR and members of its governing bodies shall not seek or receive instructions from public authorities or any other institution."
+    },
+    "cbie_obj": {
+      "score": 0.75,
+      "option": "Price stability together with non-conflicting objectives but without priority",
+      "basis": "Law 312/2004 art. 2(1) fundamental objective price stability; art. 2(3) BNR supports the State's general economic policy without prejudice to that objective.",
+      "quote": "Banca Naţională a României sprijină politica economică generală a statului, fără prejudicierea îndeplinirii obiectivului său fundamental privind asigurarea şi menţinerea stabilităţii preţurilor.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-11 (ROU art. 2(3)) -> 0.75. Financial stability appears among tasks (art. 2(2)(b)), not objectives. Gloss: BNR supports the State's general economic policy without prejudice to its fundamental objective of price stability."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "Law 312/2004 art. 7(2): overdraft or any other credit to the State, central/local authorities and state-owned companies prohibited; also art. 51(2).",
+      "quote": "Se interzice Băncii Naţionale a României creditarea pe descoperit de cont sau orice alt tip de creditare a statului, autorităţilor publice centrale şi locale, regiilor autonome, societăţilor naţionale, companiilor naţionale şi altor societăţi cu capital majoritar de stat.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4 prohibition cascade triggered by the art. 7(2) outright ban (only exception: majority state-owned credit institutions treated as credit institutions, art. 7(3)). Gloss: BNR is prohibited from granting overdrafts or any other type of credit to the State, central and local public authorities and majority state-owned companies."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "Law 312/2004 art. 6(1) and 29(1): primary-market acquisition of claims on the State expressly prohibited; secondary-market operations (art. 6(3)) do not lower the score.",
+      "quote": "Se interzice Băncii Naţionale a României achiziţionarea de pe piaţa primară a creanţelor asupra statului, autorităţilor publice centrale şi locale",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4; IV.2 coding note (express ban). Gloss: BNR is prohibited from acquiring on the primary market claims on the State, central and local authorities."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Law 312/2004 art. 7(2) outright prohibition of credit to government -> prohibition cascade.",
+      "quote": "Se interzice Băncii Naţionale a României creditarea pe descoperit de cont sau orice alt tip de creditare a statului, autorităţilor publice centrale şi locale, regiilor autonome, societăţilor naţionale, companiilor naţionale şi altor societăţi cu capital majoritar de stat.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4 prohibition cascade triggered by the art. 7(2) outright ban (only exception: majority state-owned credit institutions treated as credit institutions, art. 7(3))."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "Law 312/2004 art. 7(2) outright prohibition of credit to government -> prohibition cascade.",
+      "quote": "Se interzice Băncii Naţionale a României creditarea pe descoperit de cont sau orice alt tip de creditare a statului, autorităţilor publice centrale şi locale, regiilor autonome, societăţilor naţionale, companiilor naţionale şi altor societăţi cu capital majoritar de stat.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4 prohibition cascade triggered by the art. 7(2) outright ban (only exception: majority state-owned credit institutions treated as credit institutions, art. 7(3))."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Law 312/2004 art. 7(2) outright prohibition of credit to government -> prohibition cascade.",
+      "quote": "Se interzice Băncii Naţionale a României creditarea pe descoperit de cont sau orice alt tip de creditare a statului, autorităţilor publice centrale şi locale, regiilor autonome, societăţilor naţionale, companiilor naţionale şi altor societăţi cu capital majoritar de stat.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4 prohibition cascade triggered by the art. 7(2) outright ban (only exception: majority state-owned credit institutions treated as credit institutions, art. 7(3))."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Law 312/2004 art. 7(2) outright prohibition of credit to government -> prohibition cascade.",
+      "quote": "Se interzice Băncii Naţionale a României creditarea pe descoperit de cont sau orice alt tip de creditare a statului, autorităţilor publice centrale şi locale, regiilor autonome, societăţilor naţionale, companiilor naţionale şi altor societăţi cu capital majoritar de stat.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4 prohibition cascade triggered by the art. 7(2) outright ban (only exception: majority state-owned credit institutions treated as credit institutions, art. 7(3))."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "Law 312/2004 art. 7(2) outright prohibition of credit to government -> prohibition cascade.",
+      "quote": "Se interzice Băncii Naţionale a României creditarea pe descoperit de cont sau orice alt tip de creditare a statului, autorităţilor publice centrale şi locale, regiilor autonome, societăţilor naţionale, companiilor naţionale şi altor societăţi cu capital majoritar de stat.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4 prohibition cascade triggered by the art. 7(2) outright ban (only exception: majority state-owned credit institutions treated as credit institutions, art. 7(3))."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 29(1) (with art. 6(1)): BNR may not purchase government securities on the primary market.",
+      "quote": "Conform prevederilor art. 6 alin. (1), Banca Naţională a României nu poate achiziţiona titluri de stat de pe piaţa primară.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G5-4. Gloss: under art. 6(1), BNR may not purchase government securities on the primary market."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 38(1)-(2): capital wholly State-owned, raised to 300 billion (old) lei by incorporating the reserve fund on 31 Dec 2004.",
+      "quote": "Majorarea capitalului va fi efectuată la data de 31 decembrie 2004, prin încorporarea sumelor existente la acea dată în fondul de rezervă",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-1 capital clause with source of payment. Gloss: the capital increase shall be made on 31 Dec 2004 by incorporating the sums then in the reserve fund."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 38(1): capital fixed at 300 billion lei (pre-2005 denomination), wholly owned by the State.",
+      "quote": "Capitalul actual al Băncii Naţionale a României se majorează la 300 miliarde lei şi aparţine în întregime statului.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BNR's current capital is increased to 300 billion lei and belongs wholly to the State."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "Law 312/2004 art. 38(2) capital from own reserve fund; art. 44 losses covered from BNR's own sources (revaluation account, statutory reserves); no government capitalisation.",
+      "quote": "Dacă într-un exerciţiu financiar Banca Naţională a României înregistrează pierdere, aceasta se acoperă din sursele disponibile, în următoarea ordine de prioritate: a) contul special de reevaluare; b) rezervele statutare.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-5 ROU carve-out (0.33; not extended elsewhere). Gloss: a loss in a financial year is covered from available sources in this order: special revaluation account, statutory reserves."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No automatic recapitalisation mechanism in Law 312/2004; art. 44 loss coverage only from own sources (checked arts. 38, 39, 43, 44).",
+      "quote": "Dacă într-un exerciţiu financiar Banca Naţională a României înregistrează pierdere, aceasta se acoperă din sursele disponibile, în următoarea ordine de prioritate: a) contul special de reevaluare; b) rezervele statutare.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 table V.4 -> 0.00 (non-euro). Gloss: losses are covered from available sources: revaluation account, then statutory reserves."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No treasury-to-bank transfer mechanism in Law 312/2004 (checked arts. 38-44).",
+      "quote": "Dacă într-un exerciţiu financiar Banca Naţională a României înregistrează pierdere, aceasta se acoperă din sursele disponibile, în următoarea ordine de prioritate: a) contul special de reevaluare; b) rezervele statutare.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "H-2 table V.5 -> 0.00; R-G6-7 (no mechanism -> 0.00). Gloss: losses are covered from BNR's own sources only."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 41: annual revenue and expenditure budget approved by the BNR Board.",
+      "quote": "Bugetul anual de venituri şi cheltuieli se aprobă de Consiliul de administraţie al Băncii Naţionale a României şi se verifică, în execuţie, conform practicilor şi procedurilor controlului şi auditului intern.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G6-8. Gloss: the annual revenue and expenditure budget is approved by the BNR Board and checked in execution by internal control and audit."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Law 312/2004 art. 46: audited annual financial statements adopted by the Board and published; art. 35(4) presented to Parliament without a vote.",
+      "quote": "Situaţiile financiare anuale auditate ale Băncii Naţionale a României, după adoptarea lor de către consiliul de administraţie, se publică în Monitorul Oficial al României, împreună cu raportul auditorului financiar.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: audited annual financial statements, after adoption by the Board, are published in the Official Gazette with the auditor's report."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Law 312/2004 art. 36(1): statements audited by authorised financial auditors selected by the Board by tender. The Court of Accounts' ex-post control of commercial operations (art. 47(2)) is ignored.",
+      "quote": "Situaţiile financiare anuale ale Băncii Naţionale a României sunt supuse auditării de către auditori financiari, persoane juridice autorizate de Camera Auditorilor Financiari din România, selectaţi de către consiliul de administraţie, pe bază de licitaţie.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-4 (ROU art. 47(2)). Gloss: annual statements are audited by financial auditors authorised by the Chamber of Financial Auditors, selected by the Board through tender."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Law 312/2004 art. 43(1),(5): 80% of net revenues to the State budget; remainder distributed by statutory priority order (reserves, own financing, staff fund, Board-determined).",
+      "quote": "Banca Naţională a României virează la bugetul statului o cotă de 80% din veniturile nete rezultate după deducerea următoarelor elemente:",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-6 statutory waterfall. Gloss: BNR transfers to the State budget 80% of net revenues after deducting the following items."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.67,
+      "option": "The decision is left to the discretion of the central bank",
+      "basis": "Law 312/2004 art. 43(5)(a): allocation to statutory reserves 'up to 60%' - a ceiling, amount at BNR's discretion.",
+      "quote": "Profitul rămas după aplicarea prevederilor alin. (1) şi (4) se repartizează pe destinaţii, în următoarea ordine de prioritate: a) pentru rezervele statutare - repartizări de până la 60%;",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-9 (ROU 0.67 kept): optional / up-to allocation -> 0.67. Gloss: remaining profit is distributed in priority order: a) statutory reserves, allocations of up to 60%."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Law 312/2004 art. 43(2): statutory monthly instalments with year-end regularisation, not the estimate-based partial-payment pattern.",
+      "quote": "Plata cotei prevăzute la alin. (1) se efectuează lunar, până la data de 25 a lunii următoare, inclusiv, în baza unei declaraţii speciale.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-11 and V.11 coding note (ROU statutory monthly instalments -> 1.00). Gloss: the share is paid monthly by the 25th of the following month on a special declaration."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Law 312/2004 art. 42(2): net valuation differences recorded separately in the special revaluation account; no express inclusion of unrealised gains in distributable profit.",
+      "quote": "vor fi evidenţiate separat în contul special de reevaluare.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G7-12. Gloss: [net revaluation differences] shall be recorded separately in the special revaluation account."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "Law 312/2004 art. 35(4): Governor presents the annual report to Parliament by 30 June; art. 30(3) reports to Government and Parliament on reserves; art. 56(4) periodic publications.",
+      "quote": "În numele consiliului de administraţie, guvernatorul prezintă Parlamentului, până la data de 30 iunie a anului următor, raportul anual al Băncii Naţionale a României",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "R-G4-12 (ROU art. 35) -> 1.00. Gloss: on behalf of the Board, the Governor presents BNR's annual report to Parliament by 30 June of the following year."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Law 312/2004 arts. 36, 37(1), 46: statements per international accounting standards, audited by independent authorised auditors, published with the audit report.",
+      "quote": "Raportul auditorului financiar împreună cu opinia sa vor fi prezentate Consiliului de administraţie al Băncii Naţionale a României şi vor fi publicate împreună cu situaţiile financiare anuale.",
+      "url": "https://www.bnr.ro/1651-legea-nr-312-2004",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the financial auditor's report and opinion are presented to the Board and published with the annual financial statements."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

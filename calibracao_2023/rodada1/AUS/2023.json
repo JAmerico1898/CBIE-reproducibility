@@ -1,0 +1,521 @@
+{
+  "country": "Australia",
+  "iso_a3": "AUS",
+  "imf_country_code": 193,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Reserve Bank Act 1959 (Compilation No. 30, in force 1 Oct 2020 - 23 Sep 2024)",
+      "identifier": "C2020C00322",
+      "consolidated_url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Public Governance, Performance and Accountability Act 2013 (Compilation No. 4, 23 Aug 2017; ss42, 43, 46)",
+      "identifier": "C2013A00123",
+      "consolidated_url": "https://www.legislation.gov.au/C2013A00123/2017-08-23/text",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Commonwealth of Australia Constitution Act (s83) - cbidata.org PDF",
+      "identifier": "AU_Constitution_2003",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/AU_Constitution_2003_Commonwealth%20of%20Australia%20Constitution%20Act.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "legislation.gov.au compilation list C1959A00004",
+        "url": "https://www.legislation.gov.au/C1959A00004/versions",
+        "accessed": "2026-10-29",
+        "result": "no change in 2023: compilation of 2020-10-01 in force until next compilation 2024-09-24"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "RBA Act s24(1)(a): Governor appointed by the Treasurer.",
+      "quote": "The Governor and the Deputy Governor: (a) are to be appointed by the Treasurer;",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "RBA Act s24(1)(b): term set by the Treasurer, not exceeding 7 years.",
+      "quote": "shall be appointed for such period, not exceeding 7 years, as the Treasurer determines but are eligible for re-appointment",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statutory maximum is 7 years but the actual period is at the Treasurer's discretion within that cap; alternative reading 'at the discretion of the appointer' (0.00). Coded on the statutory maximum."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "RBA Act s24(1)(b): eligible for re-appointment, no limit.",
+      "quote": "but are eligible for re-appointment",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "RBA Act s24(1)(c) office held subject to good behaviour; s25(1) Treasurer terminates only for permanent incapacity, outside paid employment, bankruptcy; s25(2) PGPA s30 dismissal does not apply to the Governor.",
+      "quote": "(a) becomes permanently incapable of performing his or her duties; or (b) engages in any paid employment outside the duties of his or her office; or (c) becomes bankrupt",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "RBA Act s25(1)(b): engaging in any paid employment outside the duties of office is a ground for mandatory termination.",
+      "quote": "engages in any paid employment outside the duties of his or her office; ... the Treasurer shall terminate his appointment.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No express ban on 'other offices in government'; the general bar on outside paid employment read as a prohibition. Alternative: 0.00 if only explicit government-office bans count."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision setting qualification requirements for the Governor in the RBA Act (checked ss12, 14, 17, 24, 24A, 25). s17 is only an incompatibility rule (ADI directors/employees).",
+      "quote": "A person who is a director, officer or employee of an ADI is not capable of appointment, or of continuing to act, as a member of the Reserve Bank Board.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2 (silence -> 'No'); s17 is a disqualification, not a qualification."
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "RBA Act s14(1)(d): 6 other members appointed by the Treasurer; Deputy Governor by the Treasurer (s24(1)(a)); Treasury Secretary ex officio (s14(1)(c)).",
+      "quote": "6 other members, who shall be appointed in writing by the Treasurer in accordance with this section.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "RBA Act s14(4)(a): non-official appointed members serve up to 5 years; official members at Treasurer's pleasure (s14(3)); Deputy Governor up to 7 years (s24).",
+      "quote": "is to be appointed for a period, not exceeding 5 years, specified in the instrument of appointment; and (b) holds office subject to good behaviour.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Coded on the 5-year maximum for the (at least 5 of 6) non-official appointed members; official member (s14(3)) holds office at the Treasurer's pleasure."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision limiting reappointment of s14(1)(d) members in the RBA Act (checked ss14, 17, 17A, 18); Deputy Governor expressly eligible for re-appointment (s24(1)(b)).",
+      "quote": "shall be appointed for such period, not exceeding 7 years, as the Treasurer determines but are eligible for re-appointment",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2: reappointment not excluded -> 'Yes'. Quote is s24(1)(b) (Deputy Governor)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "RBA Act s14(4)(b) good behaviour; s18(1) Treasurer terminates for incapacity, bankruptcy, absence, leave breach; PGPA s30 via s7A(7) for breach of duties. But s14(3) official members hold office at the Treasurer's pleasure.",
+      "quote": "(a) becomes permanently incapable of performing his or her duties; or (b) becomes bankrupt ... the Treasurer shall terminate his or her appointment.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Majority (non-official) members removable only for non-policy reasons; an official member (if any) serves at the Treasurer's pleasure (would be 0.00)."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "RBA Act s14(1)(c): the Secretary to the Treasury sits ex officio; s14(2) allows one appointed member to be an official (public servant). No prohibition on other members holding government office (checked ss14, 17, 18).",
+      "quote": "(c) the Secretary to the Department of the Treasury; and",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision setting qualification requirements for board members in the RBA Act (checked ss14, 17, 18); s17 only excludes ADI directors/officers/employees.",
+      "quote": "A person who is a director, officer or employee of an ADI is not capable of appointment, or of continuing to act, as a member of the Reserve Bank Board.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision requiring staggered terms in the RBA Act (checked ss14, 24); term fixed in each instrument of appointment.",
+      "quote": "is to be appointed for a period, not exceeding 5 years, specified in the instrument of appointment",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBA Act s14(1)(c): Secretary to the Treasury is an ex officio voting member (s21(4) majority of members present and voting; s22 alternate may attend).",
+      "quote": "The Reserve Bank Board shall consist of: (a) the Governor; (b) the Deputy Governor; (c) the Secretary to the Department of the Treasury;",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "RBA Act s10(1): the Reserve Bank Board determines the Bank's policy; s8A(2) responsible for monetary and banking policy. Government override exists only through the conflict procedure of s11 (coded in II.5).",
+      "quote": "the Reserve Bank Board has power to determine the policy of the Bank in relation to any matter, other than its payments system policy, and to take such action as is necessary",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Interpretation: s11(4) override treated as conflict resolution, not formulation. Alternative 0.67/0.33 if the override power is read into formulation. Disclosure: the skill's codebook.md data note on II.1 names Australia among 2023 cases at 0.33; this cell was coded from the statute text without adjusting to it."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBA Act s10(1) and s8A(2): Board determines monetary policy; no provision gives rate-setting to the government. Interest rates are not mentioned expressly.",
+      "quote": "The Reserve Bank Board is responsible for the Bank's monetary and banking policy, and the Bank's policy on all other matters, except for its payments system policy",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Rate setting inferred from the general monetary-policy power."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "No provision conferring prudential supervision of banks on the RBA in the RBA Act (checked ss8, 8A, 10, 26); APRA is defined as a separate authority (s5) and sits on the Payments System Board as such (s25A(c)).",
+      "quote": "APRA means the Australian Prudential Regulation Authority.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Banking Act 1959/APRA Act 1998 not read in this run; coding rests on the absence of any supervisory function in the RBA Act."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision requiring the RBA to approve or opinion on the government budget or debt (checked ss10, 11, 13, 27). s13 only requires liaison with the Treasury Secretary.",
+      "quote": "The Governor and the Secretary to the Department of the Treasury shall establish a close liaison with each other and shall keep each other fully informed",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 0.2,
+      "option": "The executive branch on policy issues, subject to due process and possible protest by the bank",
+      "basis": "RBA Act s11(2)-(7): if no agreement, Board furnishes a statement; Governor-General in Council may determine the policy; Government accepts responsibility; documents tabled in Parliament.",
+      "quote": "The Treasurer may then submit a recommendation to the Governor-General, and the Governor-General, acting with the advice of the Federal Executive Council, may, by order, determine the policy to be adopted by the Bank.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_obj": {
+      "score": 0.25,
+      "option": "Price stability together with economic growth/development with no priority",
+      "basis": "RBA Act s10(2): currency stability, full employment and economic prosperity, with no ranking.",
+      "quote": "will best contribute to: (a) the stability of the currency of Australia; (b) the maintenance of full employment in Australia; and (c) the economic prosperity and welfare of the people of Australia.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q1": {
+      "score": 0.0,
+      "option": "No legal limits on lending",
+      "basis": "RBA Act s8(c) general power to lend money; s27 banker to the Commonwealth. No provision limiting advances to government (checked ss8, 26, 27).",
+      "quote": "has power: (a) to receive money on deposit; (b) to borrow money; (c) to lend money;",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2 (law permits lending without limits)."
+    },
+    "cbie_lending_q2": {
+      "score": 0.0,
+      "option": "In the primary market without limits",
+      "basis": "RBA Act s8(e) buy and sell Commonwealth securities and s8(i) underwrite loans, no limits.",
+      "quote": "(e) to buy and sell securities issued by the Commonwealth and other securities; ... (i) to underwrite loans;",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "No provision on terms of financing to government in the RBA Act (checked ss8, 10, 27); lending is a power of the Bank whose policy is set by the Board (s10(1)).",
+      "quote": "the Reserve Bank Board has power to determine the policy of the Bank in relation to any matter",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence read as bank-determined terms; alternative 0.00/0.33 if author reads s11 override or s27 ('in so far as the Commonwealth requires') as executive say."
+    },
+    "cbie_lending_q4": {
+      "score": 0.0,
+      "option": "All of the above and to the private sector, also if it is not mentioned otherwise",
+      "basis": "RBA Act s8(c): unrestricted power to lend money; no restriction of borrowers.",
+      "quote": "(c) to lend money;",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "No provision defining any limit on lending in the RBA Act (checked ss8, 27). Lowest option assigned for absence of limits.",
+      "quote": "",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No limit exists; the codebook has no 'no limit' option, so the least-independent option is used."
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "No provision on maturity of advances in the RBA Act (checked ss8, 27).",
+      "quote": "",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "No provision on interest rates of advances to government in the RBA Act (checked ss8, 27).",
+      "quote": "",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2 / printed option; H-Q7 suggests the author may store silence as 0.25 - not applied (rule unconfirmed)."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBA Act s8(e),(i): may buy Commonwealth securities and underwrite loans; no primary-market prohibition.",
+      "quote": "(i) to underwrite loans; and",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBA Act s28: capital = capital of the former Commonwealth Bank plus reserve-fund transfers; no provisions on payment of an initial capital.",
+      "quote": "The capital of the Bank for the purposes of this Part shall be the aggregate of: (a) the capital of the former Commonwealth Bank of Australia ... and (b) such other sums as are transferred from the Reserve Bank Reserve Fund",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q2": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "RBA Act s28 defines capital by reference, without a quantified amount.",
+      "quote": "the capital of the former Commonwealth Bank of Australia for the purposes of Part V of the Commonwealth Bank Act 1945 immediately before the commencement of this Act",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "RBA Act s77: the Commonwealth is responsible for payment of all moneys due by the Bank.",
+      "quote": "The Commonwealth is responsible for the payment of all moneys due by the Bank",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Commonwealth guarantee of all liabilities read as government maintaining the bank's financial integrity; no explicit capitalisation clause. Alternatives: 0.67 or 0.33."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalisation on the Bank's request in the RBA Act (checked ss28, 29, 30, 77).",
+      "quote": "",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision on treasury transfers in the RBA Act (checked ss28-30, 77); Constitution s83 requires appropriation by law for any money drawn from the Treasury.",
+      "quote": "No money shall be drawn from the Treasury of the Commonwealth except under appropriation made by law.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/AU_Constitution_2003_Commonwealth%20of%20Australia%20Constitution%20Act.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Coded from the constitutional appropriation rule (H-3: constitution read with the act)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBA Act s7A(2)(a): PGPA s36 (budget estimates) does not apply to the Bank; Board determines Bank policy on all matters (s8A(2), s10(1)).",
+      "quote": "The following sections of that Act do not apply in relation to the Bank: (a) section 36 (which deals with budget estimates);",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No express budget-approval clause; exclusion from the government budget-estimates regime read as internal budget approval."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "RBA Act s7A(8): financial statements go to the Auditor-General only after Board resolution approving them; no government approval.",
+      "quote": "The Governor may give annual financial statements for the Bank to the Auditor-General under paragraph 42(1)(b) of the Public Governance, Performance and Accountability Act 2013 only if the Reserve Bank Board has passed a resolution approving the financial statements.",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "RBA Act s7A(8) with PGPA Act ss42(1)(b), 43(1): statements audited by the Auditor-General (state audit agency).",
+      "quote": "the Auditor-General must: (a) examine the statements and prepare an audit report; and (b) give the report to the entity's responsible Minister",
+      "url": "https://www.legislation.gov.au/C2013A00123/2017-08-23/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Quote from PGPA Act s43(1), applied to the Bank by RBA Act s7A."
+    },
+    "cbie_finindep_q9": {
+      "score": 0.33,
+      "option": "A kind of negotiation between the government and the central bank",
+      "basis": "RBA Act s30(1): Treasurer, after consultation with the Board, determines amounts for contingencies and the Reserve Fund; remainder to the Commonwealth.",
+      "quote": "such amount as the Treasurer, after consultation with the Reserve Bank Board, determines is to be set aside for contingencies; and (a) such amount as the Treasurer, after consultation with the Reserve Bank Board, determines",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Structure prescribed by statute (1.00 possible) but amounts set by the Treasurer after consultation."
+    },
+    "cbie_finindep_q10": {
+      "score": 0.33,
+      "option": "The decision is made by the central bank in consultation with the government",
+      "basis": "RBA Act s30(1)(a): Reserve Fund allocation determined by the Treasurer after consultation with the Board.",
+      "quote": "such amount as the Treasurer, after consultation with the Reserve Bank Board, determines shall be placed to the credit of the Reserve Bank Reserve Fund",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Decision-maker is the Treasurer (government) with mandatory consultation; alternative 0.00 'discretion of the government'."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim/partial profit payments in the RBA Act; s30(1) deals with net profits 'in each year' (checked ss29, 30).",
+      "quote": "the net profits of the Bank in each year shall be dealt with as follows:",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "per hypothesis H-2 (silence read as 'No')."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "RBA Act s30(2): unrealised gains deducted from distributable profit until realised.",
+      "quote": "deduct from the net profit an amount equal to the total of all amounts of unrealised gains included in the net profit",
+      "url": "https://www.legislation.gov.au/C1959A00004/2020-10-01/text",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "RBA Act s11(1)(a) Board informs Government from time to time; s82 periodical statements to the Treasurer; PGPA s46(1) (applied via s7A) annual report to Minister for presentation to Parliament.",
+      "quote": "the accountable authority of the entity must prepare and give an annual report to the entity's responsible Minister, for presentation to the Parliament",
+      "url": "https://www.legislation.gov.au/C2013A00123/2017-08-23/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Alternative 0.75 (annual report reaches Parliament via the Minister). Quote: PGPA s46(1)."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "PGPA ss42-43 (applied via RBA Act s7A): annual statements per accounting standards, audited by the Auditor-General, included in the annual report tabled in Parliament (s43(4)).",
+      "quote": "A copy of the annual financial statements and the Auditor-General's report must be included in the Commonwealth entity's annual report that is tabled in the Parliament.",
+      "url": "https://www.legislation.gov.au/C2013A00123/2017-08-23/text",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Auditor-General treated as public-sector authority (consistent with V.8); alternative 1.00 if read as independent auditor."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

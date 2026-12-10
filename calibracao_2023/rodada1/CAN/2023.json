@@ -1,0 +1,509 @@
+{
+  "country": "Canada",
+  "iso_a3": "CAN",
+  "imf_country_code": 156,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Bank of Canada Act, R.S.C. 1985, c. B-2 (point-in-time version 2023-06-30 to 2024-06-19)",
+      "identifier": "R.S.C. 1985, c. B-2",
+      "consolidated_url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Justice Laws point-in-time index",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/PITIndex.html",
+        "accessed": "2026-10-29",
+        "result": "versions 2020-01-31->2023-06-29 and 2023-06-30->2024-06-19 cover 2023; coded the latter (in force at end-2023). Constitution of Canada has no central-bank provisions beyond s. 91 heads of power."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.75,
+      "option": "A council of the central bank board, executive branch, and legislative branch",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 6(1)",
+      "quote": "The Governor and Deputy Governor shall be appointed by the directors with the approval of the Governor in Council.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Joint decision: Board directors appoint, executive (Governor in Council) approves; no legislative role. Closest option is the joint-body 0.75; alternative 1.00 (board) if executive approval is disregarded."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 6(3)(a)",
+      "quote": "shall each be appointed for a term of seven years during good behaviour;",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 6(3)(b)",
+      "quote": "are eligible for re-appointment on the expiration of their terms of office;",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No limit on number of terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 6(3)(a); s. 6(4)",
+      "quote": "shall each be appointed for a term of seven years during good behaviour;",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No express dismissal clause; tenure 'during good behaviour' implies removal only for misconduct; s. 6(4) disqualifications also end eligibility to continue. Alternative 1.00 (no provision)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 6(4)(b)-(c); s. 6(2)",
+      "quote": "is employed in any capacity in the federal public administration or the public service of a province or holds any office or position for which any salary or other remuneration is payable out of public moneys",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Ineligible to be appointed or continue as Governor (s. 6(4) chapeau)."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 6(2)",
+      "quote": "The Governor and Deputy Governor shall be persons of proven financial experience",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 9(1)",
+      "quote": "The Minister, with the approval of the Governor in Council, shall appoint directors to hold office, during good behaviour, subject to removal by the Governor in Council at any time for cause",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "'Rest of board' read as the 12 directors (s. 5(1)). Minister appoints with Cabinet (Governor in Council) approval -> collective executive. Alternative 0.00 (Minister). Deputy Governor is appointed like the Governor (s. 6(1))."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 9(1)",
+      "quote": "The term of a director begins on the day he or she is appointed and ends immediately before March 1 of the year that is three years after the year in which the term of office of the director’s predecessor expired.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Directors' term ~3 years. (Deputy Governor: 7 years, s. 6(3)(a).)"
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 9(4)",
+      "quote": "A director on the expiration of the director’s term of office is eligible for re-appointment.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 9(1)",
+      "quote": "subject to removal by the Governor in Council at any time for cause",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Removal by executive but only 'for cause' -> non-policy reasons."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 10(4)(b)",
+      "quote": "is employed, on a full-time basis, in any capacity in the federal public administration or the public service of a province or holds any office or position, other than as a part-time member of any board or advisory body",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prohibition with a narrow exception for part-time advisory-body membership and temporary services."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 10(1), 10(4)(a)",
+      "quote": "The directors shall be selected from various occupations.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Only citizenship/residence and incompatibility rules; no professional qualification for directors. Deputy Governor does need 'proven financial experience' (s. 6(2)) - alternative 1.00 if the Deputy Governor is taken as 'rest of board'."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 9(1)",
+      "quote": "The term of a director begins on the day he or she is appointed and ends immediately before March 1 of the year that is three years after the year in which the term of office of the director’s predecessor expired.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Each seat's term runs off its predecessor's expiry, preserving a rotating (staggered) schedule; not stated in so many words."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 5(2)",
+      "quote": "the Deputy Minister of Finance or, if he or she is absent or unable to act or the office is vacant, such other officer of the Department of Finance as the Minister may nominate, is a member of the Board but does not have the right to vote.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q1": {
+      "score": 0.33,
+      "option": "Central bank only advises government",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), Preamble; s. 14(1)-(2)",
+      "quote": "The Minister and the Governor shall consult regularly on monetary policy and on its relation to general economic policy.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Act gives the Bank no explicit power to formulate monetary policy; regular consultation with Minister, who may issue binding directive (s. 14(2)). NOT fully blind: codebook data note (II.1) lists Canada 2023 under this option. Text alone could also support 0.67."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 21",
+      "quote": "The Bank shall at all times make public the minimum rate at which it is prepared to make loans or advances.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Act does not name a policy rate; the Bank sets and publishes its own lending (bank) rate; no government role."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 22.1(1)",
+      "quote": "The Bank may require that the Superintendent of Financial Institutions perform, for a specified purpose, an inspection of any financial institution",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No supervisory mandate in the Act; supervision rests with OSFI (separate statute, not read in full)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 24(1)-(2)",
+      "quote": "The Bank, if and when required by the Minister to do so, shall act as agent for the Government of Canada in the payment of interest and principal and generally in respect of the management of the public debt of Canada.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only fiscal/debt agent at Minister's request; no approval or opinion role on budget/debt."
+    },
+    "cbie_policy_q5": {
+      "score": 0.2,
+      "option": "The executive branch on policy issues, subject to due process and possible protest by the bank",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 14(2)-(3)",
+      "quote": "the Minister may, after consultation with the Governor and with the approval of the Governor in Council, give to the Governor a written directive concerning monetary policy, in specific terms and applicable for a specified period, and the Bank shall comply",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Directive must be published in Canada Gazette and laid before Parliament (s. 14(3))."
+    },
+    "cbie_obj": {
+      "score": 0.25,
+      "option": "Price stability together with economic growth/development with no priority",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), Preamble",
+      "quote": "to mitigate by its influence fluctuations in the general level of production, trade, prices and employment, so far as may be possible within the scope of monetary action, and generally to promote the economic and financial welfare of Canada",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Prices listed alongside production, trade and employment, no priority; also credit/currency and external value. Inflation target is set by Government-Bank agreement, not in law."
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(i)-(j)",
+      "quote": "such loans outstanding at any one time shall not, in the case of the Government of Canada, exceed one-third of the estimated revenue of the Government of Canada for its fiscal year",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Provinces: one-fourth of estimated revenue. Also secured advances up to 6 months (s. 18(i)) with no amount cap."
+    },
+    "cbie_lending_q2": {
+      "score": 0.0,
+      "option": "In the primary market without limits",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(c)",
+      "quote": "buy and sell securities issued or guaranteed by Canada or any province;",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No restriction on primary-market purchases or amount."
+    },
+    "cbie_lending_q3": {
+      "score": 0.67,
+      "option": "Specified by the bank charter",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(i)-(j)",
+      "quote": "make loans or advances for periods not exceeding six months to the Government of Canada or the government of a province on taking security in readily marketable securities",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Maturity and ceiling fixed in the Act; Bank has discretion ('may') within them; interest not specified."
+    },
+    "cbie_lending_q4": {
+      "score": 0.67,
+      "option": "Government plus local governments",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(i)-(j)",
+      "quote": "make loans to the Government of Canada or the government of any province",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Public-sector borrowers are federal and provincial governments; lending to CPA members (s. 18(h)) is ordinary bank liquidity lending."
+    },
+    "cbie_lending_q5": {
+      "score": 0.33,
+      "option": "As a percentage of government revenues",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(j)",
+      "quote": "exceed one-third of the estimated revenue of the Government of Canada for its fiscal year, and shall not, in the case of a provincial government, exceed one-fourth of that government’s estimated revenue",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q6": {
+      "score": 0.33,
+      "option": "More than 1 year",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(i)-(j)",
+      "quote": "such loans shall be repaid before the end of the first quarter after the end of the fiscal year of the government that has contracted the loan;",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Secured advances <= 6 months (s. 18(i)), but s. 18(j) loans may run up to ~15 months. Took the longest permitted. Alternatives 0.67/1.00."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(i)-(j); s. 21",
+      "quote": "The Bank shall at all times make public the minimum rate at which it is prepared to make loans or advances.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "No rate set for loans to government. Per H-Q7 (five-level scale) s. 21 'minimum rate' could map to 0.75 ('at or above minimum rates'); codebook data note lists Canada 2023 at 0.75. Printed options used per codebook instruction."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 18(c)",
+      "quote": "buy and sell securities issued or guaranteed by Canada or any province;",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No primary-market prohibition."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 17(2)-(3)",
+      "quote": "The capital shall be divided into one hundred thousand shares of the par value of fifty dollars each, which shall be issued to the Minister to be held by the Minister on behalf of Her Majesty in right of Canada.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Subscriber and share terms specified; no explicit payment schedule (capital fully paid since 1938)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 17(1)",
+      "quote": "The capital of the Bank shall be five million dollars",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.67,
+      "option": "Government legally allowed to capitalize the central bank",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 17(1)",
+      "quote": "may be increased from time to time pursuant to a resolution passed by the Board of Directors and approved by the Governor in Council and by Parliament.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No duty to maintain capital; no mandated quasi-fiscal operations (fiscal agency s. 24 not quasi-fiscal, per H-5)."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 17(1)",
+      "quote": "may be increased from time to time pursuant to a resolution passed by the Board of Directors and approved by the Governor in Council and by Parliament.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Capital increase needs executive and Parliament approval; no automatic mechanism."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 17(1)",
+      "quote": "approved by the Governor in Council and by Parliament.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), no provision on approval of the Bank's budget; checked ss. 5, 8, 11, 13, 15, 35",
+      "quote": "",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Silent (per hypothesis H-2: silence -> 'no' option). Board manages the Bank (s. 5(1)) and no government approval is required, so 1.00 is a credible alternative; Governor's salary needs GIC approval (s. 6(3)(c))."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 30(2)-(2.1)",
+      "quote": "Within two months after the end of each financial year, the Bank shall send to the Minister its audited financial statements for the financial year, in the form prescribed by the by-laws of the Bank.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statements signed by Governor/Deputy Governor and Chief Accountant; sent to Minister for information, no approval."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 28(1)",
+      "quote": "The Governor in Council shall, on the recommendation of the Minister, appoint two firms of accountants eligible to be appointed as auditors of a bank to audit the affairs of the Bank.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Minister may also enlarge the scope of the audit (s. 28(5))."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 27",
+      "quote": "the ascertained surplus available from the operations of the Bank during each financial year is to be applied by the Board as follows:",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Residue paid to the Receiver General per fixed formula (s. 27(a)-(c))."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 27(a)-(c)",
+      "quote": "if the Bank’s reserve fund is less than the paid-up capital, one third of the surplus is to be allocated to the reserve fund",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Then one fifth until five times paid-up capital. Special reserve for unrealized valuation losses at Board discretion up to $400M (s. 27.1)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 27; no provision for interim/partial payments",
+      "quote": "the ascertained surplus available from the operations of the Bank during each financial year is to be applied by the Board",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Distribution is of the ascertained annual surplus; no interim payments provided for (H-2: silence read as 'No')."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 27; s. 27.1(1)",
+      "quote": "allocate to the fund out of the ascertained surplus available from the operations of the Bank during each financial year an amount to offset unrealized valuation losses",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "No exclusion of unrealized gains from the distributable surplus; only an optional special reserve for unrealized losses (H-2 test case)."
+    },
+    "cbie_report_q1": {
+      "score": 0.75,
+      "option": "Reports to the executive once a year and submits an annual report to Congress",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 30(2)-(3); s. 14(1)",
+      "quote": "The Minister shall lay the copy of the accounts and Governor’s report mentioned in subsection (2) before Parliament on any of the first twenty-one days that either House of Parliament is sitting",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Annual statements + Governor's report to Minister, laid before Parliament; regular consultation with Minister (s. 14(1)) could support 1.00."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Bank of Canada Act, R.S.C. 1985, c. B-2 (version 2023-06-30 to 2024-06-19), s. 30(2), (2.2); s. 28(1)",
+      "quote": "A copy of the signed and audited financial statements must without delay be published in the Canada Gazette.",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/B-2/20230630/P1TT3xt3.html",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Audited by two private accounting firms; also weekly and monthly balance sheet postings (s. 29)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

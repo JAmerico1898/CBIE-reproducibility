@@ -1,0 +1,521 @@
+{
+ "country": "Netherlands",
+ "iso_a3": "NLD",
+ "imf_country_code": 138,
+ "year": 2023,
+ "mode": "TRAIN",
+ "not_in_romelli": false,
+ "statutes": [
+  {
+   "title": "Bankwet 1998 (version in force 01-07-2023 to 31-12-2024)",
+   "identifier": "BWBR0009508",
+   "consolidated_url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Statuten van De Nederlandsche Bank N.V. (version 1 July 2023), unofficial English translation",
+   "identifier": "DNB Articles of Association 2023",
+   "consolidated_url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "accessed": "2026-10-29"
+  }
+ ],
+ "amendment_check": {
+  "amended": false,
+  "enacted_on": null,
+  "in_force_on": null,
+  "sources_checked": [
+   {
+    "source": "wetten.overheid.nl Bankwet 1998",
+    "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+    "accessed": "2026-10-29",
+    "result": "TRAIN: text in force in 2023 read (version 01-07-2023)"
+   },
+   {
+    "source": "dnb.nl Articles of Association",
+    "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+    "accessed": "2026-10-29",
+    "result": "TRAIN: statutes in force from 1 July 2023 read"
+   }
+  ]
+ },
+ "questions": {
+  "cbie_board_q1": {
+   "score": 1.0,
+   "option": "Central bank board/shareholders (if different from the government)",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G1-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd. Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Bankwet 1998 art. 12(2), appointment by royal decree on a Supervisory Board shortlist (would be 0.00 under R-G1-4); not scored."
+  },
+  "cbie_board_q2": {
+   "score": 0.75,
+   "option": "6 to 8 years",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G1-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd. Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: art. 12(2) seven-year term (gloss: appointed for seven years by royal decree; reappointment once)."
+  },
+  "cbie_board_q3": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G1-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd. Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: art. 12(2) allows one reappointment; not scored."
+  },
+  "cbie_board_q4": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G1-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren kunnen slechts indien zij niet meer voldoen aan de eisen voor de uitoefening van hun functie of indien zij op ernstige wijze zijn tekortgeschoten bij koninklijk besluit worden geschorst of uit hun functie worden ontheven.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: art. 12(4) suspension/removal by royal decree only for no longer fulfilling conditions or serious misconduct (non-policy grounds)."
+  },
+  "cbie_board_q5": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G2-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "members ... are each individually bound towards the Bank by rules ... aimed at preventing them from holding posts or performing activities which ... are incompatible with the membership",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Bankwet silent; Statuten art. 26(1) incompatibility rules (official English translation)."
+  },
+  "cbie_board_q6": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G2-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Prior to drawing up the shortlist, the Supervisory Board, having consulted the Executive Board, draws up a position profile.",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Statuten art. 6(6),(8) Executive Board profile / position profile; no statutory qualification list."
+  },
+  "cbie_board_q7": {
+   "score": 1.0,
+   "option": "Central bank board/shareholders (if different from the government)",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G2-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd. Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Rest of board = directeuren (Executive Board), same royal-decree procedure as the President (art. 12(2))."
+  },
+  "cbie_board_q8": {
+   "score": 0.75,
+   "option": "6 to 8 years",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G2-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd. Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: directeuren seven-year term (art. 12(2))."
+  },
+  "cbie_board_q9": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G2-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd. Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: directeuren reappointable once (art. 12(2))."
+  },
+  "cbie_board_q10": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G3-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren kunnen slechts indien zij niet meer voldoen aan de eisen voor de uitoefening van hun functie of indien zij op ernstige wijze zijn tekortgeschoten bij koninklijk besluit worden geschorst of uit hun functie worden ontheven.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: same clause covers directeuren (art. 12(4)); also = I.4 under R-G3-2."
+  },
+  "cbie_board_q11": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G3-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "members ... are each individually bound towards the Bank by rules ... aimed at preventing them from holding posts or performing activities which ... are incompatible with the membership",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: no statutory bar in Bankwet; Statuten art. 26 only."
+  },
+  "cbie_board_q12": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G3-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Prior to drawing up the shortlist, the Supervisory Board, having consulted the Executive Board, draws up a position profile.",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Statuten art. 6(8) position profile only."
+  },
+  "cbie_board_q13": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G3-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De president en de directeuren worden voor een periode van zeven jaren bij koninklijk besluit benoemd. Herbenoeming in dezelfde functie kan eenmaal plaatsvinden.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: no standing staggering rule for the directie (Bankwet arts. 29-30 transitional rosters concern the RvC and bankraad only)."
+  },
+  "cbie_board_q14": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G3-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De directie van de Bank en de thesaurier-generaal of zijn plaatsvervanger wonen de vergaderingen van de bankraad bij en kunnen deelnemen aan de beraadslagingen.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Treasurer-General attends the advisory Bank Council (art. 15(4)); one government-appointed Supervisory Board member (art. 13(2)); none on the directie."
+  },
+  "cbie_policy_q1": {
+   "score": 1.0,
+   "option": "Central bank alone",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); H-4 v2 verdict (euro block II.1). Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "draagt de Bank in het kader van het Europees Stelsel van Centrale Banken bij aan de vervulling van de volgende taken a. het bepalen van het monetaire beleid en het ten uitvoer leggen van dat beleid;",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Bankwet art. 3(1)(a): DNB contributes, within the ESCB, to defining and implementing monetary policy."
+  },
+  "cbie_policy_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Bankwet 1998 art. 3(1)(a) with art. 1(2): DNB is an integral part of the ESCB and takes part in defining and implementing monetary policy (policy rates set by the Eurosystem).",
+   "quote": "het bepalen van het monetaire beleid en het ten uitvoer leggen van dat beleid;",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'defining monetary policy and implementing that policy'. Policy rates are set by the ECB Governing Council, of which the DNB President is a member (Statuten art. 6(4)); read as 'Yes', consistent with euro treatment of II.1 (Eurosystem = central bank)."
+  },
+  "cbie_policy_q3": {
+   "score": 0.0,
+   "option": "Banking supervision entrusted to the central bank alone",
+   "basis": "Bankwet 1998 art. 4(1)(a): DNB supervises financial institutions; R-G4-3 (NCB is the national banking supervisor -> 0.00; SSM sharing ignored).",
+   "quote": "De Bank heeft tot taak: a. het uitoefenen van toezicht op financiële instellingen op de voet van de daarvoor geldende wettelijke regelingen;",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'The Bank's task is: a. supervising financial institutions under the applicable statutory rules'. Statuten arts. 6a, 17a: Executive Board Members of Supervision, Prudential Supervision Council. Wft not read; Bankwet suffices."
+  },
+  "cbie_policy_q4": {
+   "score": 0.0,
+   "option": "No involvement at all",
+   "basis": "Bankwet 1998: no role in the government budget or debt; only information duties to the Minister (art. 18) and the Financial Stability Committee (art. 9h). R-G4-5 -> 0.00. Checked arts. 2-9h, 18-19.",
+   "quote": "Onze Minister is ... bevoegd de Bank ... gegevens of inlichtingen te vragen die naar zijn oordeel nodig zijn ter bepaling van het financieel-economisch beleid van de regering.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Minister may ask the Bank for data needed to set the government's financial-economic policy (art. 18(1)). No approval or opinion on budget or debt."
+  },
+  "cbie_policy_q5": {
+   "score": 1.0,
+   "option": "The central bank, on issues clearly defined in the law as its objectives",
+   "basis": "Bankwet 1998 art. 3(3): DNB may seek and accept instructions only from the ECB; no government directive/override clause in the 1998 Act (Bankwet 1948 repealed, art. 32). R-G4-7.",
+   "quote": "Ter uitvoering van het Verdrag is het de Bank toegestaan bij de uitoefening van haar taken en plichten ingevolge het eerste en tweede lid instructies te vragen aan en te aanvaarden van uitsluitend de Europese Centrale Bank.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'the Bank may request and accept instructions exclusively from the ECB'. Statuten art. 6(3) same."
+  },
+  "cbie_obj": {
+   "score": 1.0,
+   "option": "Price stability is the single or primary objective",
+   "basis": "Bankwet 1998 art. 2(1): price stability is the objective; art. 2(2) support of EU general economic policy 'without prejudice' to price stability -> R-G4-11 (euro area keeps 1.00).",
+   "quote": "Ter uitvoering van het Verdrag heeft de Bank als doelstelling het handhaven van prijsstabiliteit.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: 'In implementation of the Treaty, the Bank's objective is to maintain price stability.' Art. 2(4) adds as objective the performance of other statutory tasks (art. 4: supervision, payments, financial stability); read as functions, not competing objectives (R-G4-11). Statuten art. 3 identical."
+  },
+  "cbie_lending_q1": {
+   "score": 1.0,
+   "option": "Advances to government prohibited",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: art. 8(1) secured-only credit; art. 8(4) intraday unsecured overdraft to the State repayable the same day (intraday exception). Prohibition cascade."
+  },
+  "cbie_lending_q2": {
+   "score": 1.0,
+   "option": "Not allowed",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Prohibition cascade (TFEU art. 123); national art. 8(4) intraday State credit at an agreed rate is the only exception."
+  },
+  "cbie_lending_q3": {
+   "score": 1.0,
+   "option": "Central bank defines terms and conditions",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Prohibition cascade (TFEU art. 123); national art. 8(4) intraday State credit at an agreed rate is the only exception."
+  },
+  "cbie_lending_q4": {
+   "score": 1.0,
+   "option": "Only the government",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Prohibition cascade (TFEU art. 123); national art. 8(4) intraday State credit at an agreed rate is the only exception."
+  },
+  "cbie_lending_q5": {
+   "score": 1.0,
+   "option": "As an absolute cash amount",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Prohibition cascade (TFEU art. 123); national art. 8(4) intraday State credit at an agreed rate is the only exception."
+  },
+  "cbie_lending_q6": {
+   "score": 1.0,
+   "option": "Within 6 months",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Prohibition cascade (TFEU art. 123); national art. 8(4) intraday State credit at an agreed rate is the only exception."
+  },
+  "cbie_lending_q7": {
+   "score": 1.0,
+   "option": "At market rates",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4, R-G5-15. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Prohibition cascade (TFEU art. 123); national art. 8(4) intraday State credit at an agreed rate is the only exception."
+  },
+  "cbie_lending_q8": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G5-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Op verzoek van Onze Minister en in afwijking van het eerste lid verstrekt de Bank aan de Staat ... kredieten in rekening-courant, zonder onderpand ... De Staat is verplicht deze kredieten af te lossen op de dag waarop zij zijn verstrekt.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Prohibition cascade (TFEU art. 123); national art. 8(4) intraday State credit at an agreed rate is the only exception."
+  },
+  "cbie_finindep_q1": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "DNB Statuten (1-7-2023) art. 5(1): authorised capital fully subscribed and paid-up (H-3, bank's own statute). R-G6-1 (payment described).",
+   "quote": "The Bank's authorised capital, fully subscribed and paid-up, amounts to five hundred million euro (EUR 500,000,000), divided into five hundred (500) shares of one million euro (EUR 1,000,000) each.",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Quote from DNB's unofficial English translation of the Statuten (Dutch prevails). Bankwet 1998 has no capital clause."
+  },
+  "cbie_finindep_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "DNB Statuten art. 5(1): authorised capital quantified at EUR 500,000,000. R-G6-1/R-G6-2.",
+   "quote": "The Bank's authorised capital, fully subscribed and paid-up, amounts to five hundred million euro (EUR 500,000,000)",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Unofficial English translation of the Statuten."
+  },
+  "cbie_finindep_q3": {
+   "score": 0.0,
+   "option": "The central bank conducts quasi-fiscal operations",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G6-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "The Bank's authorised capital, fully subscribed and paid-up, amounts to five hundred million euro (EUR 500,000,000)",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: no government capitalisation clause in Bankwet/Statuten."
+  },
+  "cbie_finindep_q4": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G6-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "The Bank's authorised capital, fully subscribed and paid-up, amounts to five hundred million euro (EUR 500,000,000)",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: no automatic recapitalisation clause; block value 1.00."
+  },
+  "cbie_finindep_q5": {
+   "score": 0.0,
+   "option": "The transfer requires an act of the legislature",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G6-4. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "The Bank's authorised capital, fully subscribed and paid-up, amounts to five hundred million euro (EUR 500,000,000)",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: no treasury-to-bank transfer clause."
+  },
+  "cbie_finindep_q6": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "DNB Statuten art. 19(2): the Executive Board compiles the budget, approved in advance by the Supervisory Board (bank organs); no ministerial approval. R-G6-8.",
+   "quote": "Each year, the Executive Board compiles a budget of the Bank's expected expenditure, doing so before 1 January of the year to which the budget relates. The budget requires the prior approval of the Supervisory Board.",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Supervisory Board has one government-appointed member of 7-10 (Statuten art. 11(3)); still a bank organ. Board salaries need the Minister's approval (Statuten art. 10(2), Bankwet art. 12(7)); not a budget approval, kept 1.00."
+  },
+  "cbie_finindep_q7": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G7-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De raad van commissarissen ... stelt de jaarrekening vast. De vastgestelde jaarrekening behoeft de goedkeuring van de aandeelhouders.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Bankwet art. 13(6), accounts adopted by the Supervisory Board and approved by the shareholders (State)."
+  },
+  "cbie_finindep_q8": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G7-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Subject to Article 27.1 of the Statute of the European System of Central Banks, and on the recommendation of the Supervisory Board, the general meeting instructs an external auditor to audit the annual accounts",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Statuten art. 20(1) external auditor under ESCB art. 27.1."
+  },
+  "cbie_finindep_q9": {
+   "score": 1.0,
+   "option": "Prescribed by the statute / central bank charter",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G7-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "The profit, as shown in the adopted annual accounts, is at the disposal of the general meeting of shareholders.",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Statuten art. 22(2), profit at the disposal of the shareholders' meeting (State)."
+  },
+  "cbie_finindep_q10": {
+   "score": 1.0,
+   "option": "The decision is just on objective criteria established precisely by the statute",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G7-1. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "De Bank is bevoegd, met toestemming van Onze Minister, reserves na winstvaststelling te vormen. Stortingen in en onttrekkingen aan deze reserves behoeven de toestemming van Onze Minister.",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Bankwet art. 16(2), reserves only with the Minister's consent; block value 1.00 under R-G7-1."
+  },
+  "cbie_finindep_q11": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "DNB Statuten art. 22(3): interim dividend only out of profit shown in an interim balance sheet, with Supervisory Board approval; not the JPN estimate-based pattern. R-G7-11; V.11 coding note (interim dividends in by-laws (NLD) -> 1.00).",
+   "quote": "Subject to the prior approval of the Supervisory Board, the Executive Board may, to the extent that this is permitted by the profit as evidenced by an interim balance sheet ... distribute an interim dividend on the shares",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Unofficial English translation of the Statuten."
+  },
+  "cbie_finindep_q12": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "No provision expressly including unrealised gains in distributable profit; Bankwet art. 17(1) only allows valuation bases deviating from the Civil Code. R-G7-12 (silence/valuation rules -> 1.00).",
+   "quote": "De Bank mag, mede ter bepaling van het resultaat, de waardering van de beleggingen, effecten en valuta doen berusten op grondslagen die afwijken van het bepaalde in artikel 2:384",
+   "url": "https://wetten.overheid.nl/BWBR0009508/2023-07-01",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank may base valuation of investments, securities and currency, also for determining the result, on principles deviating from Civil Code art. 2:384. Not an express inclusion of unrealised gains."
+  },
+  "cbie_report_q1": {
+   "score": 1.0,
+   "option": "Reports to the executive branch and informs at least annually to Congress.",
+   "basis": "DNB Statuten arts. 19(3), 16(3)-(4): annual report drawn up within three months and presented at the annual meeting; Bankwet art. 19 hearings by both chambers; art. 9h reports to the Minister forwarded to parliament. R-G4-12.",
+   "quote": "Each year, within three months after the end of the financial year, the Executive Board must draw up the annual accounts and the annual report.",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Bankwet art. 19: the President may be heard by either chamber of the States General at their request. Unofficial English translation of the Statuten."
+  },
+  "cbie_report_q2": {
+   "score": 1.0,
+   "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+   "basis": "Euro-area block value (conventions.md, NLD founder member, block from 1998); R-G4-14. Bankwet 1998 (version 01-07-2023) and DNB Statuten (1-7-2023) read; national text not scored.",
+   "quote": "Subject to Article 27.1 of the Statute of the European System of Central Banks, and on the recommendation of the Supervisory Board, the general meeting instructs an external auditor to audit the annual accounts",
+   "url": "https://www.dnb.nl/media/do3an3pp/statuten-de-nederlandsche-bank-n-v-versie-1-juli-2023-engels.pdf",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "National text: Statuten art. 20 external auditor's opinion on truth and fairness; ESCB art. 27.1."
+  }
+ },
+ "computed": {
+  "cbie_board": null,
+  "cbie_policy": null,
+  "cbie_obj": null,
+  "cbie_lending": null,
+  "cbie_finindep": null,
+  "cbie_report": null,
+  "cbie_index": null,
+  "cbie_board_ref": null,
+  "cbie_policy_ref": null,
+  "cbie_obj_ref": null,
+  "cbie_lending_ref": null,
+  "cbie_finindep_ref": null,
+  "cbie_report_ref": null,
+  "cbie_index_ref": null
+ }
+}

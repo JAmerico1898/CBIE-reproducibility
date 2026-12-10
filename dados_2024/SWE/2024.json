@@ -1,0 +1,570 @@
+{
+  "country": "Sweden",
+  "iso_a3": "SWE",
+  "imf_country_code": 144,
+  "year": 2024,
+  "mode": "COLLECT",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Lag (2022:1568) om Sveriges riksbank (consolidated, ändrad t.o.m. SFS 2026:1078)",
+      "identifier": "SFS 2022:1568, as amended by SFS 2024:371 and SFS 2024:1372",
+      "consolidated_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20221568-om-sveriges-riksbank_sfs-2022-1568/",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "The Sveriges Riksbank Act SFS 2022:1568 (English translation of the original 2022 text; used to compare pre-2024 wording)",
+      "identifier": "cbidata SE_CBLR_2022-11",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SE_CBLR_2022-11_The%20Sveriges%20Riksbank%20Act%201988.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": true,
+    "enacted_on": "2024-12-18",
+    "in_force_on": "2025-01-01",
+    "note": "Coded amendment: SFS 2024:1372 (Prop. 2024/25:50, bet. 2024/25:FiU8, rskr. 2024/25:124; Riksdag decision 2024-12-18; exact promulgation (utfärdad) date not read, the SFS number places it in Dec 2024) -> dated 2024 under H-1 (enactment). Changes: 2 kap. 6 § (reserve requirement; penalty moved to new 12 kap. 3 §); 8 kap. 15 § (equity restoration: 'ska' -> 'får'; threshold now equity + unrealised gains excl. gold < 1/3 of target level); new 8 kap. 16-17 §§ (deposit requirement on credit institutions when equity < target); old 8 kap. 16 § (VAT) renumbered 18 §; new 12 kap. 3 § (sanction fee); old 12 kap. 3-4 §§ renumbered 4-5 §§ (12 kap. 5 § dismissal-referral text identical to the 2022 original 12 kap. 4 §). Also SFS 2024:371 (7 kap. 21 §, Executive Board members' notification of financial instruments; in force 2024-06-30), which touches no CBIE question. Re-coded: V.3, V.4, V.5 (8 kap. 15 §); all scores unchanged.",
+    "sources_checked": [
+      {
+        "source": "Riksdagen SFS consolidated text, Lag (2022:1568) om Sveriges riksbank (per-section amendment tags)",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20221568-om-sveriges-riksbank_sfs-2022-1568/",
+        "accessed": "2026-10-29",
+        "result": "amended: sections tagged Lag (2024:371) [7 kap. 21 §] and Lag (2024:1372) [2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3, 5 §§]"
+      },
+      {
+        "source": "Regeringskansliet SFSR change register for SFS 2022:1568",
+        "url": "https://rkrattsbaser.gov.se/sfsr?bet=2022:1568",
+        "accessed": "2026-10-29",
+        "result": "amended: SFS 2024:371 (ändr. 7 kap. 21 §, ikraft 2024-06-30); SFS 2024:1372 (ändr. 2 kap. 6 §, 8 kap. 15 §, den nya 12 kap. 4 §; nya 8 kap. 16-17 §§, 12 kap. 3 §; renumbering; ikraft 2025-01-01). Later acts 2025:1024, 2026:830, 2026:1078 are not 2024."
+      },
+      {
+        "source": "Riksdagen, Betänkande 2024/25:FiU8 Riksbankens finansiering",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/betankande/_HC01FiU8/",
+        "accessed": "2026-10-29",
+        "result": "Riksdag decision taken 2024-12-18 on the bill that became SFS 2024:1372"
+      },
+      {
+        "source": "svenskforfattningssamling.se (SFS 2024:1372 as published)",
+        "url": "https://svenskforfattningssamling.se/doc/20241372.html",
+        "accessed": "2026-10-29",
+        "result": "blocked by Cloudflare; amending-act text not read (consolidated text plus the 2022 original used instead)"
+      },
+      {
+        "source": "Riksbank notice: The Riksdag has adopted Amendments to the Sveriges Riksbank Act (2024)",
+        "url": "https://www.riksbank.se/en-gb/press-and-published/notices-and-press-releases/notices/2024/the-riksdag-has-adopted-amendments-to-the-sveriges-riksbank-act/",
+        "accessed": "2026-10-29",
+        "result": "signal (search snippet): equity-restoration and deposit-requirement amendments, in force 1 Jan 2025"
+      },
+      {
+        "source": "ECB Governing Council other decisions, Sep 2024: Opinion CON/2024/32 on the financing of Sveriges riksbank (adopted 16 Sep 2024)",
+        "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2024/html/ecb.gc240927~faa60c1f5c.sv.html",
+        "accessed": "2026-10-29",
+        "result": "signal: ECB opinion on the draft law that became SFS 2024:1372; opinion text not read"
+      },
+      {
+        "source": "ECB Convergence Report June 2024 (Sweden)",
+        "url": "https://www.ecb.europa.eu/press/other-publications/convergence/pdf/ecb.cr202406~475c2172bc.fi.pdf",
+        "accessed": "2026-10-29",
+        "result": "economic chapter read (HTML copy); legal chapter 7.6 not read; no further 2024 amending act beyond those in the SFSR register"
+      },
+      {
+        "source": "IMF Sweden 2024 Article IV (CR 24/70; PR 24/80)",
+        "url": "https://www.imf.org/en/publications/cr/issues/2024/03/08/sweden-2024-article-iv-consultation-press-release-and-staff-report-546063",
+        "accessed": "2026-10-29",
+        "result": "no mention of a central bank law change (search results only)"
+      },
+      {
+        "source": "Web search EN/SV ('Riksbank Act amendment 2024'; 'riksbankslagen ändring 2024 Riksbankens finansiering')",
+        "url": "https://www.regeringen.se/rattsliga-dokument/proposition/2024/11/prop.-20242550",
+        "accessed": "2026-10-29",
+        "result": "signal: Prop. 2024/25:50 (14 Nov 2024): optional equity restoration, unrealised gains counted, deposit requirement"
+      },
+      {
+        "source": "cbidata.org legislations list (Sweden entries)",
+        "url": "https://cbidata.org/legislations/legislations_list.json",
+        "accessed": "2026-10-29",
+        "result": "no change: 43 Sweden entries, latest 2022-11; no 2024 entry"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q3": {
+      "score": 0.5,
+      "option": "Restricted to two consecutive terms",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_board_q14": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.0,
+      "option": "The central bank conducts quasi-fiscal operations",
+      "basis": "Re-coded because 8 kap. 15 § (capital restoration) was amended by SFS 2024:1372. The clause is a bank-initiated request to the Riksdag, not a statutory government duty to maintain capital; no clause makes the government/budget cover losses or pay a capital increase -> 0.00 (R-G6-5: SWE 8 kap. 15 § scores on V.4/V.5, not V.3).",
+      "quote": "Om summan av det egna kapitalet och orealiserade vinster på värderegleringskonton, utom det konto som avser guld, uppgår till ett belopp som understiger en tredjedel av målnivån, får Riksbanken göra en framställning till riksdagen om återställning av det egna kapitalet.",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20221568-om-sveriges-riksbank_sfs-2022-1568/ (8 kap. 15 §, as amended by SFS 2024:1372)",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: if equity plus unrealised gains on revaluation accounts (excl. gold) falls below one third of the target level, the Riksbank MAY petition the Riksdag to restore equity (2022 text: 'shall petition', threshold on equity alone). New 8 kap. 16-17 §§ (deposit requirement on credit institutions when equity < target) are self-financing by the bank, not government capitalisation. Score unchanged vs 2023."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Re-coded because 8 kap. 15 § was amended by SFS 2024:1372. The clause still provides a capital-restoration mechanism triggered by an equity threshold and by the bank's request to the Riksdag -> 1.00 (R-G6-6: 1.00 even if parliamentary approval is needed).",
+      "quote": "Om summan av det egna kapitalet och orealiserade vinster på värderegleringskonton, utom det konto som avser guld, uppgår till ett belopp som understiger en tredjedel av målnivån, får Riksbanken göra en framställning till riksdagen om återställning av det egna kapitalet.",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20221568-om-sveriges-riksbank_sfs-2022-1568/ (8 kap. 15 §, as amended by SFS 2024:1372)",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: if equity plus unrealised gains on revaluation accounts (excl. gold) falls below one third of the target level, the Riksbank MAY petition the Riksdag to restore equity (2022 text: 'shall petition', threshold on equity alone). 'ska' -> 'får' makes the request optional for the bank but the trigger stays with the bank; R-G6-6/R-G6-7 caution applied as written for a 2024 amendment (credit both V.4 and V.5). Score unchanged vs 2023."
+    },
+    "cbie_finindep_q5": {
+      "score": 1.0,
+      "option": "The decision is based on technical criteria",
+      "basis": "Re-coded because 8 kap. 15 § was amended by SFS 2024:1372. The transfer is triggered by a statutory criterion (equity + unrealised gains < 1/3 of target level) and initiated by the bank's own request, with the amount set by statute (base level, or target level if needed for long-term self-financing) -> 1.00 (R-G6-7).",
+      "quote": "Om summan av det egna kapitalet och orealiserade vinster på värderegleringskonton, utom det konto som avser guld, uppgår till ett belopp som understiger en tredjedel av målnivån, får Riksbanken göra en framställning till riksdagen om återställning av det egna kapitalet.",
+      "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-20221568-om-sveriges-riksbank_sfs-2022-1568/ (8 kap. 15 §, as amended by SFS 2024:1372)",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: if equity plus unrealised gains on revaluation accounts (excl. gold) falls below one third of the target level, the Riksbank MAY petition the Riksdag to restore equity (2022 text: 'shall petition', threshold on equity alone). The money comes via a Riksdag decision, which R-G6-7 does not count against the score. Score unchanged vs 2023."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "carried forward from benchmark-2023.csv (SWE 2023)",
+      "quote": "",
+      "url": "",
+      "confidence": "high",
+      "carried_forward": true,
+      "needs_review": false,
+      "note": "No 2024 amendment touches the articles behind this item (SFS 2024:371: 7 kap. 21 §; SFS 2024:1372: 2 kap. 6 §, 8 kap. 15-18 §§, 12 kap. 3-5 §§; 12 kap. 5 § dismissal referral only renumbered, text unchanged)."
+    }
+  },
+  "computed": {
+    "cbie_board": 0.6186,
+    "cbie_policy": 0.8,
+    "cbie_obj": 1.0,
+    "cbie_lending": 1.0,
+    "cbie_finindep": 0.8333,
+    "cbie_report": 0.875,
+    "cbie_index": 0.8545,
+    "cbie_board_ref": 0,
+    "cbie_policy_ref": 0,
+    "cbie_obj_ref": 0,
+    "cbie_lending_ref": 0,
+    "cbie_finindep_ref": 0,
+    "cbie_report_ref": 0,
+    "cbie_index_ref": 0
+  }
+}

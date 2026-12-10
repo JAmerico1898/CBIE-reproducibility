@@ -1,0 +1,4 @@
+__pycache__/
+# Romelli data: generated locally by metodo/scripts/extrair_referencias.py, not redistributed
+metodo/references/benchmark-2023.csv
+metodo/references/history.csv

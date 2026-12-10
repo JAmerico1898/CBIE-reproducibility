@@ -1,0 +1,527 @@
+{
+  "country": "South Africa",
+  "iso_a3": "ZAF",
+  "imf_country_code": 199,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "South African Reserve Bank Act 90 of 1989 (Sabinet consolidation, generated 22 May 2023, incl. FSLAA 23/2021 w.e.f. 1 June 2023) - cbidata.org PDF",
+      "identifier": "Act 90 of 1989",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Republic of South Africa 1996, ss223-225 - cbidata.org PDF",
+      "identifier": "ZA_Constitution_2005",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_Constitution_2005_Constitution%20of%20South%20Africa.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Financial Sector Regulation Act 9 of 2017 (ss32, 41) - National Treasury",
+      "identifier": "Act 9 of 2017",
+      "consolidated_url": "https://www.treasury.gov.za/Legislation/acts/2017/Act%209%20of%202017%20FinanSectorRegulation.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "SARB Act consolidation amendment list (cbidata 2023-05 reprint)",
+        "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+        "accessed": "2026-10-29",
+        "result": "Last amendment: Financial Sector Laws Amendment Act 23 of 2021 (w.e.f. 1 June 2023) substituting s10(1)(d) (resolution companies) - no coded feature changed; TRAIN codes text in force 2023"
+      },
+      {
+        "source": "SARB official PDF (resbank.co.za)",
+        "url": "https://www.resbank.co.za/content/dam/sarb/what-we-do/banknotes-and-coin/SA%20Reserve%20Bank%20Act%2090%20of%201989.pdf",
+        "accessed": "2026-10-29",
+        "result": "unreachable (244-byte non-PDF response); cbidata fallback used"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "SARB Act s4(1)(a): Governor appointed by the President after consultation with the Minister and the Board.",
+      "quote": "a Governor and three Deputy Governors ... who shall be appointed by the President of the Republic, after consultation with the Minister and the Board",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "President = head of the executive; consultation with Board is not consent. Alternative 0.25 (executive collectively) rejected: no Cabinet decision required."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "SARB Act s5(1)(a): Governor holds office for five years.",
+      "quote": "The Governor and Deputy Governors shall hold office for a period of five years",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "SARB Act s5(2) and s5(1)(a) proviso: directors eligible for re-appointment, no limit on number of terms.",
+      "quote": "A director shall be eligible for re-appointment or re-election, as the case may be, after expiration of his or her term of office",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "SARB Act s4(4)-(5): tenure terminates only on listed disqualifications (insolvency, misconduct, conviction, incapacity, government employment, absence, non-disclosure). No discretionary removal power for President/Minister in the Act.",
+      "quote": "No person shall be appointed or elected as or remain a director, if that person- ... (g) is mentally or physically incapable of performing the duties of a director",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s36(b) lets the Minister make regulations on 'the circumstances in which a director shall vacate his office' (regulation level, not scored per H-3). Checked ss4-6, 36."
+    },
+    "cbie_board_q5": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "SARB Act s5(4): Governor must devote whole time to the Bank, but may hold any office to which appointed by or with approval of President or Minister; s4(4)(bA),(c),(i) bar Ministers, MPs, government employees.",
+      "quote": "shall not be construed as prohibiting the Governor or a Deputy Governor from accepting or holding any office to which he may be appointed by or with the approval of the State President or the Minister",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s4(4) prohibits some government offices outright, but s5(4) proviso opens any office with executive approval -> 0.50."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "SARB Act s4(2)(a): Governor shall be a person of tested banking experience; s4(2)(aA) fit and proper.",
+      "quote": "The Governor shall be a person of tested banking experience.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 0.0,
+      "option": "By one or more members of the executive branch",
+      "basis": "SARB Act s4(1): 3 Deputy Governors and 4 other directors (Government representatives) appointed by the President; 7 directors elected by shareholders from Panel-confirmed candidates.",
+      "quote": "as well as four other directors appointed by the President, after consultation with the Minister; and (b) seven directors elected by the shareholders from candidates confirmed by the Panel.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Mixed board: 7 of 14 non-Governor seats by President, 7 by private shareholders (Panel includes 2 Minister nominees). Coded on the executive-appointed component (DGs). Alternatives: 1.00 (shareholders) or 0.75 (mixed)."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "SARB Act s5(1)(b)-(c): Government representatives 3 years; elected directors until the AGM of the third calendar year (~3 years); Deputy Governors 5 years (s5(1)(a)).",
+      "quote": "The directors who are Government representatives shall hold office for a period of three years.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "11 of 14 non-Governor directors serve 3 years; if the author codes Deputy Governors only, score would be 0.50."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "SARB Act s5(2): directors eligible for re-appointment or re-election without limit.",
+      "quote": "A director shall be eligible for re-appointment or re-election, as the case may be, after expiration of his or her term of office",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "SARB Act s4(4)-(5): disqualification and automatic termination grounds only; no discretionary dismissal.",
+      "quote": "The tenure of a director shall, unless otherwise indicated or agreed by the Board, automatically terminate forthwith- ... (e) if the director is disqualified on the grounds described in subsection (4).",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same grounds as Governor (I.4)."
+    },
+    "cbie_board_q11": {
+      "score": 0.5,
+      "option": "Not allowed unless authorized by executive branch",
+      "basis": "SARB Act s4(4)(bA),(c),(i): no director may be Minister, Deputy Minister, MP or government employee; s5(4) proviso lets Deputy Governors hold offices approved by President/Minister.",
+      "quote": "No person shall be appointed or elected as or remain a director, if that person- ... (bA) is a Minister or a Deputy Minister ... (i) is an employee of Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Non-executive directors face a flat prohibition (would be 1.00); Deputy Governors fall under the s5(4) approval proviso -> 0.50 chosen for consistency with I.5."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "SARB Act s4(2)(aA): every director fit and proper with appropriate skills; s4(3): sectoral knowledge requirements for elected directors.",
+      "quote": "Each director of the Bank shall be a fit and proper person with appropriate skills and experience",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No staggering requirement in SARB Act ss4-6; terms fixed per category without a rotation rule.",
+      "quote": "The terms of office of directors of the Bank shall be as follows:",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2). Checked ss4, 5, 6. Elected-director terms run AGM to AGM but the Act does not require staggering."
+    },
+    "cbie_board_q14": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "SARB Act s1 and s4(1)(a): four 'Government representatives' appointed by the President sit on the Board as full (voting) directors; s7(1) Minister may designate a director to chair the Board.",
+      "quote": "\"Government representative\" means a member of the Board appointed under section 4 or 6(1)(a), but does not include the Governor or a Deputy Governor",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government representatives cannot be government employees (s4(4)(i)) but are statutorily designated government representatives with full votes (s7(4))."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Constitution s224(2): SARB performs its functions independently, with regular consultation with the Finance Minister; s225 powers customarily exercised by central banks.",
+      "quote": "must perform its functions independently and without fear, favour or prejudice, but there must be regular consultation between the Bank and the Cabinet member responsible for national financial matters",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_Constitution_2005_Constitution%20of%20South%20Africa.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Inflation target is set jointly with government by convention, not in law; consultation is not a veto."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "SARB Act s10(2): rates determined and announced by the Bank.",
+      "quote": "The rates at which the Bank will discount or re-discount the various classes of bills, promissory notes and other securities, shall be determined and announced by the Bank from time to time.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "SARB Act s10(1)(v): Bank performs functions under Banks Act and FSRA; FSRA s32(2): Prudential Authority operates within the administration of the Reserve Bank; s41(2): Prudential Committee = Governor, CEO and Deputy Governors.",
+      "quote": "The Prudential Authority is a juristic person operating within the administration of the Reserve Bank.",
+      "url": "https://www.treasury.gov.za/Legislation/acts/2017/Act%209%20of%202017%20FinanSectorRegulation.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Conduct supervision sits with the separate FSCA (twin peaks); alternative 0.50 if the author treats FSCA/PA split as 'not alone'."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in SARB Act or Constitution ss223-225 giving the Bank a role in the government budget or debt.",
+      "quote": "The powers and functions of the South African Reserve Bank are those customarily exercised and performed by central banks",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_Constitution_2005_Constitution%20of%20South%20Africa.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2). Checked SARB Act ss3, 4A, 10, 31-32; Constitution ss223-225."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "Constitution s224: primary object defined and to be pursued independently; no override/directive power for government in the SARB Act (s37 only lets the Minister seek a court order for non-compliance with the Act).",
+      "quote": "The South African Reserve Bank, in pursuit of its primary object, must perform its functions independently and without fear, favour or prejudice",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_Constitution_2005_Constitution%20of%20South%20Africa.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit conflict-resolution procedure; constitutional independence read as final word on the objective."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "Constitution s224(1) and SARB Act s3(1): primary objective to protect the value of the currency; s3(2) adds financial stability 'in addition'.",
+      "quote": "The primary objective of the Bank shall be to protect the value of the currency of the Republic in the interest of balanced and sustainable economic growth in the Republic.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Financial stability (s3(2), 2017) is a secondary responsibility; growth is the context of the primary object, not a co-equal goal."
+    },
+    "cbie_lending_q1": {
+      "score": 0.0,
+      "option": "No legal limits on lending",
+      "basis": "SARB Act s10(1)(f)(i): Bank may grant unsecured loans to the Government; no ceiling on advances.",
+      "quote": "grant loans and advances: Provided that unsecured loans and advances may be granted only in the following cases, namely- (i) an unsecured loan to the Government of the Republic",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s13(f) caps only holdings of government stock acquired directly from the Treasury, not loans/advances."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "SARB Act s13(f): Bank may hold government stock acquired directly from the Treasury by subscription up to paid-up capital + reserve fund + one-third of liabilities to the public.",
+      "quote": "hold in stocks of the Government of the Republic which have been acquired directly from the Treasury by subscription to new issues ... a sum exceeding its paid-up capital and reserve fund plus one-third of its liabilities to the public",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "SARB Act s10(1)(f): lending is a power of the Bank ('may ... grant loans and advances'); no provision lets the executive set terms.",
+      "quote": "The Bank may, subject to the provisions of section 13- ... (f) grant loans and advances",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Act silent on who sets terms; read as the Bank's discretion."
+    },
+    "cbie_lending_q4": {
+      "score": 0.0,
+      "option": "All of the above and to the private sector, also if it is not mentioned otherwise",
+      "basis": "SARB Act s10(1)(f): loans and advances generally permitted (secured to anyone; unsecured to Government incl. provincial/local spheres per s1, Bank companies, staff).",
+      "quote": "\"Government\" means the national, provincial and local spheres of government in the Republic",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "General lending power s10(1)(f) not restricted to government."
+    },
+    "cbie_lending_q5": {
+      "score": 0.67,
+      "option": "As a percentage of central bank capital or other liabilities",
+      "basis": "SARB Act s13(f): limit expressed as paid-up capital + reserve fund + one-third of liabilities to the public.",
+      "quote": "a sum exceeding its paid-up capital and reserve fund plus one-third of its liabilities to the public in the Republic.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Only limit in the Act applies to direct subscriptions of government stock."
+    },
+    "cbie_lending_q6": {
+      "score": 0.0,
+      "option": "No mention of maturity in the law",
+      "basis": "No maturity rule for advances to Government in SARB Act s10(1)(f) or s13 (s13(d)-(e) cover commercial/agricultural bills only).",
+      "quote": "buy, discount or re-discount bills of exchange or promissory notes drawn or issued for commercial and industrial purposes, which have a maturity exceeding 120 days",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence (H-2). Checked ss10, 13."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "No interest-rate rule for loans to Government in SARB Act s10(1)(f).",
+      "quote": "an unsecured loan to the Government of the Republic",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence; printed option 0.50 per H-2 (H-Q7 would give 0.25 - not confirmed, not applied)."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "SARB Act s13(f) permits direct acquisition of government stock from the Treasury up to a limit, so primary-market purchases are not prohibited.",
+      "quote": "hold in stocks of the Government of the Republic which have been acquired directly from the Treasury by subscription to new issues",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "SARB Act s21: share capital amount and share structure defined, but no provisions on payment of the initial capital.",
+      "quote": "The share capital of the Bank shall be two million rand, and shall be divided into two million ordinary shares of one rand each.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s21(2) only limits shareholder liability to unpaid amount; payment terms not described."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "SARB Act s21(1): share capital R2 million.",
+      "quote": "The share capital of the Bank shall be two million rand",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "SARB Act ss25(2), 26(1), 28(3): gold and FX revaluation results are for the Government's account; GFECRA debit balance is a loss for the Government charged to the State Revenue Fund.",
+      "quote": "Any debit balance on the Gold and Foreign Exchange Contingency Reserve Account shall be a loss for the Government and shall be a charge against the State Revenue Fund.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Government covers FX/gold losses only; no general recapitalisation clause. Alternatives 0.67/0.33."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No automatic recapitalisation mechanism in SARB Act; GFECRA losses carried forward until Treasury and Bank agree (s28(3)(b)) and paid from Parliament appropriations.",
+      "quote": "Any loss referred to in paragraph (a) shall be carried forward in the Gold and Foreign Exchange Contingency Reserve Account until the Treasury and the Bank deem it desirable to settle the outstanding balance.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "SARB Act s28(3)(c): GFECRA losses defrayed from money appropriated by Parliament.",
+      "quote": "Any loss referred to in paragraph (a) shall be defrayed from money appropriated by Parliament for such purpose.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "SARB Act s4A(1)(c)(i): Board approves the budget of the Bank.",
+      "quote": "approving the- (i) budget of the Bank;",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "SARB Act s4A(1)(c)(ii): Board approves annual reports and financial statements.",
+      "quote": "annual reports and financial statements of the Bank required for submission to the meeting of shareholders, the Minister and Parliament",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Statements are submitted to shareholders/Minister/Parliament, but approval rests with the Board."
+    },
+    "cbie_finindep_q8": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "SARB Act s30(1): shareholders elect two firms of public accountants as auditors; s29(2) Auditor-General may accept their report.",
+      "quote": "the shareholders shall at a general meeting elect two firms of public accountants, to act during that year as auditors of the Bank.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s30(2): Minister may cause an investigation by Department of Finance officers (ad hoc, not routine audit)."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "SARB Act s24: surplus allocation fixed by statute.",
+      "quote": "one tenth shall be allocated to the reserve fund of the Bank and nine tenths shall be paid to the Government.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "SARB Act s24: one tenth of surplus to reserve fund.",
+      "quote": "one tenth shall be allocated to the reserve fund of the Bank",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "SARB Act s24: distribution only of the surplus remaining at the end of a financial year; no interim payments provided.",
+      "quote": "Of the surplus (if any) remaining at the end of a financial year of the Bank after provision has been made for-",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Silence on interim payments read as 'No' (H-2)."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "SARB Act s28(2): GFECRA credit balance (gold/FX revaluation gains, incl. unrealised) accrues to Government as profit and may be credited to the State Revenue Fund.",
+      "quote": "Any credit balance on the Gold and Foreign Exchange Contingency Reserve Account shall accrue to the Government as a profit and shall be for the benefit of the State Revenue Fund.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "s24 surplus itself silent on unrealised gains; scored on GFECRA mechanism. Alternative 1.00 if author reads only s24."
+    },
+    "cbie_report_q1": {
+      "score": 0.75,
+      "option": "Reports to the executive once a year and submits an annual report to Congress",
+      "basis": "SARB Act s31: Governor annually reports to the Minister on monetary policy; s32(3): Minister tables it in Parliament within 14 days.",
+      "quote": "The Governor shall annually submit to the Minister a report relating to the implementation by the Bank of monetary policy.",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Report reaches Parliament via the Minister; alternative 1.00."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "SARB Act s32(1)(b): annual financial statements with audit report to Department of Finance, tabled in Parliament (s32(3)); auditors are private firms (s30(1)); monthly statement published in Gazette (s32(2)).",
+      "quote": "within three months after the close of its financial year, transmit to the Department of Finance two copies of its financial statements signed by the Governor ... together with an audit report",
+      "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/ZA_CBLR_2023-05_South%20African%20Reserve%20Bank%20Act%201989.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

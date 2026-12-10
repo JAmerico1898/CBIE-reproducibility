@@ -1,0 +1,527 @@
+{
+ "country": "Lithuania",
+ "iso_a3": "LTU",
+ "imf_country_code": 946,
+ "year": 2023,
+ "mode": "TRAIN",
+ "not_in_romelli": false,
+ "statutes": [
+  {
+   "title": "Lietuvos Respublikos Lietuvos banko įstatymas Nr. I-678 (Law on the Bank of Lithuania), consolidated version 2023-11-10 to 2023-12-31 (articles coded identical in version 2022-12-01 to 2023-11-09)",
+   "identifier": "e-seimas TAIS.15110 edition JUgCORISzL (also BzWWdsCLJY)",
+   "consolidated_url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Law on the Bank of Lithuania, English consolidated version 02-01-2022 to 09-11-2022 (as amended by XIV-822) - cbidata.org copy, used for English glosses",
+   "identifier": "cbidata LT_CBLR_2021-12",
+   "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LT_CBLR_2021-12_Law%20on%20the%20Bank%20of%20Lithuania%201994.pdf",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Constitution of the Republic of Lithuania (English, cbidata.org copy) - arts. 67, 84, 125-126",
+   "identifier": "cbidata LT_Constitution_2006",
+   "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LT_Constitution_2006_Constitution%20of%20Lithuania.pdf",
+   "accessed": "2026-10-29"
+  }
+ ],
+ "amendment_check": {
+  "amended": false,
+  "enacted_on": null,
+  "in_force_on": null,
+  "sources_checked": [
+   {
+    "source": "e-seimas list of consolidated editions of I-678",
+    "url": "https://e-seimas.lrs.lt/portal/legalActEditions/lt/TAD/TAIS.15110",
+    "accessed": "2026-10-29",
+    "result": "TRAIN coding of 2023 text. Editions in force in 2023: 2022-12-01..2023-11-09 (XIV-1452) and 2023-11-10..2023-12-31 (XIV-822/XIV-1338/XIV-1461 provisions). Diff of arts. 1-41 and 48-52 between the two: identical. Amendments touched supervision/annex provisions only."
+   },
+   {
+    "source": "cbidata.org English reprint 2021-12 vs e-seimas 2023 Lithuanian text",
+    "url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/LT_CBLR_2021-12_Law%20on%20the%20Bank%20of%20Lithuania%201994.pdf",
+    "accessed": "2026-10-29",
+    "result": "Coded articles (3, 7, 8, 10-12, 16, 20-24, 25, 35, 38-41, 49-52) match in substance. country-sources.md link TAIS.5847 is wrong (points to an unrelated 1993 resolution); correct id TAIS.15110."
+   }
+  ]
+ },
+ "questions": {
+  "cbie_board_q1": {
+   "score": 0.5,
+   "option": "By legislative branch (congress, King)",
+   "basis": "Law on the Bank of Lithuania art. 10(4); Constitution arts. 67(11), 84(13), 126",
+   "quote": "Lietuvos banko valdybos pirmininką penkeriems metams skiria ir atleidžia prieš terminą Seimas Respublikos Prezidento teikimu.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Chair of the Board (governor) is appointed for five years and dismissed early by the Seimas on the recommendation of the President of the Republic. Appointing body = legislature."
+  },
+  "cbie_board_q2": {
+   "score": 0.5,
+   "option": "Equal to 5 years",
+   "basis": "Law art. 10(4); Constitution art. 126",
+   "quote": "Lietuvos banko valdybos pirmininką penkeriems metams skiria",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: Chair appointed for five years."
+  },
+  "cbie_board_q3": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "Law art. 10(6)",
+   "quote": "Lietuvos banko valdybos pirmininkas į šias pareigas gali būti skiriamas neribojant kadencijų skaičiaus.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Chair may be appointed for an unlimited number of terms."
+  },
+  "cbie_board_q4": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "Law art. 12(1)-(2)",
+   "quote": "atleidžiami prieš terminą, tik kai jie neatitinka reikalavimų, kurie reikalingi šioms pareigoms atlikti, arba kai jie pripažįstami kaltais padarę sunkų nusižengimą.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: Chair, deputies and members are dismissed before term only if they no longer fulfil the conditions required for their duties or are found guilty of serious misconduct (decision by Seimas on President's proposal). Non-policy grounds only."
+  },
+  "cbie_board_q5": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "Law art. 16(1)",
+   "quote": "Lietuvos banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai gali dirbti tik Lietuvos banke, tik šiose pareigose",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Chair, deputies and members may work only at the Bank of Lithuania, only in these posts (research/teaching with Board consent). Art. 10(3) allows roles in international financial institutions only."
+  },
+  "cbie_board_q6": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "Law art. 10(2); no other requirement in arts. 10-17 or Constitution arts. 125-126",
+   "quote": "gali būti tik Lietuvos Respublikos piliečiai, jeigu jiems iki paskyrimo dienos nesukakę 65 metai.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: only Lithuanian citizens under 65 at appointment. Only citizenship/age conditions; no professional-competence requirement. Read as \"No\"; alternative 1.00 if the author counts citizenship/age as qualification."
+  },
+  "cbie_board_q7": {
+   "score": 0.0,
+   "option": "By one or more members of the executive branch",
+   "basis": "Law art. 10(5)",
+   "quote": "Lietuvos banko valdybos pirmininko pavaduotojus ir valdybos narius šešeriems metams skiria ir atleidžia prieš terminą Respublikos Prezidentas Lietuvos banko valdybos pirmininko teikimu.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: deputy chairs and board members are appointed for six years by the President of the Republic on the proposal of the Chair. Head of state treated as one member of the executive; the Chair's proposal does not involve the legislature, so the 0.75 \"council\" option was rejected (alternative reading)."
+  },
+  "cbie_board_q8": {
+   "score": 0.75,
+   "option": "6 to 8 years",
+   "basis": "Law art. 10(5)",
+   "quote": "valdybos narius šešeriems metams skiria",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: deputies and members appointed for six years."
+  },
+  "cbie_board_q9": {
+   "score": 0.5,
+   "option": "Restricted to two consecutive terms",
+   "basis": "Law art. 10(6)",
+   "quote": "Valdybos pirmininko pavaduotojai ir valdybos nariai į šias pareigas gali būti skiriami ne daugiau kaip dvi kadencijas iš eilės.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: deputies and members may be appointed for no more than two consecutive terms."
+  },
+  "cbie_board_q10": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "Law art. 12(1)-(2)",
+   "quote": "atleidžiami prieš terminą, tik kai jie neatitinka reikalavimų, kurie reikalingi šioms pareigoms atlikti, arba kai jie pripažįstami kaltais padarę sunkų nusižengimą.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: same non-policy grounds apply to deputies and members (decision by the President on the Chair's proposal)."
+  },
+  "cbie_board_q11": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "Law art. 16(1)",
+   "quote": "Lietuvos banko valdybos pirmininkas, jo pavaduotojai ir valdybos nariai gali dirbti tik Lietuvos banke, tik šiose pareigose",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: deputies and members may work only at the Bank, only in these posts."
+  },
+  "cbie_board_q12": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "Law art. 10(2)",
+   "quote": "gali būti tik Lietuvos Respublikos piliečiai, jeigu jiems iki paskyrimo dienos nesukakę 65 metai.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: only citizenship and age (<65) conditions; no professional qualification. Same reading as q6."
+  },
+  "cbie_board_q13": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "no provision on staggering; checked Law arts. 10-13, 16-17 and Constitution art. 126",
+   "quote": "",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Silence -> \"No\" per hypothesis H-2. Terms differ (Chair 5 yrs, others 6 yrs) but no statutory staggering requirement."
+  },
+  "cbie_board_q14": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Law art. 10(1); art. 17(3)",
+   "quote": "Valdybą sudaro Lietuvos banko valdybos pirmininkas, du jo pavaduotojai ir du valdybos nariai.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: Board = Chair, two deputy chairs, two members; no government representatives. (Art. 17(3): the Chair/members may attend Government meetings in an advisory capacity - the reverse direction.)"
+  },
+  "cbie_policy_q1": {
+   "score": 1.0,
+   "option": "Central bank alone",
+   "basis": "Law arts. 3(1)-(2), 8(1)(2), 25(1)",
+   "quote": "Lietuvos bankas, veikdamas kaip sudedamoji Europos centrinių bankų sistemos dalis, vykdo nustatytą pinigų politiką.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank, as an integral part of the ESCB, implements the defined monetary policy; art. 3(2) forbids Government influence. Policy formulated within the ESCB (central banks only) -> \"central bank alone\"; per hypothesis H-4."
+  },
+  "cbie_policy_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Law arts. 3(1), 25(1),(3)",
+   "quote": "Lietuvos bankas, veikdamas kaip sudedamoji Europos centrinių bankų sistemos dalis, vykdo nustatytą pinigų politiką.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: policy rates set within the ESCB/ECB; no government role. Per hypothesis H-4."
+  },
+  "cbie_policy_q3": {
+   "score": 0.0,
+   "option": "Banking supervision entrusted to the central bank alone",
+   "basis": "Law art. 8(2)(2); art. 42",
+   "quote": "atlieka finansų rinkos priežiūrą, išskyrus atvejus, kai pagal 2013 m. spalio 15 d. Tarybos reglamento (ES) Nr. 1024/2013",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank exercises financial market supervision except where the ECB does so under the SSM Regulation. Integrated supervisor; the sharing is only with the ECB (also a central bank), so read as \"entrusted to the central bank alone\". Alternative 0.50 if the author treats SSM as sharing."
+  },
+  "cbie_policy_q4": {
+   "score": 0.0,
+   "option": "No involvement at all",
+   "basis": "Law arts. 40, 41",
+   "quote": "Lietuvos bankas gali konsultuoti ir teikti pasiūlymus Vyriausybei finansų rinkos, įskaitant jos reguliavimą, ir Valstybės iždo politikos klausimais.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank MAY advise the Government on financial markets and state treasury policy; art. 40 it may administer public debt under agreement with the Ministry of Finance. No legal requirement to give an opinion on budget/debt, no approval role."
+  },
+  "cbie_policy_q5": {
+   "score": 1.0,
+   "option": "The central bank, on issues clearly defined in the law as its objectives",
+   "basis": "Law arts. 3(2), 7(1)",
+   "quote": "Lietuvos Respublikos Vyriausybė ir valstybės institucijos privalo gerbti Lietuvos banko nepriklausomumą ir nesiekti daryti įtaką Lietuvos bankui",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: Government and state institutions must respect the Bank's independence and not seek to influence it. No conflict-resolution procedure in the law; objective (price stability) clearly defined and no override power -> central bank has final word."
+  },
+  "cbie_obj": {
+   "score": 1.0,
+   "option": "Price stability is the single or primary objective",
+   "basis": "Law art. 7(1)-(2)",
+   "quote": "pagrindinis Lietuvos banko tikslas – palaikyti kainų stabilumą.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the primary objective of the Bank of Lithuania is to maintain price stability; support for EU/Government economic policy only without prejudice to it."
+  },
+  "cbie_lending_q1": {
+   "score": 1.0,
+   "option": "Advances to government prohibited",
+   "basis": "Law art. 3(1) (governed by TFEU and ESCB Statute) + Art. 123 TFEU (via Law art. 3(1)); art. 37 (former credit article) repealed 1.1.2015",
+   "quote": "Lietuvos bankas vadovaujasi Sutartimi dėl Europos Sąjungos veikimo, Sutarties dėl Europos Sąjungos veikimo Protokolu dėl Europos centrinių bankų sistemos",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank is governed by the TFEU and the ESCB/ECB Statute; national laws apply only insofar as compatible. No national provision allows advances; art. 123 TFEU prohibits overdraft/credit facilities. Per hypothesis H-4 (general cross-reference treated as delegation)."
+  },
+  "cbie_lending_q2": {
+   "score": 1.0,
+   "option": "Not allowed",
+   "basis": "Law art. 3(1) + Art. 123 TFEU (via Law art. 3(1)); arts. 8(2)(5), 25(3)(2)",
+   "quote": "jei tai neprieštarauja reikalavimams, atsirandantiems dėl Lietuvos banko dalyvavimo Europos centrinių bankų sistemoje, ypač reikalavimams, atsirandantiems dėl viešosios teisės subjektų vardu atliekamų operacijų",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: lending (art. 8(2)(5)) is to credit/financial institutions and insurers only, subject to ESCB requirements on operations for public-law entities. No lending to government allowed -> \"Not allowed\". Per hypothesis H-4."
+  },
+  "cbie_lending_q3": {
+   "score": 1.0,
+   "option": "Central bank defines terms and conditions",
+   "basis": "Law art. 3(1) + Art. 123 TFEU (via Law art. 3(1)); art. 38",
+   "quote": "atlikti finansines operacijas viešiesiems subjektams Lietuvos banko nustatyta tvarka ir sąlygomis.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: financial operations for public entities are carried out under procedure and conditions set by the Bank. Lending to government prohibited; any terms are set by the Bank -> 1.00. Per hypothesis H-4."
+  },
+  "cbie_lending_q4": {
+   "score": 1.0,
+   "option": "Only the government",
+   "basis": "Law art. 3(1) + Art. 123 TFEU (via Law art. 3(1)); art. 8(2)(5)",
+   "quote": "Lietuvos bankas vadovaujasi Sutartimi dėl Europos Sąjungos veikimo, Sutarties dėl Europos Sąjungos veikimo Protokolu dėl Europos centrinių bankų sistemos",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No lending to any public body (TFEU art. 123 covers government, local authorities and public undertakings); private-sector lending is ordinary monetary-policy credit to banks. Coded at the most independent option because direct credit to the public sector is prohibited; per hypothesis H-4."
+  },
+  "cbie_lending_q5": {
+   "score": 1.0,
+   "option": "As an absolute cash amount",
+   "basis": "Law art. 3(1) + Art. 123 TFEU (via Law art. 3(1))",
+   "quote": "Lietuvos bankas vadovaujasi Sutartimi dėl Europos Sąjungos veikimo, Sutarties dėl Europos Sąjungos veikimo Protokolu dėl Europos centrinių bankų sistemos",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Direct credit prohibited (zero limit); coded at the most independent option as dependent item of IV.1; per hypothesis H-4."
+  },
+  "cbie_lending_q6": {
+   "score": 1.0,
+   "option": "Within 6 months",
+   "basis": "Law art. 3(1) + Art. 123 TFEU (via Law art. 3(1))",
+   "quote": "Lietuvos bankas vadovaujasi Sutartimi dėl Europos Sąjungos veikimo, Sutarties dėl Europos Sąjungos veikimo Protokolu dėl Europos centrinių bankų sistemos",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Direct credit prohibited; coded at the most independent option as dependent item of IV.1; per hypothesis H-4."
+  },
+  "cbie_lending_q7": {
+   "score": 1.0,
+   "option": "At market rates",
+   "basis": "Law art. 3(1) + Art. 123 TFEU (via Law art. 3(1))",
+   "quote": "Lietuvos bankas vadovaujasi Sutartimi dėl Europos Sąjungos veikimo, Sutarties dėl Europos Sąjungos veikimo Protokolu dėl Europos centrinių bankų sistemos",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Direct credit prohibited; coded at the most independent option as dependent item of IV.1; per hypotheses H-4 / H-Q7."
+  },
+  "cbie_lending_q8": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Law art. 3(1) + Art. 123 TFEU (via Law art. 3(1)); art. 39",
+   "quote": "Lietuvos bankas pagal sutartį su Finansų ministerija gali organizuoti Vyriausybės vertybinių popierių išleidimą, išpirkimą ir palūkanų už juos išmokėjimą.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Bank may organise issue/redemption of Government securities as agent under agreement with the Ministry of Finance (agency, not purchase). Direct primary-market purchase prohibited by TFEU art. 123 applicable via art. 3(1). Per hypothesis H-4."
+  },
+  "cbie_finindep_q1": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Law art. 20(2)",
+   "quote": "Įstatinis kapitalas – 60 mln. eurų. Jis sudaromas iš Lietuvos valstybės lėšų ir (ar) Lietuvos banko pelno.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: authorised capital EUR 60 million, formed from State funds and/or Bank profit. Source of capital stated; read as describing the payment of capital."
+  },
+  "cbie_finindep_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Law art. 20(2)",
+   "quote": "Įstatinis kapitalas – 60 mln. eurų.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: authorised capital is EUR 60 million."
+  },
+  "cbie_finindep_q3": {
+   "score": 0.67,
+   "option": "Government legally allowed to capitalize the central bank",
+   "basis": "Law arts. 20(2), 23(2)-(3)",
+   "quote": "Jis sudaromas iš Lietuvos valstybės lėšų ir (ar) Lietuvos banko pelno.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: capital formed from State funds and/or profit -> Government legally allowed to capitalise; no obligation to maintain capital integrity (losses covered from capital buffer / future profits, art. 23(2)). No quasi-fiscal mandate."
+  },
+  "cbie_finindep_q4": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "no provision on automatic recapitalisation; checked Law arts. 20-24",
+   "quote": "",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No automatic recapitalisation mechanism; silence -> \"No\" per hypothesis H-2."
+  },
+  "cbie_finindep_q5": {
+   "score": 0.0,
+   "option": "The transfer requires an act of the legislature",
+   "basis": "Law art. 20(2); Constitution art. 67(14)",
+   "quote": "Jis sudaromas iš Lietuvos valstybės lėšų",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "low",
+   "carried_forward": false,
+   "needs_review": true,
+   "note": "Gloss: capital may come from State funds. The law sets no procedure for treasury transfers; State funds would require the State Budget adopted by the Seimas (Constitution art. 67(14)) -> act of legislature. Inference, not explicit text."
+  },
+  "cbie_finindep_q6": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Law arts. 11(1)(15), 21",
+   "quote": "tvirtina Lietuvos banko biudžetą;",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Board approves the Bank of Lithuania's budget; no external approval."
+  },
+  "cbie_finindep_q7": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Law art. 11(1)(16); art. 49(2)",
+   "quote": "tvirtina metinių finansinių ataskaitų rinkinį ir finansinių metų pelno paskirstymą",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Board approves the annual financial statements and profit allocation; statements are only submitted to the Seimas (art. 49(2)), not approved by it."
+  },
+  "cbie_finindep_q8": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Law art. 50",
+   "quote": "auditą atlieka Lietuvos banko parinkti nepriklausomi išorės auditoriai, kuriuos tvirtina Europos Sąjungos Taryba rekomendavus Europos centriniam bankui.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: audit by independent external auditors selected by the Bank and approved by the EU Council on ECB recommendation; no state audit office (Valstybės kontrolė) role in the law."
+  },
+  "cbie_finindep_q9": {
+   "score": 1.0,
+   "option": "Prescribed by the statute / central bank charter",
+   "basis": "Law art. 23(3)-(4)",
+   "quote": "Paskirstytinasis pelnas skirstomas šia eilės tvarka:",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: distributable profit is allocated in a statutory sequence (previous losses, authorised capital, capital buffer, State budget capped at 70% of 3-yr average profit)."
+  },
+  "cbie_finindep_q10": {
+   "score": 0.67,
+   "option": "The decision is left to the discretion of the central bank",
+   "basis": "Law art. 23(3)(3)",
+   "quote": "skiriama atsargos kapitalui sudaryti iki Lietuvos banko valdybos nepriklausomu sprendimu, priimtu atsižvelgiant į rizikas ir galimą jų poveikį, nustatytos sumos, ne mažesnės už penkis Lietuvos banko įstatinio kapitalo dydžius;",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: allocation to the capital buffer up to an amount set by independent Board decision considering risks, not less than five times authorised capital. Statute sets a floor but the target is Board discretion -> 0.67 (alternative 1.00)."
+  },
+  "cbie_finindep_q11": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Law arts. 23(1), 24",
+   "quote": "Lietuvos banko pelno įmoka įmokama į valstybės biudžetą vieną kartą per metus, ne vėliau kaip iki kitų metų gegužės 1 dienos.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: profit contribution paid to the State budget once a year, by 1 May of the following year, after the annual statements are approved -> no interim payments."
+  },
+  "cbie_finindep_q12": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Law arts. 22, 49(1)",
+   "quote": "rengia vadovaudamasis Europos centrinio banko rekomendacijomis, nustatytomis Europos centrinių bankų sistemoje dalyvaujantiems centriniams bankams.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: accounts prepared per ECB recommendations for ESCB central banks (which keep unrealised gains in revaluation accounts). Law does not expressly exclude unrealised profits; read as \"No\" via ECB accounting rules and H-2."
+  },
+  "cbie_report_q1": {
+   "score": 1.0,
+   "option": "Reports to the executive branch and informs at least annually to Congress.",
+   "basis": "Law arts. 52, 49(2), 51",
+   "quote": "Lietuvos banko valdybos pirmininkas du kartus per metus teikia pranešimus Seimui apie pagrindinio tikslo įgyvendinimą",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: the Chair reports twice a year to the Seimas on the primary objective, financial market and functions; annual statements submitted to the Seimas; annual report published. No report to the executive, but reporting to the legislature at least annually -> highest option."
+  },
+  "cbie_report_q2": {
+   "score": 1.0,
+   "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+   "basis": "Law arts. 49, 50",
+   "quote": "Metinių finansinių ataskaitų rinkinį kartu su auditoriaus išvada per keturis mėnesius nuo finansinių metų pabaigos Lietuvos bankas pateikia Seimui ir paskelbia jas viešai.",
+   "url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.15110/JUgCORISzL",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Gloss: annual financial statements with the (independent external) auditor's report are submitted to the Seimas within four months and published. Prepared under ECB accounting rules (ESCB framework) - not treated as a deviation from international standards."
+  }
+ },
+ "computed": {
+  "cbie_board": null,
+  "cbie_policy": null,
+  "cbie_obj": null,
+  "cbie_lending": null,
+  "cbie_finindep": null,
+  "cbie_report": null,
+  "cbie_index": null,
+  "cbie_board_ref": null,
+  "cbie_policy_ref": null,
+  "cbie_obj_ref": null,
+  "cbie_lending_ref": null,
+  "cbie_finindep_ref": null,
+  "cbie_report_ref": null,
+  "cbie_index_ref": null
+ }
+}

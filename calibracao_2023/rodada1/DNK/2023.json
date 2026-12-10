@@ -1,0 +1,521 @@
+{
+  "country": "Denmark",
+  "iso_a3": "DNK",
+  "imf_country_code": 128,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Lov om Danmarks Nationalbank, lov nr. 116 af 7. april 1936, as amended up to Act No. 1163 of 8 June 2021 (text in force 2023; next amendment Act No. 1666 of 30 Dec 2024). No official consolidation exists; Retsinformation holds metadata only.",
+      "identifier": "LOV nr 116 af 07/04/1936 (ELI lta/1936/116)",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/DK_CBLR_2021-06_The%20National%20Bank%20of%20Denmark%20Act.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Lov om Danmarks Nationalbank — Nationalbank's unofficial Danish compilation (incl. Act 1666/2024; used for Danish wording of provisions unchanged since 2021)",
+      "identifier": "nationalbanken.dk",
+      "consolidated_url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Reglement for Danmarks Nationalbank of 20 March 1942 (by-laws under Act §26), confirmed 1 April 1942, in force",
+      "identifier": "Reglement 1942",
+      "consolidated_url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "Retsinformation XML metadata for LOV 116/1936 (amendment list)",
+        "url": "https://www.retsinformation.dk/eli/lta/1936/116/xml",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text; amendments 2010-06-01, 2021-06-08, then 2024-12-30 (Act 1666: fixed 6-year terms for governors). No amendment in 2022-2023."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "Act §6(1); Reglement §8",
+      "quote": "En af direktørerne udnævnes af kongen, medens de øvrige direktører vælges af repræsentantskabet efter bestyrelsens indstilling. Den",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: one governor (the chairman) is appointed by the King; the others are elected by the Board of Directors on the Committee's recommendation. Codebook lists 'King' under 0.50; in practice the King acts on government advice (alt. 0.00/0.25). Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_board_q2": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "Reglement §9(1) (unlimited term); Act §6(2) as in force 2023 (only duty to resign at age 70); fixed 6-year term only introduced by Act 1666 of 30 Dec 2024",
+      "quote": "Savel den af kongen udnævnte direktør som de af repræsentantskabet valgte direktører ansættes på ubegrænset tid, men kan afskediges henholdsvis af kongen og af repræsentantskabet",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governors are appointed for an unlimited time but may be dismissed by the King / the Board of Directors respectively. No fixed term in 2023 => 'no limits'. Alternative: indefinite tenure to age 70 read as >8 years (1.00)."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision on reappointment in Act or Reglement (appointment is for unlimited time, Reglement §9); per H-2 not excluded => Yes",
+      "quote": "ansættes på ubegrænset tid",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointed for unlimited time. Reappointment is moot/not excluded; per hypothesis H-2."
+    },
+    "cbie_board_q4": {
+      "score": 0.33,
+      "option": "At the legislative branch's discretion",
+      "basis": "Reglement §9(1): chairman-governor dismissible by the King, no grounds stated",
+      "quote": "Savel den af kongen udnævnte direktør som de af repræsentantskabet valgte direktører ansættes på ubegrænset tid, men kan afskediges henholdsvis af kongen og af repræsentantskabet",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: dismissal of the King-appointed governor by the King without stated grounds. Coded consistently with I.1 where codebook groups 'King' with legislative branch; if King is read as executive => 0.00."
+    },
+    "cbie_board_q5": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "Act §6(2): incompatibility limited to business organisations/companies and private business; no provision on government offices (checked §§3-7, Reglement §§3, 8, 15-19)",
+      "quote": "De må ikke have sæde i ledelsen af erhvervsorganisationer eller erhvervsselskaber, ej heller drive eller være deltagere i driften af privat erhvervsvirksomhed.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: governors may not sit in management of business organisations or companies nor run private business. Nothing on government office; per H-2 silence => 0. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_board_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act §3(2): nationality, domicile, legal capacity, requisite esteem and trust, solvency — applies to governors",
+      "quote": "Repræsentantskabets, bestyrelsens og direktionens medlemmer skal have dansk indfødsret og fast bopæl i Danmark, være myndige, i besiddelse af den for stillingerne (hvervene) fornødne agtelse og tillid og ikke ude af rådighed over deres bo.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: members of the Board of Directors, Committee and Board of Governors must be Danish nationals domiciled in Denmark, of age, enjoy the esteem and trust required, and not bankrupt. General fit-and-proper rather than professional requirement; alt. 0.00. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_board_q7": {
+      "score": 1.0,
+      "option": "Central bank board/shareholders (if different from the government)",
+      "basis": "Act §6(1); Reglement §4(3)(1): two governors elected by the Board of Directors (Repræsentantskab) on recommendation of the Committee of Directors",
+      "quote": "medens de øvrige direktører vælges af repræsentantskabet efter bestyrelsens indstilling.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the other governors are elected by the Board of Directors on the Committee of Directors' recommendation. 'Rest of the board' read as the two other members of the Board of Governors (Direktion), the decision-making body. Repræsentantskab includes 8 MPs and 2 ministerial appointees. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_board_q8": {
+      "score": 0.0,
+      "option": "Less than 4 years or at the discretion of the appointer (no limits or not mentioned)",
+      "basis": "Reglement §9(1): unlimited term for all governors (2023)",
+      "quote": "ansættes på ubegrænset tid",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: appointed for an unlimited time. If 'rest of board' = Board of Directors members (5-year term, Act §4) => 0.50."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "No provision on reappointment (unlimited term, Reglement §9); per H-2",
+      "quote": "ansættes på ubegrænset tid",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: unlimited appointment; reappointment not excluded. Per hypothesis H-2."
+    },
+    "cbie_board_q10": {
+      "score": 0.67,
+      "option": "At the discretion of the central bank board",
+      "basis": "Reglement §9(1): governors elected by the Board of Directors may be dismissed by it with 2/3 of all members",
+      "quote": "kan afskediges henholdsvis af kongen og af repræsentantskabet, til hvilken beslutning der for de sidstes vedkommende udkræves 2/3 af samtlige repræsentanters stemmer.",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: may be dismissed by the Board of Directors, requiring 2/3 of all members' votes. Board of Directors is a central bank body (though it includes MPs)."
+    },
+    "cbie_board_q11": {
+      "score": 0.0,
+      "option": "No prohibition for holding another office",
+      "basis": "Act §6(2) (same as governor); no provision on government offices",
+      "quote": "De må ikke have sæde i ledelsen af erhvervsorganisationer eller erhvervsselskaber",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: business incompatibility only; silent on government office; per H-2. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act §3(2) applies to all Board of Governors members; Act §4(b): ministerial appointees must be an economist and a lawyer",
+      "quote": "Repræsentantskabets, bestyrelsens og direktionens medlemmer skal have dansk indfødsret og fast bopæl i Danmark, være myndige, i besiddelse af den for stillingerne (hvervene) fornødne agtelse og tillid",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: same eligibility requirements as for the governor. Alt. 0.00 if only professional requirements count. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act §4(1)(c): 15 elected members of the Board of Directors retire 3 per year (staggered 5-year terms)",
+      "quote": "vælges af det samlede repræsentantskab, således at 3 medlemmer afgår hvert år.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: elected by the whole Board of Directors so that 3 members retire every year. Staggering exists for the Board of Directors, not for the Board of Governors (unlimited terms); alt. 0.00 if only the Direktion counts. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "Act §7(2) (Royal Bank Commissioner = minister presides over Board of Directors, may attend Committee); Reglement §25(2) (Commissioner and Finance Minister may attend rate deliberations without vote); Board of Governors has no government members",
+      "quote": "som er berettigede til personlig eller ved en delegeret at deltage i forhandlingen, dog uden at have stemme ved afgørelsen.",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: [the Royal Bank Commissioner and the Finance Minister] are entitled to take part in the deliberation personally or by delegate, but without a vote. Act §7(2): the Commissioner presides over the Board of Directors (no vote stated)."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "Act §1 (bank's task to regulate money and credit); Reglement §25 (Board of Governors fixes discount and lending rates); no government instruction power in Act",
+      "quote": "har som landets centralbank til opgave i overensstemmelse med denne lov og de i henhold til loven udfærdigede forskrifter at opretholde et sikkert pengevæsen her i landet samt at lette og regulere pengeomsætning og kreditgivning.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the central bank's task is to maintain a safe currency system and facilitate and regulate money circulation and credit. No statutory role for government in formulating policy; exchange-rate peg is set by government in practice (not in statute). Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Reglement §25(1)",
+      "quote": "Direktionen fastsætter diskontoen af veksler og renten af lån.",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board of Governors fixes the discount rate and the lending rate."
+    },
+    "cbie_policy_q3": {
+      "score": 1.0,
+      "option": "Banking supervision not entrusted to the central bank",
+      "basis": "No provision assigning banking supervision in the Act (checked §§1, 15, 20); §20(2) no. 3 refers to Finanstilsynet as separate authority",
+      "quote": "Finanstilsynet, under forudsætning af at oplysningerne er nødvendige for, at Finanstilsynet kan udføre sine lovbestemte opgaver.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: confidential info may be passed to the Danish FSA where needed for its statutory tasks — supervision lies with Finanstilsynet. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision on government budget/debt in Act or Reglement; Act §16 only fiscal-agent payments",
+      "quote": "Banken modtager indbetalinger og foretager udbetalinger for staten.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the bank receives and makes payments for the State. Debt management is done by agreement, not statute; per H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "No provision on conflict resolution or government directives in Act or Reglement (checked §§1, 7, 26); Royal Bank Commissioner supervises legality only (Act §7(1))",
+      "quote": "Ministeren for handel, industri og søfart fører som kgl. bankkommissær tilsyn med, at banken opfylder sine forpligtelser ifølge denne lov",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: the minister as Royal Bank Commissioner supervises that the bank meets its obligations under the Act (legality only, no override power). Silence — no option fits; author's convention unknown."
+    },
+    "cbie_obj": {
+      "score": 0.75,
+      "option": "Price stability together with non-conflicting objectives but without priority",
+      "basis": "Act §1",
+      "quote": "at opretholde et sikkert pengevæsen her i landet samt at lette og regulere pengeomsætning og kreditgivning.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: to maintain a safe currency system and to facilitate and regulate money circulation and credit. 'Safe currency' read as price/currency stability, with non-conflicting payment/credit tasks, no priority. Alt. 1.00. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_lending_q1": {
+      "score": 0.0,
+      "option": "No legal limits on lending",
+      "basis": "No provision on advances to government in Act or Reglement; §15(2) general lending terms (security, ≤6 months) only. TFEU art. 123 not transposed (H-4)",
+      "quote": "Udlån kan kun ske mod betryggende sikkerhed og normalt for 1-3 måneder, højst for 6 måneder.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: loans only against adequate security, normally 1-3 months, at most 6 months. No quantitative limit on lending to the State; per H-2/H-4 (EU treaty ban applies but national law silent). Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_lending_q2": {
+      "score": 0.0,
+      "option": "In the primary market without limits",
+      "basis": "Act §15(1) securities trading, §11 Treasury bills eligible as note cover; no restriction on acquiring government securities",
+      "quote": "omsætning afguld, fremmed valuta og værdipapirer.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the bank's business includes dealing in gold, foreign currency and securities; no limits on government paper. Quote reproduces the compilation's typo 'afguld'. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "Reglement §§25, 27: Board of Governors fixes lending rates and collateral; Act §15(2) maturity cap",
+      "quote": "Direktionen bestemmer, hvilke værdier der kan modtages",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board of Governors decides which assets are accepted as collateral and the loan-to-value. Alt. 0.67 (maturity fixed by charter)."
+    },
+    "cbie_lending_q4": {
+      "score": 0.0,
+      "option": "All of the above and to the private sector, also if it is not mentioned otherwise",
+      "basis": "Act §15(1): general lending, no restriction on borrowers",
+      "quote": "Bankens virksomhed omfatter i særdeleshed modtagelse af penge på folio og kontokurant samt deposita, foretagelse af udlån og vekseldiskontering",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the bank's business includes taking deposits, granting loans and discounting bills — no restriction on borrowers. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_lending_q5": {
+      "score": 0.0,
+      "option": "As a percentage of government expenditure",
+      "basis": "No provision quantifying lending limits in Act or Reglement; lowest option used for absence of any limit (per H-2)",
+      "quote": "Udlån kan kun ske mod betryggende sikkerhed",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: loans only against adequate security. No limit defined; no 'no limit' option exists."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "Act §15(2); Reglement §27",
+      "quote": "Udlån kan kun ske mod betryggende sikkerhed og normalt for 1-3 måneder, højst for 6 måneder. Fornyelse af udlån kan ske.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: loans normally 1-3 months, at most 6 months; renewal allowed. General lending rule, applies to any borrower incl. the State. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "No provision on interest rate for lending to government; Reglement §25 leaves rates to the Board of Governors",
+      "quote": "Direktionen fastsætter diskontoen af veksler og renten af lån.",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Board of Governors fixes discount and loan rates. Per H-2 printed option (H-Q7 would give 0.25)."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No prohibition on primary-market purchases in Act or Reglement (Act §15(1), Reglement §22 no. 7 purchase of securities)",
+      "quote": "Køb og salg af værdipapirer",
+      "url": "https://www.nationalbanken.dk/media/aulnm0u4/reglement-for-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: purchase and sale of securities among regular business; no primary-market ban in national law (TFEU art. 123 not transposed; H-4)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act §29(1)",
+      "quote": "Den i § 2 nævnte grundfond indskydes ved lovens ikrafttræden af staten i form af en grundfondsforskrivning.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the capital fund is paid in by the State at entry into force in the form of a capital-fund certificate. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "Act §2(1)",
+      "quote": "Bankens grundfond udgør 50 mill. kr.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the bank's capital fund is DKK 50 million. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "No provision on (re)capitalisation by government; Act §19(6) losses on capital fund are made good from profits",
+      "quote": "Skulle tidligere års tab have medført, at grundfonden har måttet angribes, bortfalder al afgift til staten, indtil grundfondens tab er erstattet.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: if past losses have eaten into the capital fund, all payments to the State lapse until the loss is restored. No government recapitalisation provision; per H-2. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision on automatic recapitalisation (checked §§2, 19, 29)",
+      "quote": "bortfalder al afgift til staten, indtil grundfondens tab er erstattet.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: capital restored only via retained profits; no automatic recapitalisation. Per H-2. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision on Treasury transfers in Act; capital supplied by statute (§29); per H-2 absent",
+      "quote": "Den i § 2 nævnte grundfond indskydes ved lovens ikrafttræden af staten",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: capital was paid in by the State under the Act itself. No other transfer mechanism; per H-2."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision granting the bank exclusive budget approval; Act §26: Reglement (incl. salary/pension rules) needs ministerial confirmation; per H-2 silence => No",
+      "quote": "Repræsentantskabet udfærdiger efter indstilling fra bestyrelsen og med stadfæstelse af ministeren for handel, industri og søfart et reglement for Danmarks Nationalbank",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": true,
+      "note": "Gloss: the Board of Directors issues the by-laws (incl. salary/pension rules) subject to ministerial confirmation. No budget-approval provision; per H-2 (alt. 1.00: no government approval of budget). Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "Act §17(9)-(10): accounts approved by Board of Directors then require approval of the Royal Bank Commissioner (minister) before publication",
+      "quote": "Når regnskabet er godkendt af Den Kgl. Bankkommissær, bliver det at offentliggøre tillige med bankens beretning om virksomheden i det forløbne år.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: when the accounts have been approved by the Royal Bank Commissioner they are published with the annual report. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.5,
+      "option": "No, but the external audit agency is appointed by the government",
+      "basis": "Act §18",
+      "quote": "Bankens regnskab revideres af 2 statsautoriserede revisorer, der udnævnes af ministeren for handel, industri og søfart for 1 år ad gangen.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: accounts audited by 2 state-authorised (private) public accountants appointed by the minister for one year at a time. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "Act §19",
+      "quote": "Bankens overskud tilfalder staten, for så vidt det ikke henlægges til reservefonden eller særlige sikringsfonds.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the bank's profit goes to the State unless allocated to the reserve fund or special funds; detailed waterfall in §19(2)-(7). Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "Act §19(3) (25% while reserve fund < DKK 25m); §19(5) further reserves by Board of Directors with Commissioner approval",
+      "quote": "Derefter sker henlæggelse til reservefonden med 25 pct. af det tilbageværende overskud, for så vidt denne fond er mindre end 25 mill. kr.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: then 25% of the remaining profit goes to the reserve fund while it is below DKK 25m. Beyond that, extra reserves need the Royal Bank Commissioner's approval (alt. 0.33). Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision for interim payments; Act §19(2) payments out of the annual accounting profit after year-end accounts (§17)",
+      "quote": "Af det regnskabsmæssige årsoverskud udbetales som forlods afgift til staten 1 mill. kr.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: out of the annual accounting profit DKK 1m is paid first to the State. Payments only from the closed annual result; per H-2 silence read as 'No'. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Act §17(3),(5): listed securities and foreign currency valued at year-end market price/rate (unrealised gains enter profit); no exclusion of unrealised gains from distributable profit",
+      "quote": "Værdipapirer, der er genstand for offentlig kursnotering, må højst opføres til den ved regnskabsårets slutning senest noterede køberkurs.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: listed securities may be booked at most at the latest quoted bid price at year-end — mark-to-market allows unrealised gains into distributable profit. Alt. 1.00 if silence read as 'No'. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_report_q1": {
+      "score": 0.5,
+      "option": "Annual report to the executive. Informs the executive branch whenever fundamental disequilibria emerge, or reports through the media without specific periodicity",
+      "basis": "Act §17(9); Act §12 monthly note-cover report to Commissioner; no reporting to Parliament",
+      "quote": "Når regnskabet er tiltrådt af repræsentantskabet, fremsendes det tillige med beretning om bankens virksomhed i det forløbne år til ministeren for handel, industri og søfart.",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: once approved by the Board of Directors, the accounts are sent with a report on the year's activity to the minister. No reporting to the Folketing in statute. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "Act §17(1),(10) annual accounts published; §18 audit by 2 state-authorised public accountants",
+      "quote": "Bankens regnskab revideres af 2 statsautoriserede revisorer",
+      "url": "https://www.nationalbanken.dk/media/ydynz2cj/lov-om-danmarks-nationalbank.pdf",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: accounts audited by 2 state-authorised public accountants (independent private auditors, though minister-appointed); §17 requires publication of the annual accounts. Alt. 0.75. Danish quote from Nationalbank's unofficial compilation (incl. Act 1666/2024, which changed only §6(3) term rules); wording identical to the 2021 compilation in force in 2023."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

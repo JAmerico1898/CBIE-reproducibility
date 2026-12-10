@@ -1,0 +1,527 @@
+{
+  "country": "Japan",
+  "iso_a3": "JPN",
+  "imf_country_code": 158,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Bank of Japan Act (Act No. 89 of 1997), English translation, last version Act No. 102 of 2007",
+      "identifier": "Act No. 89 of 1997",
+      "consolidated_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "日本銀行法 (平成九年法律第八十九号), e-Gov current text (last amendment 令和四年法律第六八号)",
+      "identifier": "409AC0000000089",
+      "consolidated_url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "財政法 (Fiscal Act, Act No. 34 of 1947) arts. 5, 7, 22",
+      "identifier": "322AC0000000034",
+      "consolidated_url": "https://laws.e-gov.go.jp/law/322AC0000000034",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "会計検査院法 (Board of Audit Act, Act No. 73 of 1947) art. 22",
+      "identifier": "322AC0000000073",
+      "consolidated_url": "https://laws.e-gov.go.jp/law/322AC0000000073",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "e-Gov law data API, amendment history (AmendLawNum) of 409AC0000000089",
+        "url": "https://laws.e-gov.go.jp/api/1/lawdata/409AC0000000089",
+        "accessed": "2026-10-29",
+        "result": "no change in 2023: amendments after 2007 are Act No. 74 of 2011 (penal, technical) and Act No. 68 of 2022 (penal-reform wording, in force 2025); none touches coded features"
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "BoJ Act art. 23(1): Governor appointed by the Cabinet with consent of both Houses of the Diet.",
+      "quote": "The Governor and the Deputy Governors are appointed by the Cabinet, subject to the consent of the House of Representatives and the House of Councilors.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Cabinet = executive collectively; Diet consent required. Alternative 0.50 (legislative branch) if Diet consent is weighted as legislative appointment. Japanese text identical (e-Gov, art. 23(1))."
+    },
+    "cbie_board_q2": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "BoJ Act art. 24(1): Governor term five years.",
+      "quote": "The terms of office are five years for the Governor, a Deputy Governor, and a council member",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "BoJ Act art. 24(2): Governor may be reappointed, no limit.",
+      "quote": "The Governor, Deputy Governor, council member, auditor, executive director, and counselor may be reappointed.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "BoJ Act art. 25(1)-(2): no dismissal against will except bankruptcy, punishment under the Act, imprisonment, mental/physical incapacity found by the Board, or failure of ex-post Diet approval (art. 23(6)).",
+      "quote": "are not dismissed against their will during their terms of office, except in the case prescribed in the second sentence of Article 23, paragraph (6) or in the following items",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "BoJ Act art. 26(1): officers may not stand for elected office, hold political party office, or engage in other remunerated work (unless the Board finds it compatible under service rules).",
+      "quote": "engaging in other work that brings remuneration (excluding work that the Board finds as meeting the requirements specified by the rules on service prescribed in Article 32",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit ban on 'government office' as such; remunerated outside work is banned save a Board (not executive) exemption, and candidacy for elected office deems resignation (art. 26(2)). Alternative 0.00 if read as no explicit prohibition of government office."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "BoJ Act art. 23(1): no qualification requirement for the Governor (contrast art. 23(2) for council members).",
+      "quote": "The Governor and the Deputy Governors are appointed by the Cabinet, subject to the consent of the House of Representatives and the House of Councilors.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q7": {
+      "score": 0.25,
+      "option": "By executive branch collectively (e.g. council of ministers)",
+      "basis": "BoJ Act art. 23(1)-(2): Deputy Governors and the six council members appointed by the Cabinet with consent of both Houses.",
+      "quote": "The council members are appointed by the Cabinet, subject to the consent of the House of Representatives and the House of Councilors, from among persons with relevant expertise",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same reading as I.1; alternative 0.50."
+    },
+    "cbie_board_q8": {
+      "score": 0.5,
+      "option": "Equal to 5 years",
+      "basis": "BoJ Act art. 24(1): Deputy Governors and council members five years.",
+      "quote": "The terms of office are five years for the Governor, a Deputy Governor, and a council member",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "BoJ Act art. 24(2): reappointment allowed without limit.",
+      "quote": "The Governor, Deputy Governor, council member, auditor, executive director, and counselor may be reappointed.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "BoJ Act art. 25(1): same closed list of non-policy grounds applies to all Policy Board members (only executive directors, who are not Board members, are excluded).",
+      "quote": "are not dismissed against their will during their terms of office, except in the case prescribed in the second sentence of Article 23, paragraph (6) or in the following items",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "BoJ Act art. 26(1) applies to all officers incl. Deputy Governors and council members.",
+      "quote": "engaging in other work that brings remuneration (excluding work that the Board finds as meeting the requirements specified by the rules on service prescribed in Article 32",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Same reading as I.5."
+    },
+    "cbie_board_q12": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BoJ Act art. 23(2): council members (6 of the 8 non-Governor Board members) must have relevant expertise, e.g. in economy or finance.",
+      "quote": "from among persons with relevant expertise including experts on the economy or finance.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No requirement for the two Deputy Governors; majority of rest of board covered."
+    },
+    "cbie_board_q13": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BoJ Act 1997 Supplementary Provisions art. 7(5): first appointments with terms of 2-5 years so that expiry dates of Board members' terms range evenly; art. 24(1) proviso keeps replacement terms to the remainder, preserving the stagger.",
+      "quote": "by specifying the term of office between two years or more and five years or less so that the expiration dates of the Board members' terms of office range evenly",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Staggering set by a transitional (supplementary) provision of the Act; maintained by art. 24(1) proviso."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "BoJ Act art. 19: Minister of Finance and Minister for Economic and Fiscal Policy (or delegates) may attend monetary policy meetings, express opinions, submit proposals and request postponement of a vote; they are not Board members (art. 16) and do not vote.",
+      "quote": "may attend and express opinions at Board meetings for monetary control matters, or may designate an official of their personnel to attend and express opinions",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Attendance is optional ('may', 'if necessary'), not mandatory; a literal reading of 'no mandatory participation' would give 1.00."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "BoJ Act art. 15(1): monetary control matters decided by the Policy Board; art. 3(1) autonomy; government may only request postponement, decided by the Board (art. 19(3)).",
+      "quote": "The following matters concerning currency and monetary control are decided by the Board",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 4 requires close contact with government for compatibility with its economic policy, but gives the government no decision power."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BoJ Act art. 15(1)(i)-(ii),(iv): Board determines basic discount rate, basic loan rate and market operations guidelines.",
+      "quote": "determining or altering the basic discount rate related to the discounting of negotiable instruments",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_policy_q3": {
+      "score": 0.5,
+      "option": "Banking supervision not entrusted to the central bank alone",
+      "basis": "BoJ Act art. 44: BoJ conducts on-site examinations of counterparty institutions by contract and may share results with the FSA; banking supervision itself rests with the FSA (outside the BoJ Act).",
+      "quote": "the Bank of Japan may conclude a contract with financial institutions, etc. which would be the counterparty in that business",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "BoJ Act confers no supervisory power; contractual examinations (kosa) are a partial oversight role. Alternative 1.00 if contractual examinations are not counted as supervision."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in BoJ Act giving the Bank a role in approving or advising on the government budget or debt; checked arts. 1-5, 15, 33-36, 54-55.",
+      "quote": "",
+      "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence). Underwriting of JGBs under art. 34(iii) is a financing operation, not an advisory/approval role."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "BoJ Act arts. 3(1), 15(1), 19(2)-(3): no government override; the government can only request a postponement of a vote, and the Board decides on that request.",
+      "quote": "If a request has been made to postpone a vote as prescribed in the preceding paragraph, the Board must decide whether or not to accommodate the request",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No explicit conflict-resolution clause; final word inferred from absence of override and Board decision on postponement requests."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "BoJ Act art. 2: monetary control aims at achieving price stability (sole principle of monetary policy). Art. 1(2) adds smooth settlement of funds/financial system stability as a separate purpose of the Bank.",
+      "quote": "The Bank of Japan conducts currency and monetary control, aiming at achieving price stability, thereby contributing to the sound development of the national economy.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Alternative 0.50 if the art. 1(2) financial-system purpose is read as a co-equal objective without priority."
+    },
+    "cbie_lending_q1": {
+      "score": 0.33,
+      "option": "Advances permitted, and the limits are loose (e.g., over 15 percent of government revenue)",
+      "basis": "BoJ Act art. 34(i)-(ii): uncollateralized loans to the State within the amount decided by the Diet (Fiscal Act art. 5 proviso) and for temporary borrowing (Fiscal Act art. 7, maximum voted yearly by the Diet). No statutory quantified cap.",
+      "quote": "making uncollateralized loans within the limit decided by the Diet as prescribed in the proviso of Article 5 of the Fiscal Act (Act No. 34 of 1947);",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-5: caps without statutory quantification are 'loose'. Fiscal Act art. 5 (read on e-Gov) bans BoJ borrowing except for special reasons within the Diet-voted amount."
+    },
+    "cbie_lending_q2": {
+      "score": 0.25,
+      "option": "In the primary market with limits or approved by the central bank board with a qualified majority",
+      "basis": "BoJ Act art. 34(iii)-(iv): BoJ may subscribe for or underwrite JGBs within the Diet-voted limit (Fiscal Act art. 5 proviso) and financing bills (maximum voted yearly, Fiscal Act art. 7(3)).",
+      "quote": "subscribing for or underwriting Japanese government bonds within the limit decided by the Diet as prescribed in the proviso of Article 5 of the Fiscal Act;",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Fiscal Act art. 5: 公債の発行については、日本銀行にこれを引き受けさせ…てはならない。但し、特別の事由がある場合において、国会の議決を経た金額の範囲内では、この限りでない (ban on BoJ underwriting, with Diet-limited exception)."
+    },
+    "cbie_lending_q3": {
+      "score": 0.33,
+      "option": "Agreed between the central bank and executive",
+      "basis": "Neither BoJ Act art. 34 nor Fiscal Act arts. 5, 7 sets interest or terms; amount ceilings voted by the Diet; other terms left to the contracting parties (Bank and Ministry of Finance).",
+      "quote": "making uncollateralized loans for the national government's temporary borrowing permitted under the Fiscal Act or other laws concerning the national government's accounting;",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Inference from silence on terms; maturity partly fixed by Fiscal Act art. 7(2) (repay from the same year's revenue)."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "BoJ Act art. 34: direct credit provisions cover only the national government; no provision for local governments or public enterprises.",
+      "quote": "the Bank of Japan may conduct the following business with the national government:",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Loans to financial institutions (arts. 33, 37, 38) are not credit to the public sector."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "Limit is the yen amount voted by the Diet in the budget general provisions (BoJ Act art. 34(i),(iii); Fiscal Act arts. 5, 7(3), 22(iii)-(iv)).",
+      "quote": "within the limit decided by the Diet as prescribed in the proviso of Article 5 of the Fiscal Act",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Amount is absolute but set annually by the Diet, not fixed in the statute. Fiscal Act art. 22(iii): 日本銀行の公債の引受及び借入金の借入の限度額 (limit on BoJ underwriting and borrowing)."
+    },
+    "cbie_lending_q6": {
+      "score": 0.67,
+      "option": "Within 1 year",
+      "basis": "BoJ Act art. 34(ii) cross-refers to temporary borrowing under the Fiscal Act; Fiscal Act art. 7(2) requires repayment out of revenues of the same fiscal year. Art. 34(i) loans have no stated maturity.",
+      "quote": "前項に規定する財務省証券及び一時借入金は、当該年度の歳入を以て、これを償還しなければならない。",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000034",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: financing bills and temporary borrowings must be repaid from the revenue of the same fiscal year. Loans under Fiscal Act art. 5 proviso carry no maturity rule (alternative 0.00)."
+    },
+    "cbie_lending_q7": {
+      "score": 0.5,
+      "option": "Interest rates not specified in law",
+      "basis": "No provision on interest rates in BoJ Act art. 34 or Fiscal Act arts. 5, 7.",
+      "quote": "",
+      "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (printed option for silence); H-Q7 alternative reading gives 0.25."
+    },
+    "cbie_lending_q8": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "BoJ Act art. 34(iii)-(iv) expressly allows subscribing for/underwriting JGBs and financing bills.",
+      "quote": "subscribing for or underwriting financing bills and other financing securities;",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BoJ Act arts. 8-10: capital of 100 million yen contributed by government (at least 55 million) and private persons; investment securities issued; details by Cabinet Order.",
+      "quote": "The amount of the Bank of Japan's stated capital is one hundred million yen contributed by both the government and non-governmental persons.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Payment details delegated to Cabinet Order (art. 9(2))."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "BoJ Act art. 8(1): stated capital 100 million yen.",
+      "quote": "The amount of the Bank of Japan's stated capital is one hundred million yen",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q3": {
+      "score": 0.33,
+      "option": "The law does not allow the government to capitalize the central bank",
+      "basis": "No provision on capital maintenance or recapitalization by the government in BoJ Act (checked arts. 8-10, 50-53, 60).",
+      "quote": "",
+      "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypotheses H-2/H-5. Art. 36(3) lets the Bank bear expenses of handling government affairs and art. 38 allows special loans at government request (Bank 'may'): not mandated quasi-fiscal operations."
+    },
+    "cbie_finindep_q4": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision for automatic recapitalization in BoJ Act (checked arts. 8-10, 50-53).",
+      "quote": "",
+      "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence)."
+    },
+    "cbie_finindep_q5": {
+      "score": 0.0,
+      "option": "The transfer requires an act of the legislature",
+      "basis": "No provision on treasury transfers to the Bank in BoJ Act (checked arts. 8-10, 50-53); any State outlay requires Diet budget appropriation.",
+      "quote": "",
+      "url": "https://laws.e-gov.go.jp/law/409AC0000000089",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2 (silence -> lowest/absent option)."
+    },
+    "cbie_finindep_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "BoJ Act art. 51(1): budget for expenses submitted to the Minister of Finance for authorization before the business year.",
+      "quote": "submit it to the Minister of Finance for authorization before the business year begins.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q7": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "BoJ Act art. 52(1): financial statements submitted to the Minister of Finance for approval.",
+      "quote": "submit these documents (hereinafter referred to as \"financial statements\") attached with auditors' written opinions thereon to the Minister of Finance for approval",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "Board of Audit Act art. 22(v): accounts of corporations with half or more of capital contributed by the State must be audited by the Board of Audit; BoJ Act art. 8(2): government contribution not below 55 of 100 million yen. BoJ auditors appointed by Cabinet (art. 23(3)).",
+      "quote": "国が資本金の二分の一以上を出資している法人の会計",
+      "url": "https://laws.e-gov.go.jp/law/322AC0000000073",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 'accounts of corporations to which the State has contributed one half or more of the capital' (items requiring Board of Audit audit). Basis partly outside the BoJ Act (H-3); alternative 0.50 if only the Cabinet-appointed auditors are considered."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "BoJ Act art. 53(1),(4),(5): 5% to reserve, dividends capped at 5% of paid-up capital, remainder paid to the national treasury.",
+      "quote": "the Bank of Japan must pay the remaining surplus to the national treasury within two months after each relevant business year ends.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "BoJ Act art. 53(1): mandatory 5% of surplus to reserve fund; art. 53(2) extra reserves only with MoF authorization.",
+      "quote": "The Bank of Japan must reserve, as a reserve fund, five-hundredths of the surplus resulting from the settlement of profits and losses for each business year.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Additional reserves beyond 5% need MoF authorization (alternative 0.33)."
+    },
+    "cbie_finindep_q11": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "BoJ Act art. 53(6): government may have the Bank make partial payment by estimate during the business year.",
+      "quote": "The government may have the Bank of Japan make the partial payment to the national treasury for each business year as prescribed in the preceding paragraph, during the relevant business year, by estimate",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_finindep_q12": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "BoJ Act art. 53: surplus defined as result of settlement of profits and losses; no exclusion of unrealized gains.",
+      "quote": "the surplus resulting from the settlement of profits and losses for each business year",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Per hypothesis H-2: silence read as 'not excluded'. Alternative 1.00 if silence read as 'No'."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "BoJ Act art. 54(1): monetary policy report roughly every six months to the Diet through the Minister of Finance; art. 54(3) attendance at Diet on request; art. 52 statements to MoF.",
+      "quote": "approximately every six months, prepare a written report on the Policy Board resolutions regarding the matters listed in the items of Article 15, paragraph (1) and conditions of the business that the Bank has conducted based thereon, and submit it to the Diet through the Minister of Finance.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": ""
+    },
+    "cbie_report_q2": {
+      "score": 0.75,
+      "option": "Discloses consolidated financial statements at least once a year with the seal of the Banking Superintendent or other public sector authority",
+      "basis": "BoJ Act arts. 52, 55: semi-annual/annual financial statements with opinions of the Bank's auditors (Cabinet-appointed officers), approved by the Minister of Finance, then published.",
+      "quote": "make it public along with those financial statements and a statement of accounts for the relevant business year, without delay.",
+      "url": "https://www.japaneselawtranslation.go.jp/en/laws/view/92",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No independent external auditor required by the Act; approval by MoF = public-authority seal. Alternative 0.50 (internal auditors)."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

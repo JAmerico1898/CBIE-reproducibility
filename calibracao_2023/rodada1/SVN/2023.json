@@ -1,0 +1,515 @@
+{
+  "country": "Slovenia",
+  "iso_a3": "SVN",
+  "imf_country_code": 961,
+  "year": 2023,
+  "mode": "TRAIN",
+  "not_in_romelli": false,
+  "statutes": [
+    {
+      "title": "Zakon o Banki Slovenije (ZBS-1), neuradno prečiščeno besedilo št. 4 (Ur. l. RS 58/02, 85/02, 39/06, 72/06-UPB1, 59/11, 55/17), applicable 21.10.2017 until NPB 5 (12.03.2026, ZBan-4)",
+      "identifier": "PISRS ZAKO2988, NPB 4 (id 10580460)",
+      "consolidated_url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "accessed": "2026-10-29"
+    },
+    {
+      "title": "Constitution of the Republic of Slovenia, art. 152 (English, cbidata.org copy)",
+      "identifier": "cbidata SI_Constitution_2006",
+      "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/SI_Constitution_2006_Constitution%20of%20Slovenia.pdf",
+      "accessed": "2026-10-29"
+    }
+  ],
+  "amendment_check": {
+    "amended": false,
+    "enacted_on": null,
+    "in_force_on": null,
+    "sources_checked": [
+      {
+        "source": "PISRS register entry ZAKO2988 (citation list and NPB versions)",
+        "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+        "accessed": "2026-10-29",
+        "result": "TRAIN coding of 2023 text. Amendments: 59/11 (ZBS-1B), 55/17 (ZBS-1C, art. 52.a Court of Audit); next 15/26 (ZBan-4, NPB 5 from 12.03.2026). No amendment 2018-2025. country-sources.md link ZAKO3326 is stale (points to ZVCP-C)."
+      }
+    ]
+  },
+  "questions": {
+    "cbie_board_q1": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "ZBS-1 art. 35; Constitution art. 152",
+      "quote": "Guvernerja Banke Slovenije imenuje Državni zbor za šest let na predlog predsednika Republike Slovenije",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governor is appointed by the National Assembly for six years on the proposal of the President of the Republic (Constitution art. 152: governor appointed by the National Assembly). Appointing body is the legislature; head of state only proposes. 0.75 rejected since the CB has no role."
+    },
+    "cbie_board_q2": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "ZBS-1 art. 35",
+      "quote": "Guvernerja Banke Slovenije imenuje Državni zbor za šest let na predlog predsednika Republike Slovenije in je lahko ponovno imenovan.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year term."
+    },
+    "cbie_board_q3": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 35",
+      "quote": "Guvernerja Banke Slovenije imenuje Državni zbor za šest let na predlog predsednika Republike Slovenije in je lahko ponovno imenovan.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Governor may be reappointed; no limit on the number of terms."
+    },
+    "cbie_board_q4": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "ZBS-1 art. 39(1)-(2), art. 57",
+      "quote": "Član Sveta Banke Slovenije je lahko predčasno razrešen samo: 1. če sam zahteva razrešitev, 2. če v času trajanja mandata nastopijo razlogi za nezdružljivost opravljanja funkcije, 3. če ... ne izpolnjuje več pogojev ... ali je zagrešil hujšo kršitev.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a Council member (incl. the Governor, art. 30) may be dismissed early only at own request, for incompatibility, or if no longer meeting the required conditions or for serious misconduct; the National Assembly establishes the ground; Governor may appeal to the CJEU (art. 57)."
+    },
+    "cbie_board_q5": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "ZBS-1 art. 38(2) pt. 1-2",
+      "quote": "Funkcija člana Sveta Banke Slovenije ni združljiva: 1. s funkcijami v državnih organih, v organih lokalnih skupnosti, v organih političnih strank in v organih sindikatov,",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: Council membership (Governor + 4 vice-governors) is incompatible with functions in state bodies, local bodies, political parties and trade unions, and with work in state bodies."
+    },
+    "cbie_board_q6": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in ZBS-1 (checked arts. 30, 35-39); Constitution art. 152 silent",
+      "quote": "",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "ZBS-1 sets no professional qualification (education/experience) for the Governor; art. 39(1)3 refers to 'conditions required' but none are listed in the Act. Coded 'No' per hypothesis H-2."
+    },
+    "cbie_board_q7": {
+      "score": 0.5,
+      "option": "By legislative branch (congress, King)",
+      "basis": "ZBS-1 art. 36, art. 37(4)-(5)",
+      "quote": "Viceguvernerje imenuje Državni zbor Republike Slovenije za šest let na predlog predsednika Republike Slovenije in so lahko ponovno imenovani.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the vice-governors are appointed by the National Assembly for six years on the proposal of the President of the Republic, by majority of all deputies (art. 37(5))."
+    },
+    "cbie_board_q8": {
+      "score": 0.75,
+      "option": "6 to 8 years",
+      "basis": "ZBS-1 art. 36",
+      "quote": "Viceguvernerje imenuje Državni zbor Republike Slovenije za šest let na predlog predsednika Republike Slovenije in so lahko ponovno imenovani.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: six-year term for vice-governors."
+    },
+    "cbie_board_q9": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 36",
+      "quote": "Viceguvernerje imenuje Državni zbor Republike Slovenije za šest let na predlog predsednika Republike Slovenije in so lahko ponovno imenovani.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: vice-governors may be reappointed, no limit."
+    },
+    "cbie_board_q10": {
+      "score": 0.83,
+      "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+      "basis": "ZBS-1 art. 39(1)-(3)",
+      "quote": "Član Sveta Banke Slovenije je lahko predčasno razrešen samo: 1. če sam zahteva razrešitev, 2. če v času trajanja mandata nastopijo razlogi za nezdružljivost opravljanja funkcije, 3. če ... ne izpolnjuje več pogojev ... ali je zagrešil hujšo kršitev.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: same exhaustive non-policy dismissal grounds apply to all Council members; judicial review via administrative dispute (art. 39(3))."
+    },
+    "cbie_board_q11": {
+      "score": 1.0,
+      "option": "Prohibited by law",
+      "basis": "ZBS-1 art. 38(1)-(2)",
+      "quote": "Funkcija člana Sveta Banke Slovenije ni združljiva: 1. s funkcijami v državnih organih, v organih lokalnih skupnosti, v organih političnih strank in v organih sindikatov,",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: full-time function; incompatible with functions/work in state bodies."
+    },
+    "cbie_board_q12": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in ZBS-1 (checked arts. 30, 35-39)",
+      "quote": "",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No qualification requirement for vice-governors in ZBS-1. Coded 'No' per hypothesis H-2."
+    },
+    "cbie_board_q13": {
+      "score": 0.0,
+      "option": "No",
+      "basis": "No provision in ZBS-1 (checked arts. 30, 35-37, 74)",
+      "quote": "",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Art. 37 only organises appointment when a member's mandate expires; no legal requirement of staggered terms. Silence coded 'No' per hypothesis H-2."
+    },
+    "cbie_board_q14": {
+      "score": 0.5,
+      "option": "No, but without voting rights",
+      "basis": "ZBS-1 arts. 30(1), 33(1)",
+      "quote": "Na sejah Sveta Banke Slovenije lahko sodelujeta predstavnik odbora Državnega zbora, pristojnega za finance in monetarno politiko in minister, pristojen za finance, vendar nimata pravice glasovati.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a representative of the National Assembly finance committee and the Minister of Finance may attend Council meetings but have no right to vote. The Council itself is only the Governor and 4 vice-governors. Attendance is a right, not mandatory; 1.00 is the alternative reading."
+    },
+    "cbie_policy_q1": {
+      "score": 1.0,
+      "option": "Central bank alone",
+      "basis": "ZBS-1 arts. 2, 11 pt. 1, 61; Constitution art. 152",
+      "quote": "Banka Slovenije ter člani njenih organov odločanja so neodvisni in pri opravljanju nalog po tem zakonu niso vezani na sklepe, stališča in navodila državnih ali katerihkoli organov",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS and its decision-making bodies are independent and not bound by instructions of state or any other bodies. BS formulates and implements monetary policy (art. 11); since the euro, within the ESCB (art. 61). Per H-4 ESCB counted as central bank."
+    },
+    "cbie_policy_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 15(2) pt. 2, art. 61(2)",
+      "quote": "za doseganje ciljev denarne politike in politike deviznega tečaja sprejema ukrepe v zvezi z obrestnimi merami in deviznim tečajem",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS adopts measures on interest rates to achieve monetary policy goals; since euro adoption an ESCB competence (art. 61(2)); no government role."
+    },
+    "cbie_policy_q3": {
+      "score": 0.0,
+      "option": "Banking supervision entrusted to the central bank alone",
+      "basis": "ZBS-1 art. 23(1), art. 12(1) pt. 9",
+      "quote": "Banka Slovenije opravlja nadzor nad bankami, hranilnicami in drugimi osebami na podlagi zakona, ki ureja bančništvo",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS supervises banks and savings banks under the banking law. Under the SSM (since 2014) significant banks are supervised by the ECB with BS; no non-central-bank agency is involved."
+    },
+    "cbie_policy_q4": {
+      "score": 0.0,
+      "option": "No involvement at all",
+      "basis": "No provision in ZBS-1 (checked arts. 11-13, 24-27)",
+      "quote": "",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "ZBS-1 gives BS no role in approving or opining on the government budget or debt; art. 12 pt. 3 only allows acting as fiscal/payment agent; art. 13(4) is information exchange with MoF. Silence per H-2."
+    },
+    "cbie_policy_q5": {
+      "score": 1.0,
+      "option": "The central bank, on issues clearly defined in the law as its objectives",
+      "basis": "ZBS-1 arts. 2, 4(1); Constitution art. 152",
+      "quote": "Banka Slovenije ter člani njenih organov odločanja so neodvisni in pri opravljanju nalog po tem zakonu niso vezani na sklepe, stališča in navodila državnih ali katerihkoli organov",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No conflict-resolution procedure exists; the government has no override power, BS may not take instructions, and price stability is the statutory primary objective. Coded 1.00 by the dimension principle (§1.1)."
+    },
+    "cbie_obj": {
+      "score": 1.0,
+      "option": "Price stability is the single or primary objective",
+      "basis": "ZBS-1 art. 4",
+      "quote": "Temeljni cilj Banke Slovenije je stabilnost cen.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the primary objective of BS is price stability; support for general economic policy and financial stability only without prejudice to it (art. 4(2)-(3))."
+    },
+    "cbie_lending_q1": {
+      "score": 1.0,
+      "option": "Advances to government prohibited",
+      "basis": "ZBS-1 art. 24(1)",
+      "quote": "Banka Slovenije ne sme odobravati okvirnih in drugih kreditov Republiki Sloveniji in drugim osebam ali ustanovam iz prvega odstavka 101. člena Pogodbe o ustanovitvi Evropske skupnosti.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS may not grant overdraft or other credit facilities to the Republic or other public bodies listed in art. 101(1) TEC (now art. 123 TFEU); national article cross-refers to the Treaty (H-4). Art. 25 exceptions: public credit institutions on equal terms, IMF obligations, coin-related <=10%, intraday bridging credit without renewal."
+    },
+    "cbie_lending_q2": {
+      "score": 1.0,
+      "option": "Not allowed",
+      "basis": "ZBS-1 art. 24(2)",
+      "quote": "Banka Slovenije ne sme dajati garancij za obveznosti subjektov iz prejšnjega odstavka in ne sme od njih kupovati njihovih dolžniških instrumentov.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS may not guarantee public-sector obligations nor purchase debt instruments from them. Lending to government prohibited; secondary-market purchases not addressed explicitly (art. 17 general open market operations); alternative 0.50."
+    },
+    "cbie_lending_q3": {
+      "score": 1.0,
+      "option": "Central bank defines terms and conditions",
+      "basis": "ZBS-1 arts. 24-25",
+      "quote": "Banka Slovenije ne sme odobravati okvirnih in drugih kreditov Republiki Sloveniji in drugim osebam ali ustanovam iz prvega odstavka 101. člena",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances prohibited (art. 24(1)); following the Cukierman et al. (1992) convention, conditional lending items are coded at the most independent value when lending to government is prohibited. No executive role in any financing terms."
+    },
+    "cbie_lending_q4": {
+      "score": 1.0,
+      "option": "Only the government",
+      "basis": "ZBS-1 arts. 24-25",
+      "quote": "Banka Slovenije ne sme odobravati okvirnih in drugih kreditov Republiki Sloveniji in drugim osebam ali ustanovam iz prvega odstavka 101. člena",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances prohibited (art. 24(1)); following the Cukierman et al. (1992) convention, conditional lending items are coded at the most independent value when lending to government is prohibited. Prohibition covers central, local governments and public undertakings alike."
+    },
+    "cbie_lending_q5": {
+      "score": 1.0,
+      "option": "As an absolute cash amount",
+      "basis": "ZBS-1 arts. 24-25",
+      "quote": "Banka Slovenije ne sme odobravati okvirnih in drugih kreditov Republiki Sloveniji in drugim osebam ali ustanovam iz prvega odstavka 101. člena",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances prohibited (art. 24(1)); following the Cukierman et al. (1992) convention, conditional lending items are coded at the most independent value when lending to government is prohibited. Effective limit is zero."
+    },
+    "cbie_lending_q6": {
+      "score": 1.0,
+      "option": "Within 6 months",
+      "basis": "ZBS-1 art. 25 pt. 4",
+      "quote": "premostitvene kredite javnemu sektorju znotraj enega dneva brez možnosti obnavljanja",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances prohibited (art. 24(1)); following the Cukierman et al. (1992) convention, conditional lending items are coded at the most independent value when lending to government is prohibited. Only intraday bridging credit to the public sector, without renewal, is allowed."
+    },
+    "cbie_lending_q7": {
+      "score": 1.0,
+      "option": "At market rates",
+      "basis": "ZBS-1 arts. 24-25",
+      "quote": "Banka Slovenije ne sme odobravati okvirnih in drugih kreditov Republiki Sloveniji in drugim osebam ali ustanovam iz prvega odstavka 101. člena",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Advances prohibited (art. 24(1)); following the Cukierman et al. (1992) convention, conditional lending items are coded at the most independent value when lending to government is prohibited. Interest not mentioned; prohibition read as max value (H-Q7 unresolved)."
+    },
+    "cbie_lending_q8": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 24(2)",
+      "quote": "ne sme od njih kupovati njihovih dolžniških instrumentov",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS may not purchase debt instruments directly from the public sector (primary market)."
+    },
+    "cbie_finindep_q1": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 5(1)",
+      "quote": "Banka Slovenije ima osnovni kapital, ki se oblikuje iz dela splošnih rezerv Banke Slovenije v višini 2 milijard tolarjev na dan uveljavitve tega zakona.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the initial capital is formed from part of BS general reserves, SIT 2 billion at entry into force; the Act states how the capital is paid up."
+    },
+    "cbie_finindep_q2": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 5(1)-(2)",
+      "quote": "osnovni kapital ... v višini 2 milijard tolarjev",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: capital quantified at SIT 2 billion; may be increased from general reserves by the Council."
+    },
+    "cbie_finindep_q3": {
+      "score": 1.0,
+      "option": "Government should maintain central capital integrity",
+      "basis": "ZBS-1 art. 51",
+      "quote": "Sredstva za pokrivanje primanjkljaja prihodkov nad odhodki, ki ga ni mogoče pokriti na način iz prvega odstavka tega člena, se zagotovijo iz proračuna Republike Slovenije.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: a deficit that cannot be covered from general reserves shall be covered from the state budget, so the State must preserve BS capital. No quasi-fiscal mandate (art. 12 pt. 3 fiscal agent only, H-5)."
+    },
+    "cbie_finindep_q4": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 51(2)",
+      "quote": "Sredstva za pokrivanje primanjkljaja ... se zagotovijo iz proračuna Republike Slovenije.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: loss coverage from the budget is mandatory ('shall be provided') once general reserves are exhausted, with no approval step in ZBS-1. Read as automatic; 0.00 is the alternative if an explicit request mechanism is required."
+    },
+    "cbie_finindep_q5": {
+      "score": 1.0,
+      "option": "The decision is based on technical criteria",
+      "basis": "ZBS-1 art. 51",
+      "quote": "Primanjkljaj prihodkov nad odhodki pokriva Banka Slovenije iz splošnih rezerv.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: deficit covered first by general reserves, remainder from the budget; trigger is the accounting result, no Treasury or parliamentary approval stated in ZBS-1 (silence per H-2)."
+    },
+    "cbie_finindep_q6": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 49(3)-(4),(6)",
+      "quote": "Banka Slovenije načrtuje svoje prihodke in odhodke v finančnem načrtu, ki ga sprejme do 31. decembra predhodnega leta.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS adopts its own financial plan; it only informs the National Assembly (art. 49(6)); no approval by government/parliament."
+    },
+    "cbie_finindep_q7": {
+      "score": 1.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 49(5)-(6)",
+      "quote": "Svet Banke Slovenije sprejme do 31. marca vsakega leta letni obračun za preteklo leto.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the BS Council adopts the annual accounts; the National Assembly is merely informed."
+    },
+    "cbie_finindep_q8": {
+      "score": 0.0,
+      "option": "Yes",
+      "basis": "ZBS-1 art. 52.a (added by ZBS-1C, 2017), art. 52",
+      "quote": "Računsko sodišče Republike Slovenije ... revidira pravilnost in smotrnost poslovanja Banke Slovenije v skladu z zakonom, ki ureja računsko sodišče.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: the Court of Audit (state audit institution) audits the regularity and efficiency of BS operations, excluding monetary policy and SSM supervision. Accounts are also audited by an independent international auditor (art. 52). The state-audit mandate supports 'Yes'."
+    },
+    "cbie_finindep_q9": {
+      "score": 1.0,
+      "option": "Prescribed by the statute / central bank charter",
+      "basis": "ZBS-1 art. 50(1)-(3), 50.a",
+      "quote": "Presežek prihodkov nad odhodki po razporeditvi sredstev v posebne rezerve se v višini 25 odstotkov nameni v proračun Republike Slovenije, preostanek pa v splošne rezerve.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: after special reserves, 25% of surplus goes to the budget, rest to general reserves. Art. 50(4)-(5): BS and MoF may agree a different share only when general reserves exceed 5% or fall below 1% of the balance sheet (exception; 0.33 alternative)."
+    },
+    "cbie_finindep_q10": {
+      "score": 1.0,
+      "option": "The decision is just on objective criteria established precisely by the statute",
+      "basis": "ZBS-1 art. 50(3)-(5), art. 49.a",
+      "quote": "Presežek prihodkov nad odhodki ... se v višini 25 odstotkov nameni v proračun Republike Slovenije, preostanek pa v splošne rezerve.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: 75% of the surplus to general reserves, with thresholds (5%/1% of balance sheet) for agreed deviations; risk provisions capped by art. 49.a."
+    },
+    "cbie_finindep_q11": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "No provision in ZBS-1 on interim distribution (checked arts. 49, 49.a, 50, 50.a)",
+      "quote": "",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "No provision for interim/partial payments; distribution applies to the surplus established in the annual accounts adopted by 31 March (arts. 49(5), 50). Silence coded 'No' per H-2."
+    },
+    "cbie_finindep_q12": {
+      "score": 1.0,
+      "option": "No",
+      "basis": "ZBS-1 art. 50(2), 50.a(1)-(2)",
+      "quote": "Po uvedbi eura kot valute Republike Slovenije se nerealizirani prihodki iz naslova tečajnih in cenovnih sprememb v celoti prenašajo na račune vrednotenja.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: unrealised exchange/price gains are transferred in full to revaluation accounts and excluded from the distributable surplus."
+    },
+    "cbie_report_q1": {
+      "score": 1.0,
+      "option": "Reports to the executive branch and informs at least annually to Congress.",
+      "basis": "ZBS-1 art. 26(1); Constitution art. 152",
+      "quote": "Ne glede na druge zakone Banka Slovenije o svojem delu poroča izključno Državnemu zboru Republike Slovenije. Banka Slovenije o svojem delu poroča najmanj polletno.",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "medium",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: BS reports on its work exclusively to the National Assembly, at least semi-annually. No executive reporting, but the highest option's key element (regular reporting to parliament at least annually) is met."
+    },
+    "cbie_report_q2": {
+      "score": 1.0,
+      "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+      "basis": "ZBS-1 arts. 49(2),(6), 52(1)",
+      "quote": "Računovodske izkaze Banke Slovenije revidira neodvisni mednarodni revizor",
+      "url": "https://pisrs.si/pregledPredpisa?id=ZAKO2988",
+      "confidence": "high",
+      "carried_forward": false,
+      "needs_review": false,
+      "note": "Gloss: annual financial statements (ECB accounting principles) are part of the published annual report and audited by an independent international auditor chosen under ESCB Statute art. 27."
+    }
+  },
+  "computed": {
+    "cbie_board": null,
+    "cbie_policy": null,
+    "cbie_obj": null,
+    "cbie_lending": null,
+    "cbie_finindep": null,
+    "cbie_report": null,
+    "cbie_index": null,
+    "cbie_board_ref": null,
+    "cbie_policy_ref": null,
+    "cbie_obj_ref": null,
+    "cbie_lending_ref": null,
+    "cbie_finindep_ref": null,
+    "cbie_report_ref": null,
+    "cbie_index_ref": null
+  }
+}

@@ -1,0 +1,515 @@
+{
+ "country": "Malta",
+ "iso_a3": "MLT",
+ "imf_country_code": 181,
+ "year": 2023,
+ "mode": "TRAIN",
+ "not_in_romelli": false,
+ "statutes": [
+  {
+   "title": "Central Bank of Malta Act, Cap. 204 - official consolidated version of 30 March 2021 (as amended to Act XII of 2021; in force throughout 2023, next version 2 April 2024 after Act XIII of 2024)",
+   "identifier": "Cap. 204 (Act XXXI of 1967)",
+   "consolidated_url": "https://legislation.mt/eli/cap/204/20210330/eng",
+   "accessed": "2026-10-29"
+  },
+  {
+   "title": "Constitution of Malta (cbidata.org copy, 2007) - checked: no provision on the Central Bank",
+   "identifier": "Constitution of Malta",
+   "consolidated_url": "https://raw.githubusercontent.com/DRomelli/cbidata/main/legislations/files/MT_Constitution_2007_Constition%20of%20Malta.pdf",
+   "accessed": "2026-10-29"
+  }
+ ],
+ "amendment_check": {
+  "amended": false,
+  "enacted_on": null,
+  "in_force_on": null,
+  "sources_checked": [
+   {
+    "source": "legislation.mt ELI version list for Cap. 204",
+    "url": "https://legislation.mt/eli/cap/204/eng",
+    "accessed": "2026-10-29",
+    "result": "TRAIN coding of 2023 text; versions 20200706, 20210330, 20240402 (Act XIII of 2024) - no amendment between Act XII of 2021 and 2024"
+   }
+  ]
+ },
+ "questions": {
+  "cbie_board_q1": {
+   "score": 0.25,
+   "option": "By executive branch collectively (e.g. council of ministers)",
+   "basis": "Cap. 204 art. 8(1)",
+   "quote": "shall each be appointed by the President of Malta, acting on the advice of the Cabinet of Ministers. They shall be appointed for a term of five years but shall be eligible for re-appointment.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Governor appointed by the President acting on the advice of Cabinet: Cabinet decision, formal act of head of state."
+  },
+  "cbie_board_q2": {
+   "score": 0.5,
+   "option": "Equal to 5 years",
+   "basis": "Cap. 204 art. 8(1)",
+   "quote": "shall each be appointed by the President of Malta, acting on the advice of the Cabinet of Ministers. They shall be appointed for a term of five years but shall be eligible for re-appointment.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_board_q3": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "Cap. 204 art. 8(1)",
+   "quote": "shall each be appointed by the President of Malta, acting on the advice of the Cabinet of Ministers. They shall be appointed for a term of five years but shall be eligible for re-appointment.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Eligible for re-appointment without limit."
+  },
+  "cbie_board_q4": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "Cap. 204 art. 8(5)",
+   "quote": "The Governor and the Deputy Governors may be relieved of their office only if they no longer fulfil the conditions required for the performance of their duties or if they have been guilty of serious misconduct.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Mirrors ESCB Statute art. 14.2; the Act does not name the dismissing authority."
+  },
+  "cbie_board_q5": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "Cap. 204 art. 8(4)",
+   "quote": "The Governor and the Deputy Governors shall devote the whole of their professional time to the service of the Bank and while holding that office shall not occupy any other office or employment whether remunerated or not",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Proviso allows sitting on boards/committees only in capacity as Governor and if the Board finds no conflict."
+  },
+  "cbie_board_q6": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 art. 8(1)",
+   "quote": "The Governor and the Deputy Governors shall be persons of recognised standing and experience in economic, financial or banking matters",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_board_q7": {
+   "score": 0.25,
+   "option": "By executive branch collectively (e.g. council of ministers)",
+   "basis": "Cap. 204 arts. 7(2), 8(1), 9(2)(a)",
+   "quote": "(a) be appointed by the Prime Minister acting on the advice of the Cabinet of Ministers; (b) be persons of recognised standing and professional experience in economic, financial or banking affairs; (c) hold office for a period of five years",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Board = Governor, 2 Deputy Governors (President on Cabinet advice) + 4 directors (Prime Minister acting on the advice of Cabinet). Both routes read as Cabinet (collective) decision; the PM route could alternatively be read as 0.00 (one member of executive)."
+  },
+  "cbie_board_q8": {
+   "score": 0.5,
+   "option": "Equal to 5 years",
+   "basis": "Cap. 204 arts. 8(1), 9(2)(c)",
+   "quote": "(a) be appointed by the Prime Minister acting on the advice of the Cabinet of Ministers; (b) be persons of recognised standing and professional experience in economic, financial or banking affairs; (c) hold office for a period of five years",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Deputy Governors and directors both 5 years."
+  },
+  "cbie_board_q9": {
+   "score": 0.0,
+   "option": "Yes",
+   "basis": "Cap. 204 arts. 8(1), 9(2)(c)",
+   "quote": "hold office for a period of five years and on such terms and conditions as may be set out in their respective letters of appointment, and shall be eligible for reappointment",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_board_q10": {
+   "score": 0.83,
+   "option": "Only for non-policy reasons (e.g., incapability, or violation of the law)",
+   "basis": "Cap. 204 arts. 8(5), 9(4)",
+   "quote": "A director may be relieved of his office on the grounds of inability to perform the functions of his office, or of misbehaviour",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Deputy Governors: art. 8(5) (no longer fulfil conditions / serious misconduct); directors: inability or misbehaviour."
+  },
+  "cbie_board_q11": {
+   "score": 1.0,
+   "option": "Prohibited by law",
+   "basis": "Cap. 204 arts. 8(4), 9(3)",
+   "quote": "No person shall be appointed or shall remain a director who - (a) is a member of the House of Representatives; ... (c) is an officer in the public service;",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Directors may not be MPs, public officers, or hold any conflicting position (9(3)(e)); Deputy Governors barred from any other office by art. 8(4)."
+  },
+  "cbie_board_q12": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 arts. 8(1), 9(2)(b)",
+   "quote": "(a) be appointed by the Prime Minister acting on the advice of the Cabinet of Ministers; (b) be persons of recognised standing and professional experience in economic, financial or banking affairs; (c) hold office for a period of five years",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_board_q13": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "no provision in Cap. 204 on staggering; checked arts. 7-11",
+   "quote": "",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Silence; per hypothesis H-2 silence = No."
+  },
+  "cbie_board_q14": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 arts. 7(2), 9(3)(c)",
+   "quote": "The members of the Board shall be the Governor, the two Deputy Governors, and the four other directors appointed under article 9.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No ex officio government member; public officers are barred from being directors (9(3)(c)). Minister may appoint a non-voting observer only to the Joint Financial Stability Board (art. 17B(3)), not the Board."
+  },
+  "cbie_policy_q1": {
+   "score": 1.0,
+   "option": "Central bank alone",
+   "basis": "Cap. 204 arts. 5(1)(a), 5(2), 8(2)(a)",
+   "quote": "In accordance with the Treaties and the Statute, neither the Bank nor any member of the Board or any official of the Bank, when exercising any function, duty or power under this Act, shall seek or take instructions from the Government or any other body.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Policy formulated within the Eurosystem; Governor has sole responsibility for ESCB tasks (8(2)(a)). Per hypothesis H-4 (euro area, national law cross-referring to Treaties)."
+  },
+  "cbie_policy_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 arts. 8(2)(a), 61(1)",
+   "quote": "Reference in any law to the Bank's discount, central intervention, and, or official interest rates shall be a reference to the minimum bid rate on main refinancing operations established by the Governing Council of the European Central Bank.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Policy rates set by the ECB Governing Council, of which the Governor is a member; no government role. Per hypothesis H-4."
+  },
+  "cbie_policy_q3": {
+   "score": 1.0,
+   "option": "Banking supervision not entrusted to the central bank",
+   "basis": "Cap. 204 arts. 2 ('competent authority'), 36-38",
+   "quote": "\"competent authority\" means any such authority or authorities, as the case may be, nominated to regulate the business of credit institutions, financial institutions or financial services institutions under any law listed in the Schedule",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Banking supervision rests with the competent authority (MFSA) under the Banking Act; the Bank only exchanges information (arts. 36-38) and supervises credit reference agencies (art. 24A). Macro-prudential role (arts. 5(1)(d), 17A-17B) is not banking supervision."
+  },
+  "cbie_policy_q4": {
+   "score": 0.0,
+   "option": "No involvement at all",
+   "basis": "Cap. 204 arts. 5(1)(h), 25",
+   "quote": "The Bank shall advise the Government generally on financial and economic matters.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Only a general advisory role; no legal requirement to opine on the budget or debt."
+  },
+  "cbie_policy_q5": {
+   "score": 1.0,
+   "option": "The central bank, on issues clearly defined in the law as its objectives",
+   "basis": "Cap. 204 arts. 4, 5(2), 29",
+   "quote": "The Bank shall keep the Minister informed of the policy of the Bank: Provided that: (a) this does not result in interference with the independence of the members of the Bank's decision making bodies;",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No conflict-resolution procedure and no government override; independence protected (5(2), 29). Per hypothesis H-4/H-2."
+  },
+  "cbie_obj": {
+   "score": 1.0,
+   "option": "Price stability is the single or primary objective",
+   "basis": "Cap. 204 art. 4",
+   "quote": "In accordance with the Treaties and the Statute, the primary objective of the Bank shall be to maintain price stability. Without prejudice to its primary objective, the Bank shall support the general economic policies in the Union",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_lending_q1": {
+   "score": 1.0,
+   "option": "Advances to government prohibited",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "The Bank shall not grant overdrafts or any other type of credit facility to European Union institutions or bodies or the government or to any public authority or bodies governed by public law, or to any public undertaking or government-owned corporation of any Member State",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_lending_q2": {
+   "score": 1.0,
+   "option": "Not allowed",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "nor shall the Bank directly purchase their debt instruments.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Direct (primary-market) purchase prohibited; the national Act does not address secondary-market purchases (art. 17(1)(c) general power to buy debt instruments as approved by the Board). Per hypothesis H-4."
+  },
+  "cbie_lending_q3": {
+   "score": 1.0,
+   "option": "Central bank defines terms and conditions",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "The Bank shall not grant overdrafts or any other type of credit facility to European Union institutions or bodies or the government or to any public authority or bodies governed by public law, or to any public undertaking or government-owned corporation of any Member State",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending to the public sector prohibited by art. 27(1); item scored at the most independent option because no lending is permitted. Per hypothesis H-4."
+  },
+  "cbie_lending_q4": {
+   "score": 1.0,
+   "option": "Only the government",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "The Bank shall not grant overdrafts or any other type of credit facility to European Union institutions or bodies or the government or to any public authority or bodies governed by public law, or to any public undertaking or government-owned corporation of any Member State",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending to the public sector prohibited by art. 27(1); item scored at the most independent option because no lending is permitted. Per hypothesis H-4. Credit to public undertakings also prohibited; lending to credit institutions (art. 17(1)(e),(g)) is monetary-policy/LOLR lending, not to government."
+  },
+  "cbie_lending_q5": {
+   "score": 1.0,
+   "option": "As an absolute cash amount",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "The Bank shall not grant overdrafts or any other type of credit facility to European Union institutions or bodies or the government or to any public authority or bodies governed by public law, or to any public undertaking or government-owned corporation of any Member State",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending to the public sector prohibited by art. 27(1); item scored at the most independent option because no lending is permitted. Per hypothesis H-4."
+  },
+  "cbie_lending_q6": {
+   "score": 1.0,
+   "option": "Within 6 months",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "The Bank shall not grant overdrafts or any other type of credit facility to European Union institutions or bodies or the government or to any public authority or bodies governed by public law, or to any public undertaking or government-owned corporation of any Member State",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending to the public sector prohibited by art. 27(1); item scored at the most independent option because no lending is permitted. Per hypothesis H-4."
+  },
+  "cbie_lending_q7": {
+   "score": 1.0,
+   "option": "At market rates",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "The Bank shall not grant overdrafts or any other type of credit facility to European Union institutions or bodies or the government or to any public authority or bodies governed by public law, or to any public undertaking or government-owned corporation of any Member State",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Lending to the public sector prohibited by art. 27(1); item scored at the most independent option because no lending is permitted. Per hypothesis H-4."
+  },
+  "cbie_lending_q8": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 art. 27(1)",
+   "quote": "nor shall the Bank directly purchase their debt instruments.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_finindep_q1": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "Cap. 204 art. 19(1)",
+   "quote": "The Bank shall have an authorised capital of twenty million euro which shall be fully paid and shall be held exclusively by the Government.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Capital stated as fully paid and held by Government, but no provisions on the manner/timing of payment."
+  },
+  "cbie_finindep_q2": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 art. 19(1)",
+   "quote": "The Bank shall have an authorised capital of twenty million euro which shall be fully paid and shall be held exclusively by the Government.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_finindep_q3": {
+   "score": 0.33,
+   "option": "The law does not allow the government to capitalize the central bank",
+   "basis": "no provision in Cap. 204 on recapitalisation; checked Part III arts. 19-22",
+   "quote": "",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Silence on capitalisation by government; per hypothesis H-2 and H-5 (no quasi-fiscal mandate)."
+  },
+  "cbie_finindep_q4": {
+   "score": 0.0,
+   "option": "No",
+   "basis": "Cap. 204 Part III arts. 19-22 (no provision)",
+   "quote": "",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Silence; per hypothesis H-2."
+  },
+  "cbie_finindep_q5": {
+   "score": 0.0,
+   "option": "The transfer requires an act of the legislature",
+   "basis": "Cap. 204 Part III arts. 19-22 (no provision)",
+   "quote": "",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No mechanism for treasury transfers in the Act; any transfer would need legislative authority. Per hypothesis H-2."
+  },
+  "cbie_finindep_q6": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 art. 7(1) (no budget-approval provision)",
+   "quote": "There shall be a Board of Directors which shall be responsible for the policy and general administration of the affairs and business of the Bank",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No government approval of the Bank's budget anywhere in the Act; per hypothesis H-2."
+  },
+  "cbie_finindep_q7": {
+   "score": 1.0,
+   "option": "Yes",
+   "basis": "Cap. 204 arts. 21(2)-(3), 22(1)",
+   "quote": "the net profits of the Bank for each financial year shall be determined by the Bank after meeting all expenditure for that year",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Accounts are transmitted to the Minister and laid before the House, but no approval is required."
+  },
+  "cbie_finindep_q8": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Cap. 204 art. 20",
+   "quote": "In accordance with article 27 of the Statute, the accounts of the Bank shall be audited by independent external auditors appointed by the Board as recommended by the European Central Bank and approved by the Council of the European Union.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_finindep_q9": {
+   "score": 1.0,
+   "option": "Prescribed by the statute / central bank charter",
+   "basis": "Cap. 204 art. 22(1)-(2)",
+   "quote": "the remainder of the net profits established as aforesaid shall be paid to the Government.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": ""
+  },
+  "cbie_finindep_q10": {
+   "score": 0.67,
+   "option": "The decision is left to the discretion of the central bank",
+   "basis": "Cap. 204 arts. 19(2), 22(1)",
+   "quote": "The Bank shall maintain a General Reserve Fund which shall be of not less than twenty million euro ... Whenever the amounts have been drawn from the General Reserve Fund, these shall be replaced, as may be decided by the Board",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Floor of EUR 20m, but provisions/reserves made 'as it thinks fit' (22(1)) and replenishment as decided by the Board."
+  },
+  "cbie_finindep_q11": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Cap. 204 art. 22 (no interim-payment provision)",
+   "quote": "the net profits of the Bank for each financial year shall be determined by the Bank after meeting all expenditure for that year",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Profit paid only after annual determination; silence on interim payments read as No, per hypothesis H-2."
+  },
+  "cbie_finindep_q12": {
+   "score": 1.0,
+   "option": "No",
+   "basis": "Cap. 204 arts. 21(5), 22(1)",
+   "quote": "The Bank shall observe the standard rules of accounting and reporting as may be established by the Governing Council of the European Central Bank under article 26(4) of the Statute.",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "medium",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "No explicit rule on unrealised gains; ECB accounting rules (art. 21(5)) exclude unrealised gains from income. Per hypothesis H-2/H-4."
+  },
+  "cbie_report_q1": {
+   "score": 1.0,
+   "option": "Reports to the executive branch and informs at least annually to Congress.",
+   "basis": "Cap. 204 arts. 21(2)-(3), 8(6)",
+   "quote": "cause a copy of the annual accounts and of the report aforesaid to be laid before the House of Representatives",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Annual report and accounts to the Minister within 3 months; Minister lays them before the House; Governor may also be called before a House committee (art. 8(6))."
+  },
+  "cbie_report_q2": {
+   "score": 1.0,
+   "option": "Discloses detailed financial statements at least once a year with a certification of an independent auditor",
+   "basis": "Cap. 204 arts. 20, 21(2)(a), 21(3)(b), 21(5)",
+   "quote": "a copy of the annual accounts certified by the auditors",
+   "url": "https://legislation.mt/getpdf/609e2730083d7d182cdb008d",
+   "confidence": "high",
+   "carried_forward": false,
+   "needs_review": false,
+   "note": "Independent external auditors (art. 20); accounts published in the Gazette; ESCB accounting standards."
+  }
+ },
+ "computed": {
+  "cbie_board": null,
+  "cbie_policy": null,
+  "cbie_obj": null,
+  "cbie_lending": null,
+  "cbie_finindep": null,
+  "cbie_report": null,
+  "cbie_index": null,
+  "cbie_board_ref": null,
+  "cbie_policy_ref": null,
+  "cbie_obj_ref": null,
+  "cbie_lending_ref": null,
+  "cbie_finindep_ref": null,
+  "cbie_report_ref": null,
+  "cbie_index_ref": null
+ }
+}
